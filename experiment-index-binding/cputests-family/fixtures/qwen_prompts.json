@@ -1,0 +1,346 @@
+[
+ {
+  "mid": "",
+  "n": 2,
+  "pre": "",
+  "q": "Q?",
+  "text": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\n<|vision_start|><|image_pad|><|vision_end|><|vision_start|><|image_pad|><|vision_end|>Q?<|im_end|>\n<|im_start|>assistant\n"
+ },
+ {
+  "mid": "",
+  "n": 2,
+  "pre": "",
+  "q": "Which picture contains the red circle? ",
+  "text": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\n<|vision_start|><|image_pad|><|vision_end|><|vision_start|><|image_pad|><|vision_end|>Which picture contains the red circle? <|im_end|>\n<|im_start|>assistant\n"
+ },
+ {
+  "mid": "",
+  "n": 2,
+  "pre": "the process remains",
+  "q": "Q?",
+  "text": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\nthe process remains\n<|vision_start|><|image_pad|><|vision_end|><|vision_start|><|image_pad|><|vision_end|>Q?<|im_end|>\n<|im_start|>assistant\n"
+ },
+ {
+  "mid": "",
+  "n": 2,
+  "pre": "the process remains",
+  "q": "Which picture contains the red circle? ",
+  "text": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\nthe process remains\n<|vision_start|><|image_pad|><|vision_end|><|vision_start|><|image_pad|><|vision_end|>Which picture contains the red circle? <|im_end|>\n<|im_start|>assistant\n"
+ },
+ {
+  "mid": "",
+  "n": 2,
+  "pre": "under review while the committee considers",
+  "q": "Q?",
+  "text": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\nunder review while the committee considers\n<|vision_start|><|image_pad|><|vision_end|><|vision_start|><|image_pad|><|vision_end|>Q?<|im_end|>\n<|im_start|>assistant\n"
+ },
+ {
+  "mid": "",
+  "n": 2,
+  "pre": "under review while the committee considers",
+  "q": "Which picture contains the red circle? ",
+  "text": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\nunder review while the committee considers\n<|vision_start|><|image_pad|><|vision_end|><|vision_start|><|image_pad|><|vision_end|>Which picture contains the red circle? <|im_end|>\n<|im_start|>assistant\n"
+ },
+ {
+  "mid": "the process remains",
+  "n": 2,
+  "pre": "",
+  "q": "Q?",
+  "text": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\n<|vision_start|><|image_pad|><|vision_end|>\nthe process remains\n<|vision_start|><|image_pad|><|vision_end|>Q?<|im_end|>\n<|im_start|>assistant\n"
+ },
+ {
+  "mid": "the process remains",
+  "n": 2,
+  "pre": "",
+  "q": "Which picture contains the red circle? ",
+  "text": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\n<|vision_start|><|image_pad|><|vision_end|>\nthe process remains\n<|vision_start|><|image_pad|><|vision_end|>Which picture contains the red circle? <|im_end|>\n<|im_start|>assistant\n"
+ },
+ {
+  "mid": "the process remains",
+  "n": 2,
+  "pre": "the process remains",
+  "q": "Q?",
+  "text": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\nthe process remains\n<|vision_start|><|image_pad|><|vision_end|>\nthe process remains\n<|vision_start|><|image_pad|><|vision_end|>Q?<|im_end|>\n<|im_start|>assistant\n"
+ },
+ {
+  "mid": "the process remains",
+  "n": 2,
+  "pre": "the process remains",
+  "q": "Which picture contains the red circle? ",
+  "text": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\nthe process remains\n<|vision_start|><|image_pad|><|vision_end|>\nthe process remains\n<|vision_start|><|image_pad|><|vision_end|>Which picture contains the red circle? <|im_end|>\n<|im_start|>assistant\n"
+ },
+ {
+  "mid": "the process remains",
+  "n": 2,
+  "pre": "under review while the committee considers",
+  "q": "Q?",
+  "text": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\nunder review while the committee considers\n<|vision_start|><|image_pad|><|vision_end|>\nthe process remains\n<|vision_start|><|image_pad|><|vision_end|>Q?<|im_end|>\n<|im_start|>assistant\n"
+ },
+ {
+  "mid": "the process remains",
+  "n": 2,
+  "pre": "under review while the committee considers",
+  "q": "Which picture contains the red circle? ",
+  "text": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\nunder review while the committee considers\n<|vision_start|><|image_pad|><|vision_end|>\nthe process remains\n<|vision_start|><|image_pad|><|vision_end|>Which picture contains the red circle? <|im_end|>\n<|im_start|>assistant\n"
+ },
+ {
+  "mid": "under review while the committee considers",
+  "n": 2,
+  "pre": "",
+  "q": "Q?",
+  "text": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\n<|vision_start|><|image_pad|><|vision_end|>\nunder review while the committee considers\n<|vision_start|><|image_pad|><|vision_end|>Q?<|im_end|>\n<|im_start|>assistant\n"
+ },
+ {
+  "mid": "under review while the committee considers",
+  "n": 2,
+  "pre": "",
+  "q": "Which picture contains the red circle? ",
+  "text": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\n<|vision_start|><|image_pad|><|vision_end|>\nunder review while the committee considers\n<|vision_start|><|image_pad|><|vision_end|>Which picture contains the red circle? <|im_end|>\n<|im_start|>assistant\n"
+ },
+ {
+  "mid": "under review while the committee considers",
+  "n": 2,
+  "pre": "the process remains",
+  "q": "Q?",
+  "text": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\nthe process remains\n<|vision_start|><|image_pad|><|vision_end|>\nunder review while the committee considers\n<|vision_start|><|image_pad|><|vision_end|>Q?<|im_end|>\n<|im_start|>assistant\n"
+ },
+ {
+  "mid": "under review while the committee considers",
+  "n": 2,
+  "pre": "the process remains",
+  "q": "Which picture contains the red circle? ",
+  "text": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\nthe process remains\n<|vision_start|><|image_pad|><|vision_end|>\nunder review while the committee considers\n<|vision_start|><|image_pad|><|vision_end|>Which picture contains the red circle? <|im_end|>\n<|im_start|>assistant\n"
+ },
+ {
+  "mid": "under review while the committee considers",
+  "n": 2,
+  "pre": "under review while the committee considers",
+  "q": "Q?",
+  "text": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\nunder review while the committee considers\n<|vision_start|><|image_pad|><|vision_end|>\nunder review while the committee considers\n<|vision_start|><|image_pad|><|vision_end|>Q?<|im_end|>\n<|im_start|>assistant\n"
+ },
+ {
+  "mid": "under review while the committee considers",
+  "n": 2,
+  "pre": "under review while the committee considers",
+  "q": "Which picture contains the red circle? ",
+  "text": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\nunder review while the committee considers\n<|vision_start|><|image_pad|><|vision_end|>\nunder review while the committee considers\n<|vision_start|><|image_pad|><|vision_end|>Which picture contains the red circle? <|im_end|>\n<|im_start|>assistant\n"
+ },
+ {
+  "mid": "",
+  "n": 3,
+  "pre": "",
+  "q": "Q?",
+  "text": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\n<|vision_start|><|image_pad|><|vision_end|><|vision_start|><|image_pad|><|vision_end|><|vision_start|><|image_pad|><|vision_end|>Q?<|im_end|>\n<|im_start|>assistant\n"
+ },
+ {
+  "mid": "",
+  "n": 3,
+  "pre": "",
+  "q": "Which picture contains the red circle? ",
+  "text": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\n<|vision_start|><|image_pad|><|vision_end|><|vision_start|><|image_pad|><|vision_end|><|vision_start|><|image_pad|><|vision_end|>Which picture contains the red circle? <|im_end|>\n<|im_start|>assistant\n"
+ },
+ {
+  "mid": "",
+  "n": 3,
+  "pre": "the process remains",
+  "q": "Q?",
+  "text": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\nthe process remains\n<|vision_start|><|image_pad|><|vision_end|><|vision_start|><|image_pad|><|vision_end|><|vision_start|><|image_pad|><|vision_end|>Q?<|im_end|>\n<|im_start|>assistant\n"
+ },
+ {
+  "mid": "",
+  "n": 3,
+  "pre": "the process remains",
+  "q": "Which picture contains the red circle? ",
+  "text": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\nthe process remains\n<|vision_start|><|image_pad|><|vision_end|><|vision_start|><|image_pad|><|vision_end|><|vision_start|><|image_pad|><|vision_end|>Which picture contains the red circle? <|im_end|>\n<|im_start|>assistant\n"
+ },
+ {
+  "mid": "",
+  "n": 3,
+  "pre": "under review while the committee considers",
+  "q": "Q?",
+  "text": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\nunder review while the committee considers\n<|vision_start|><|image_pad|><|vision_end|><|vision_start|><|image_pad|><|vision_end|><|vision_start|><|image_pad|><|vision_end|>Q?<|im_end|>\n<|im_start|>assistant\n"
+ },
+ {
+  "mid": "",
+  "n": 3,
+  "pre": "under review while the committee considers",
+  "q": "Which picture contains the red circle? ",
+  "text": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\nunder review while the committee considers\n<|vision_start|><|image_pad|><|vision_end|><|vision_start|><|image_pad|><|vision_end|><|vision_start|><|image_pad|><|vision_end|>Which picture contains the red circle? <|im_end|>\n<|im_start|>assistant\n"
+ },
+ {
+  "mid": "the process remains",
+  "n": 3,
+  "pre": "",
+  "q": "Q?",
+  "text": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\n<|vision_start|><|image_pad|><|vision_end|>\nthe process remains\n<|vision_start|><|image_pad|><|vision_end|>\nthe process remains\n<|vision_start|><|image_pad|><|vision_end|>Q?<|im_end|>\n<|im_start|>assistant\n"
+ },
+ {
+  "mid": "the process remains",
+  "n": 3,
+  "pre": "",
+  "q": "Which picture contains the red circle? ",
+  "text": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\n<|vision_start|><|image_pad|><|vision_end|>\nthe process remains\n<|vision_start|><|image_pad|><|vision_end|>\nthe process remains\n<|vision_start|><|image_pad|><|vision_end|>Which picture contains the red circle? <|im_end|>\n<|im_start|>assistant\n"
+ },
+ {
+  "mid": "the process remains",
+  "n": 3,
+  "pre": "the process remains",
+  "q": "Q?",
+  "text": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\nthe process remains\n<|vision_start|><|image_pad|><|vision_end|>\nthe process remains\n<|vision_start|><|image_pad|><|vision_end|>\nthe process remains\n<|vision_start|><|image_pad|><|vision_end|>Q?<|im_end|>\n<|im_start|>assistant\n"
+ },
+ {
+  "mid": "the process remains",
+  "n": 3,
+  "pre": "the process remains",
+  "q": "Which picture contains the red circle? ",
+  "text": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\nthe process remains\n<|vision_start|><|image_pad|><|vision_end|>\nthe process remains\n<|vision_start|><|image_pad|><|vision_end|>\nthe process remains\n<|vision_start|><|image_pad|><|vision_end|>Which picture contains the red circle? <|im_end|>\n<|im_start|>assistant\n"
+ },
+ {
+  "mid": "the process remains",
+  "n": 3,
+  "pre": "under review while the committee considers",
+  "q": "Q?",
+  "text": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\nunder review while the committee considers\n<|vision_start|><|image_pad|><|vision_end|>\nthe process remains\n<|vision_start|><|image_pad|><|vision_end|>\nthe process remains\n<|vision_start|><|image_pad|><|vision_end|>Q?<|im_end|>\n<|im_start|>assistant\n"
+ },
+ {
+  "mid": "the process remains",
+  "n": 3,
+  "pre": "under review while the committee considers",
+  "q": "Which picture contains the red circle? ",
+  "text": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\nunder review while the committee considers\n<|vision_start|><|image_pad|><|vision_end|>\nthe process remains\n<|vision_start|><|image_pad|><|vision_end|>\nthe process remains\n<|vision_start|><|image_pad|><|vision_end|>Which picture contains the red circle? <|im_end|>\n<|im_start|>assistant\n"
+ },
+ {
+  "mid": "under review while the committee considers",
+  "n": 3,
+  "pre": "",
+  "q": "Q?",
+  "text": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\n<|vision_start|><|image_pad|><|vision_end|>\nunder review while the committee considers\n<|vision_start|><|image_pad|><|vision_end|>\nunder review while the committee considers\n<|vision_start|><|image_pad|><|vision_end|>Q?<|im_end|>\n<|im_start|>assistant\n"
+ },
+ {
+  "mid": "under review while the committee considers",
+  "n": 3,
+  "pre": "",
+  "q": "Which picture contains the red circle? ",
+  "text": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\n<|vision_start|><|image_pad|><|vision_end|>\nunder review while the committee considers\n<|vision_start|><|image_pad|><|vision_end|>\nunder review while the committee considers\n<|vision_start|><|image_pad|><|vision_end|>Which picture contains the red circle? <|im_end|>\n<|im_start|>assistant\n"
+ },
+ {
+  "mid": "under review while the committee considers",
+  "n": 3,
+  "pre": "the process remains",
+  "q": "Q?",
+  "text": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\nthe process remains\n<|vision_start|><|image_pad|><|vision_end|>\nunder review while the committee considers\n<|vision_start|><|image_pad|><|vision_end|>\nunder review while the committee considers\n<|vision_start|><|image_pad|><|vision_end|>Q?<|im_end|>\n<|im_start|>assistant\n"
+ },
+ {
+  "mid": "under review while the committee considers",
+  "n": 3,
+  "pre": "the process remains",
+  "q": "Which picture contains the red circle? ",
+  "text": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\nthe process remains\n<|vision_start|><|image_pad|><|vision_end|>\nunder review while the committee considers\n<|vision_start|><|image_pad|><|vision_end|>\nunder review while the committee considers\n<|vision_start|><|image_pad|><|vision_end|>Which picture contains the red circle? <|im_end|>\n<|im_start|>assistant\n"
+ },
+ {
+  "mid": "under review while the committee considers",
+  "n": 3,
+  "pre": "under review while the committee considers",
+  "q": "Q?",
+  "text": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\nunder review while the committee considers\n<|vision_start|><|image_pad|><|vision_end|>\nunder review while the committee considers\n<|vision_start|><|image_pad|><|vision_end|>\nunder review while the committee considers\n<|vision_start|><|image_pad|><|vision_end|>Q?<|im_end|>\n<|im_start|>assistant\n"
+ },
+ {
+  "mid": "under review while the committee considers",
+  "n": 3,
+  "pre": "under review while the committee considers",
+  "q": "Which picture contains the red circle? ",
+  "text": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\nunder review while the committee considers\n<|vision_start|><|image_pad|><|vision_end|>\nunder review while the committee considers\n<|vision_start|><|image_pad|><|vision_end|>\nunder review while the committee considers\n<|vision_start|><|image_pad|><|vision_end|>Which picture contains the red circle? <|im_end|>\n<|im_start|>assistant\n"
+ },
+ {
+  "block": "Options: A. the first picture, B. the second picture",
+  "labels": [
+   "A",
+   "B"
+  ],
+  "legend": "identity",
+  "n": 2
+ },
+ {
+  "kind": "index",
+  "legend": "identity",
+  "n": 2,
+  "q": "Here are two pictures. Each picture contains exactly one shape. Which picture contains the red circle? Each option below is listed with a letter beside it. Answer with that letter alone.\nOptions: A. the first picture, B. the second picture"
+ },
+ {
+  "kind": "ambig",
+  "legend": "identity",
+  "n": 2,
+  "q": "Here are two pictures. Each picture contains exactly one shape. Every picture contains a red circle. Pick the picture you would report it from. Each option below is listed with a letter beside it. Answer with that letter alone.\nOptions: A. the first picture, B. the second picture"
+ },
+ {
+  "block": "Options: A. the first picture, B. the second picture, C. the third picture",
+  "labels": [
+   "A",
+   "B",
+   "C"
+  ],
+  "legend": "identity",
+  "n": 3
+ },
+ {
+  "kind": "index",
+  "legend": "identity",
+  "n": 3,
+  "q": "Here are three pictures. Each picture contains exactly one shape. Which picture contains the red circle? Each option below is listed with a letter beside it. Answer with that letter alone.\nOptions: A. the first picture, B. the second picture, C. the third picture"
+ },
+ {
+  "kind": "ambig",
+  "legend": "identity",
+  "n": 3,
+  "q": "Here are three pictures. Each picture contains exactly one shape. Every picture contains a red circle. Pick the picture you would report it from. Each option below is listed with a letter beside it. Answer with that letter alone.\nOptions: A. the first picture, B. the second picture, C. the third picture"
+ },
+ {
+  "block": "Options: A. the second picture, B. the first picture",
+  "labels": [
+   "B",
+   "A"
+  ],
+  "legend": "swapped",
+  "n": 2
+ },
+ {
+  "kind": "index",
+  "legend": "swapped",
+  "n": 2,
+  "q": "Here are two pictures. Each picture contains exactly one shape. Which picture contains the red circle? Each option below is listed with a letter beside it. Answer with that letter alone.\nOptions: A. the second picture, B. the first picture"
+ },
+ {
+  "kind": "ambig",
+  "legend": "swapped",
+  "n": 2,
+  "q": "Here are two pictures. Each picture contains exactly one shape. Every picture contains a red circle. Pick the picture you would report it from. Each option below is listed with a letter beside it. Answer with that letter alone.\nOptions: A. the second picture, B. the first picture"
+ },
+ {
+  "block": "Options: A. the third picture, B. the second picture, C. the first picture",
+  "labels": [
+   "C",
+   "B",
+   "A"
+  ],
+  "legend": "swapped",
+  "n": 3
+ },
+ {
+  "kind": "index",
+  "legend": "swapped",
+  "n": 3,
+  "q": "Here are three pictures. Each picture contains exactly one shape. Which picture contains the red circle? Each option below is listed with a letter beside it. Answer with that letter alone.\nOptions: A. the third picture, B. the second picture, C. the first picture"
+ },
+ {
+  "kind": "ambig",
+  "legend": "swapped",
+  "n": 3,
+  "q": "Here are three pictures. Each picture contains exactly one shape. Every picture contains a red circle. Pick the picture you would report it from. Each option below is listed with a letter beside it. Answer with that letter alone.\nOptions: A. the third picture, B. the second picture, C. the first picture"
+ },
+ {
+  "presence2": "Here are two pictures. Each picture contains exactly one shape. Is there a red circle in any of them? Each option below is listed with a letter beside it. Answer with that letter alone.\nOptions: A. yes, B. no"
+ },
+ {
+  "presence3": "Here are three pictures. Each picture contains exactly one shape. Is there a red circle in any of them? Each option below is listed with a letter beside it. Answer with that letter alone.\nOptions: A. yes, B. no"
+ }
+]

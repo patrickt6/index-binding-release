@@ -1,0 +1,86 @@
+{
+  "provenance": {
+    "anchor": "PC1 of the layer's uncentred token second moment",
+    "fit_ids": [
+      "idx-0000-c46f1430a3fe",
+      "idx-0001-53c8d6be6612",
+      "idx-0002-6b9776669b97",
+      "idx-0003-58446163d3d9",
+      "idx-0004-cb42403d64e7",
+      "idx-0005-8394b7b06ac6",
+      "idx-0006-b1a3565fb3bc",
+      "idx-0007-c517d8140d90",
+      "idx-0008-a3d63ec95223",
+      "idx-0009-a4e43b06ba91",
+      "idx-0010-454ffd63681e",
+      "idx-0011-008f0a1d6da1",
+      "idx-0012-dd081ae0eae4",
+      "idx-0013-84f7ba07d50c",
+      "idx-0014-0982e205e160",
+      "idx-0015-0ae00908ef1c",
+      "idx-0016-1bd1273a190d",
+      "idx-0017-227a40ed788b",
+      "idx-0018-01dd041ec10f",
+      "idx-0019-eb34c045eff0",
+      "idx-0020-9d432e1ebb16",
+      "idx-0021-b63190aee682",
+      "idx-0022-8accc1745a3c",
+      "idx-0023-360ca7aba54b"
+    ],
+    "kind": "activation principal components, uncentred, image token spans, fit items only",
+    "layers": [
+      12
+    ],
+    "legend": "identity",
+    "model": {
+      "device": "cuda:0",
+      "dtype": "bfloat16",
+      "is_anchor_model": true,
+      "model_id": "Qwen/Qwen2-VL-7B-Instruct",
+      "preflight": {
+        "cuda_available": true,
+        "device_name": "[redacted for release]",
+        "executable": "[redacted for release]",
+        "torch": "2.11.0",
+        "transformers": "4.57.6",
+        "warnings": [
+          "HF_HUB_OFFLINE is not 1. Set it if this host's HuggingFace cache needs offline reads or cannot create symlinks."
+        ]
+      },
+      "scope_note": "Qwen2-VL-7B-Instruct. The intake method description this reimplements ran Qwen2.5-VL-3B-Instruct on MPS. Different model and different size; numbers from the two must never be merged into one table."
+    },
+    "n_fit_cells": 96,
+    "per_cell_rows": "diag(sqrt(eigenvalue)) times eigenvector, PC1 first",
+    "question": "index",
+    "rows_written": 128,
+    "setdir": "..\\experiment-index-binding\\out\\sets\\distinct-60-fresh-2026-08-18",
+    "spectra": {
+      "12": {
+        "energy_fraction_cumulative": {
+          "1": 0.3628794521527764,
+          "16": 0.6572492208635508,
+          "2": 0.43646050323809865,
+          "32": 0.740280528085843,
+          "4": 0.5043149822839404,
+          "48": 0.7866574471521237,
+          "8": 0.5807779721298274
+        },
+        "n_spans": 192,
+        "n_tokens": 49152,
+        "top_eigenvalues": [
+          85679787.96118894,
+          17373286.9622433,
+          9204206.410832152,
+          6816974.569172758,
+          5705577.43414852,
+          4979371.309590675,
+          3950885.2369736093,
+          3417910.0877607954
+        ],
+        "total_energy": 236110883.2503329
+      }
+    },
+    "wall_clock_seconds": 17.078694820404053
+  },
+  "split_seed": 20261118
+}

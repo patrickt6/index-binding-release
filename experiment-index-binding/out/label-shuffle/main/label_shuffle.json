@@ -1,0 +1,515 @@
+{
+  "payload": {
+    "honest_delta_norms_by_layer": {
+      "10": 12.090934753417969,
+      "12": 13.86471939086914,
+      "14": 15.193161010742188
+    },
+    "honest_vs_reference_cosine": {},
+    "human_signed": false,
+    "layers": [
+      10,
+      12,
+      14
+    ],
+    "matched_random_null": {
+      "10": {
+        "max": 0.05744424422961869,
+        "max_abs": 0.06136406598998508,
+        "mean": -0.0013162858307972389,
+        "min": -0.06136406598998508,
+        "n_draws": 200,
+        "sd": 0.017062578104664557
+      },
+      "12": {
+        "max": 0.04250147956073824,
+        "max_abs": 0.04250147956073824,
+        "mean": -0.0008950349612695342,
+        "min": -0.04181995350814906,
+        "n_draws": 200,
+        "sd": 0.01532900445887656
+      },
+      "14": {
+        "max": 0.04996840183102237,
+        "max_abs": 0.04996840183102237,
+        "mean": 0.0017384896552058904,
+        "min": -0.04160518836568278,
+        "n_draws": 200,
+        "sd": 0.01688303448158342
+      }
+    },
+    "model": {
+      "device": "cuda:0",
+      "dtype": "bfloat16",
+      "is_anchor_model": true,
+      "model_id": "Qwen/Qwen2-VL-7B-Instruct",
+      "preflight": {
+        "cuda_available": true,
+        "device_name": "[redacted for release]",
+        "executable": "[redacted for release]",
+        "torch": "2.11.0",
+        "transformers": "4.57.6",
+        "warnings": [
+          "HF_HUB_OFFLINE is not 1. Set it if this host's HuggingFace cache needs offline reads or cannot create symlinks."
+        ]
+      },
+      "scope_note": "Qwen2-VL-7B-Instruct. The intake method description this reimplements ran Qwen2.5-VL-3B-Instruct on MPS. Different model and different size; numbers from the two must never be merged into one table."
+    },
+    "n_fit_cells": 48,
+    "note": "The shuffle relabels which span of each fit cell is subtracted from which, with independently drawn signs. It touches no image, no prompt and no letter shown to the model, and only the fit split is read. A cosine that stays high means the direction does not depend on which picture is in which slot. Cross cell repairing is NOT used because it is a no op on a difference of means; see the module docstring.",
+    "part": "label-shuffle-refit",
+    "per_cell_consistency": {
+      "10": {
+        "mean_norm": 12.090934753417969,
+        "mean_pairwise_cosine": 0.5088932412015491,
+        "n_cells": 48,
+        "rms_deviation": 11.751543285311596,
+        "shared_fraction": 0.5071173698378806
+      },
+      "12": {
+        "mean_norm": 13.86471939086914,
+        "mean_pairwise_cosine": 0.5645259875602932,
+        "n_cells": 48,
+        "rms_deviation": 12.038630895679951,
+        "shared_fraction": 0.5352481141433166
+      },
+      "14": {
+        "mean_norm": 15.193161010742188,
+        "mean_pairwise_cosine": 0.5994150807298022,
+        "n_cells": 48,
+        "rms_deviation": 12.27609695320424,
+        "shared_fraction": 0.5530968849134297
+      }
+    },
+    "prereg": "label shuffle refit pre-registration",
+    "reference_provenance": null,
+    "rows": [
+      {
+        "assignment": {
+          "balance": -0.08333333333333333,
+          "n_flipped": 26,
+          "signs": [
+            -1,
+            1,
+            -1,
+            -1,
+            1,
+            -1,
+            1,
+            1,
+            1,
+            1,
+            -1,
+            -1,
+            1,
+            1,
+            1,
+            1,
+            -1,
+            -1,
+            -1,
+            -1,
+            1,
+            1,
+            -1,
+            1,
+            1,
+            1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            1,
+            1,
+            -1,
+            -1,
+            1,
+            -1,
+            1,
+            -1,
+            1,
+            1
+          ],
+          "sum_signs": -4
+        },
+        "cosine_vs_honest": {
+          "10": -0.6610271041025361,
+          "12": -0.6955843823142686,
+          "14": -0.6844735916854007
+        },
+        "cosine_vs_reference": {},
+        "norm_ratio_vs_honest": {
+          "10": 0.13007848511436582,
+          "12": 0.12210509449167477,
+          "14": 0.1169199116023015
+        },
+        "seed": 20260819
+      },
+      {
+        "assignment": {
+          "balance": -0.041666666666666664,
+          "n_flipped": 25,
+          "signs": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            -1,
+            -1,
+            -1,
+            1,
+            1,
+            1,
+            1,
+            -1,
+            -1,
+            1,
+            -1,
+            -1,
+            1,
+            -1,
+            -1,
+            -1,
+            1,
+            -1,
+            1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            1,
+            1,
+            1,
+            1,
+            -1,
+            -1,
+            1,
+            1,
+            1,
+            -1,
+            -1,
+            1,
+            -1,
+            -1,
+            -1,
+            -1,
+            1,
+            1
+          ],
+          "sum_signs": -2
+        },
+        "cosine_vs_honest": {
+          "10": -0.3707650084355925,
+          "12": -0.38032406168714067,
+          "14": -0.41808047585416996
+        },
+        "cosine_vs_reference": {},
+        "norm_ratio_vs_honest": {
+          "10": 0.11024444080041242,
+          "12": 0.10462625149502566,
+          "14": 0.10469185780542112
+        },
+        "seed": 20260820
+      },
+      {
+        "assignment": {
+          "balance": -0.08333333333333333,
+          "n_flipped": 26,
+          "signs": [
+            -1,
+            1,
+            1,
+            -1,
+            -1,
+            1,
+            1,
+            -1,
+            -1,
+            1,
+            -1,
+            -1,
+            1,
+            1,
+            -1,
+            -1,
+            1,
+            -1,
+            -1,
+            1,
+            1,
+            -1,
+            1,
+            -1,
+            1,
+            1,
+            -1,
+            1,
+            -1,
+            -1,
+            -1,
+            1,
+            1,
+            1,
+            -1,
+            -1,
+            1,
+            1,
+            -1,
+            -1,
+            1,
+            -1,
+            -1,
+            1,
+            -1,
+            -1,
+            -1,
+            1
+          ],
+          "sum_signs": -4
+        },
+        "cosine_vs_honest": {
+          "10": -0.3853025057185425,
+          "12": -0.46677826564624636,
+          "14": -0.5229358229408364
+        },
+        "cosine_vs_reference": {},
+        "norm_ratio_vs_honest": {
+          "10": 0.18277342623564236,
+          "12": 0.16956550434124912,
+          "14": 0.16256820585337536
+        },
+        "seed": 20260821
+      },
+      {
+        "assignment": {
+          "balance": -0.041666666666666664,
+          "n_flipped": 25,
+          "signs": [
+            -1,
+            -1,
+            -1,
+            1,
+            1,
+            -1,
+            -1,
+            1,
+            1,
+            1,
+            1,
+            -1,
+            -1,
+            1,
+            1,
+            1,
+            -1,
+            -1,
+            -1,
+            1,
+            1,
+            -1,
+            -1,
+            -1,
+            -1,
+            1,
+            1,
+            1,
+            1,
+            -1,
+            1,
+            1,
+            -1,
+            1,
+            -1,
+            -1,
+            -1,
+            -1,
+            1,
+            1,
+            -1,
+            -1,
+            -1,
+            -1,
+            1,
+            -1,
+            1,
+            1
+          ],
+          "sum_signs": -2
+        },
+        "cosine_vs_honest": {
+          "10": -0.24780681600101334,
+          "12": -0.35035714324062,
+          "14": -0.3615044671015313
+        },
+        "cosine_vs_reference": {},
+        "norm_ratio_vs_honest": {
+          "10": 0.12104995210700771,
+          "12": 0.1139277821784412,
+          "14": 0.10814967519049432
+        },
+        "seed": 20260822
+      },
+      {
+        "assignment": {
+          "balance": 0.08333333333333333,
+          "n_flipped": 22,
+          "signs": [
+            1,
+            -1,
+            1,
+            1,
+            -1,
+            1,
+            -1,
+            1,
+            1,
+            -1,
+            1,
+            -1,
+            -1,
+            1,
+            1,
+            -1,
+            -1,
+            -1,
+            1,
+            1,
+            1,
+            -1,
+            -1,
+            -1,
+            1,
+            1,
+            1,
+            1,
+            -1,
+            -1,
+            -1,
+            1,
+            -1,
+            1,
+            -1,
+            1,
+            -1,
+            1,
+            1,
+            1,
+            -1,
+            1,
+            -1,
+            -1,
+            -1,
+            1,
+            1,
+            1
+          ],
+          "sum_signs": 4
+        },
+        "cosine_vs_honest": {
+          "10": 0.5630802174773798,
+          "12": 0.5627973663631851,
+          "14": 0.5478715031051796
+        },
+        "cosine_vs_reference": {},
+        "norm_ratio_vs_honest": {
+          "10": 0.2040134792902246,
+          "12": 0.17543904298547855,
+          "14": 0.15999233013691888
+        },
+        "seed": 20260823
+      }
+    ],
+    "shuffle_seed_base": 20260819,
+    "shuffle_seeds": 5,
+    "split": {
+      "fit_ids": [
+        "idx-0000-e7af6df6abdf",
+        "idx-0001-0e038435c5d7",
+        "idx-0002-27d0108460e9",
+        "idx-0003-ba80800cdf9d",
+        "idx-0004-f2f705ce7952",
+        "idx-0005-4d63b9311d7c",
+        "idx-0006-dffc66cbf0d2",
+        "idx-0007-42575a897bd5",
+        "idx-0008-f9938eaf0d42",
+        "idx-0009-6e40291f0f32",
+        "idx-0010-4850fba8924d",
+        "idx-0011-86a0dcb6018a",
+        "idx-0012-a699aafa9975",
+        "idx-0013-c2921033eef9",
+        "idx-0014-d3dd15dd001b",
+        "idx-0015-1975f65bfe98",
+        "idx-0016-c06d14d50bc3",
+        "idx-0017-4590737823e0",
+        "idx-0018-c49a6aa8add3",
+        "idx-0019-05ea19b088ca",
+        "idx-0020-aa610e67743c",
+        "idx-0021-d6120907fe3a",
+        "idx-0022-dbe0ed830c0b",
+        "idx-0023-92791e78101d"
+      ],
+      "mode": "distinct"
+    },
+    "wall_clock_seconds": 6.357614517211914
+  },
+  "payload_hash": "7d7a4b731d9387163466d19608a4506f0e1255eb2a5df6798d1766ffe4fce50a",
+  "provenance": {
+    "argv": [
+      "run_label_shuffle.py",
+      "--set",
+      "out/sets/distinct-60",
+      "--outdir",
+      "out/label-shuffle/main",
+      "--layers",
+      "10,12,14"
+    ],
+    "config": {
+      "layers": [
+        10,
+        12,
+        14
+      ],
+      "legend": "identity",
+      "part": "label-shuffle-refit",
+      "question": "index",
+      "reference_delta": null,
+      "setdir": "out\\sets\\distinct-60",
+      "stub": false
+    },
+    "git": {
+      "commit": "[redacted for release]",
+      "dirty": true
+    },
+    "hardware": {
+      "cuda_available": true,
+      "device_name": "[redacted for release]",
+      "executable": "[redacted for release]",
+      "platform": "[redacted for release]"
+    },
+    "libraries": {
+      "PIL": "12.3.0",
+      "numpy": "2.4.6",
+      "python": "3.11.9",
+      "torch": "2.11.0",
+      "transformers": "4.57.6"
+    },
+    "schema_version": "idxbind-artifact-1",
+    "seeds": {
+      "random_null_seed_base": 20260816,
+      "shuffle_seed_base": 20260819,
+      "stimulus_seed": 20260816
+    },
+    "written_utc": "[redacted for release]"
+  }
+}

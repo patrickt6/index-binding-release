@@ -1,0 +1,132 @@
+{
+  "all_pairs_byte_identical": false,
+  "background": [
+    160,
+    160,
+    160
+  ],
+  "canvas": 448,
+  "check": {
+    "min_occurrences_for_slot_check": 6,
+    "mode": "three_distinct",
+    "n_items": 40,
+    "ok": true,
+    "problems": [],
+    "slot_counts": {
+      "colour": {
+        "blue": {
+          "0": 9,
+          "1": 3,
+          "2": 8
+        },
+        "green": {
+          "0": 4,
+          "1": 8,
+          "2": 10
+        },
+        "orange": {
+          "0": 6,
+          "1": 7,
+          "2": 5
+        },
+        "purple": {
+          "0": 5,
+          "1": 6,
+          "2": 5
+        },
+        "red": {
+          "0": 9,
+          "1": 7,
+          "2": 7
+        },
+        "yellow": {
+          "0": 7,
+          "1": 9,
+          "2": 5
+        }
+      },
+      "shape": {
+        "circle": {
+          "0": 6,
+          "1": 11,
+          "2": 4
+        },
+        "diamond": {
+          "0": 14,
+          "1": 6,
+          "2": 3
+        },
+        "hexagon": {
+          "0": 5,
+          "1": 5,
+          "2": 6
+        },
+        "square": {
+          "0": 7,
+          "1": 4,
+          "2": 10
+        },
+        "star": {
+          "0": 5,
+          "1": 8,
+          "2": 9
+        },
+        "triangle": {
+          "0": 3,
+          "1": 6,
+          "2": 8
+        }
+      }
+    }
+  },
+  "fit_ids": [
+    "id3-0000-5b027d4d9d4e",
+    "id3-0001-3c2ae1ae87df",
+    "id3-0002-e29693094155",
+    "id3-0003-375454e1a820",
+    "id3-0004-d277fd270067",
+    "id3-0005-904faeb3a637",
+    "id3-0006-49471fcb4926",
+    "id3-0007-7f8d4043b67d",
+    "id3-0008-9b5dbded5ec5",
+    "id3-0009-5665c629c08a",
+    "id3-0010-273a32fcdc34",
+    "id3-0011-76ef972c64f0",
+    "id3-0012-8058a4bdf260",
+    "id3-0013-bff87da018a3",
+    "id3-0014-1b552b6aa297",
+    "id3-0015-0d458884973b"
+  ],
+  "generator_version": "idxbind-stimuli-1.1.0",
+  "mode": "three_distinct",
+  "n_images_per_item": 3,
+  "n_items": 40,
+  "seed": 20260819,
+  "test_ids": [
+    "id3-0016-9ae41a7ce9c3",
+    "id3-0017-d2439e776154",
+    "id3-0018-f353f1d3ccd5",
+    "id3-0019-fcbb044a2a14",
+    "id3-0020-b775f7e50f87",
+    "id3-0021-bf463d9e1683",
+    "id3-0022-e18ca1a1b168",
+    "id3-0023-e2340bc80e46",
+    "id3-0024-3be4c5d1b8dd",
+    "id3-0025-4a001f31fe50",
+    "id3-0026-dbc267ad7772",
+    "id3-0027-7e01cd06de5b",
+    "id3-0028-98c9228b8de2",
+    "id3-0029-32e5d6fad2d7",
+    "id3-0030-c801b0831273",
+    "id3-0031-ae554413889f",
+    "id3-0032-54ed2e6020ca",
+    "id3-0033-cf0b294c90bb",
+    "id3-0034-e68f8a3d1463",
+    "id3-0035-9fb30b6b0b44",
+    "id3-0036-36668c9ffc35",
+    "id3-0037-aded9effaf53",
+    "id3-0038-fe53516c825f",
+    "id3-0039-7539ab2d54e5"
+  ],
+  "tokens_per_image_expected": 256
+}

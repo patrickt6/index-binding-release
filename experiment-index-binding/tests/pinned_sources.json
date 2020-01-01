@@ -1,0 +1,11 @@
+{
+  "patch_directional_sha256": "ba3a7618ac6fc70bbb0843e945e8b578016d0bdbdb0a9e5c3243713d8a7c62ee",
+  "recorded": "[redacted for release]",
+  "sha256": {
+    "idxbind/engine.py": "074f23bc89cfcb8ac3b4be1d88bfc1aabac39b2ae5eae826ef05ff259275bb4b",
+    "idxbind/scoring.py": "c697729a869723667ec38113fd7593aef09c3bd02fe849384504f6c74e5a9aee",
+    "idxbind/spans.py": "1b6079f2329c8f6bc71f2ea0041223609af65c50e31393d3b7a60148984a0362",
+    "run_part_b.py": "f5e9c89cd32e3efd38418794b9a76002f4008b57277f9680ae7c99eedd55ad20"
+  },
+  "why": "The token position resolution route claims it needs no change to the existing patching path. These are the hashes it was built against. hooks.py as a file is NOT pinned because another route is adding patch_project_out to it tonight; the function this route depends on is pinned separately."
+}

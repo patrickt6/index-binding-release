@@ -1,0 +1,123 @@
+{
+  "alphas": [
+    1.0,
+    2.5,
+    5.0,
+    10.0
+  ],
+  "delta_provenance": {
+    "cosine_local_vs_transferred_layer_delta": 1.0,
+    "fit_ids": [
+      "idx-0000-e7af6df6abdf",
+      "idx-0001-0e038435c5d7",
+      "idx-0002-27d0108460e9",
+      "idx-0003-ba80800cdf9d",
+      "idx-0004-f2f705ce7952",
+      "idx-0005-4d63b9311d7c",
+      "idx-0006-dffc66cbf0d2",
+      "idx-0007-42575a897bd5",
+      "idx-0008-f9938eaf0d42",
+      "idx-0009-6e40291f0f32",
+      "idx-0010-4850fba8924d",
+      "idx-0011-86a0dcb6018a",
+      "idx-0012-a699aafa9975",
+      "idx-0013-c2921033eef9",
+      "idx-0014-d3dd15dd001b",
+      "idx-0015-1975f65bfe98",
+      "idx-0016-c06d14d50bc3",
+      "idx-0017-4590737823e0",
+      "idx-0018-c49a6aa8add3",
+      "idx-0019-05ea19b088ca",
+      "idx-0020-aa610e67743c",
+      "idx-0021-d6120907fe3a",
+      "idx-0022-dbe0ed830c0b",
+      "idx-0023-92791e78101d"
+    ],
+    "layer": 12,
+    "legend": "identity",
+    "n_fit_cells": 48,
+    "question": "index",
+    "setdir": "out\\sets\\distinct-60",
+    "sites_fitted_here": [
+      "attn",
+      "mlp"
+    ],
+    "transferred_from": "out/partB/main/delta.pt",
+    "transferred_prior": {
+      "fit_ids": [
+        "idx-0000-e7af6df6abdf",
+        "idx-0001-0e038435c5d7",
+        "idx-0002-27d0108460e9",
+        "idx-0003-ba80800cdf9d",
+        "idx-0004-f2f705ce7952",
+        "idx-0005-4d63b9311d7c",
+        "idx-0006-dffc66cbf0d2",
+        "idx-0007-42575a897bd5",
+        "idx-0008-f9938eaf0d42",
+        "idx-0009-6e40291f0f32",
+        "idx-0010-4850fba8924d",
+        "idx-0011-86a0dcb6018a",
+        "idx-0012-a699aafa9975",
+        "idx-0013-c2921033eef9",
+        "idx-0014-d3dd15dd001b",
+        "idx-0015-1975f65bfe98",
+        "idx-0016-c06d14d50bc3",
+        "idx-0017-4590737823e0",
+        "idx-0018-c49a6aa8add3",
+        "idx-0019-05ea19b088ca",
+        "idx-0020-aa610e67743c",
+        "idx-0021-d6120907fe3a",
+        "idx-0022-dbe0ed830c0b",
+        "idx-0023-92791e78101d"
+      ],
+      "layers": [
+        0,
+        2,
+        4,
+        6,
+        8,
+        10,
+        12,
+        14,
+        16,
+        18,
+        20,
+        22,
+        24,
+        26
+      ],
+      "legend": "identity",
+      "n_fit_cells": 48,
+      "question": "index",
+      "setdir": "out\\sets\\distinct-60",
+      "transferred_from": null
+    }
+  },
+  "layer": 12,
+  "read_decomposition": {
+    "cosine_attn_plus_mlp_vs_layer": 0.42884165048599243,
+    "cosine_attn_vs_layer": 0.19017036259174347,
+    "cosine_attn_vs_mlp": -0.48812079429626465,
+    "cosine_mlp_vs_layer": 0.2431202381849289,
+    "norm_fraction_attn": 0.4032636200380074,
+    "norm_fraction_mlp": 0.414661342123777,
+    "note": "The layer's slot delta is NOT the sum of the two sublayer slot deltas in general: the layer delta accumulates everything the residual stream already carried on entry to the layer, and the MLP is fed a layer-normed input. These numbers describe alignment and relative size, not an exact budget, and must not be reported as one."
+  },
+  "site_report": {
+    "attn": {
+      "delta_norm": 5.591136932373047,
+      "n_fit_cells": 48,
+      "token_norm_mean": 10.210691014925638
+    },
+    "layer": {
+      "delta_norm": 13.86471939086914,
+      "n_fit_cells": 48,
+      "token_norm_mean": 63.57506926854452
+    },
+    "mlp": {
+      "delta_norm": 5.7491631507873535,
+      "n_fit_cells": 48,
+      "token_norm_mean": 19.362401088078816
+    }
+  }
+}

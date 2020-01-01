@@ -1,0 +1,724 @@
+{
+  "tool": "read_battery.py",
+  "rule_source": "04-research/_FINAL-PUSH/a pre-registration note kept outside this bundle sections 4 and 6",
+  "reading_order": "mass, letter share, accuracy, then flip rate (flip rate is part of no branch)",
+  "gates": {
+    "gate1_mass_gate": 0.9,
+    "gate2_constant_answer_gate": 0.85,
+    "gate3_task_inversion_gate": 0.25,
+    "gate4_dose_tolerance": 0.1,
+    "cosine_flag": 0.67,
+    "expected_rows": 72,
+    "expected_items": 36,
+    "pooled_row_signature": 144
+  },
+  "dose_ladder": [
+    1.5,
+    3.0,
+    4.5,
+    6.0,
+    8.0,
+    11.0,
+    15.0,
+    21.0
+  ],
+  "derivations": {
+    "letter_share": "letter_share is DERIVED by this tool as max(Counter(chosen).values()) / n_rows over the stored rows, matching tools/provenance_ledger.py:115. It is not read from any stored summary field.",
+    "accuracy": "accuracy is DERIVED as mean(chosen == gt_label) over the stored rows.",
+    "mean_on_label_mass": "mean_on_label_mass is DERIVED as the mean of the per-row on_label_mass field. The value stored in the condition summary is quoted beside it and any disagreement is flagged rather than reconciled.",
+    "realised_dose": "realised dose is DERIVED as abs(alpha) * ||d(arm, layer)|| using payload.geometry.norms from THIS artifact, never a banked norm table. Control variants are norm matched to the real arm by construction, so the same arm norm is used for them."
+  },
+  "any_reading_unverified": false,
+  "artifacts": [
+    {
+      "artifact": "..\\g1-norms\\contrastive.json",
+      "hash_verified": true,
+      "integrity_message": null,
+      "reading_unverified": false,
+      "schema_version": "idxbind-artifact-1",
+      "written_utc": "[redacted for release]",
+      "model_id": "Qwen/Qwen2.5-VL-3B-Instruct",
+      "layers": [
+        27,
+        29,
+        31
+      ],
+      "alphas": [
+        -3.0,
+        -2.0,
+        -1.0,
+        1.0,
+        2.0,
+        3.0
+      ],
+      "prereg": "a pre-registration note kept outside this bundle",
+      "human_signed": false,
+      "is_stub": false,
+      "script_auto_verdict": "NOT COMPUTED BY SCRIPT. The reading rule is in the pre-registration and is applied by a human.",
+      "script_auto_verdict_status": "HINT ONLY. Never the answer.",
+      "has_causal_stage": false,
+      "geometry_only": true,
+      "conditions": [],
+      "cosines": [
+        {
+          "artifact": "..\\g1-norms\\contrastive.json",
+          "pair": "C1_legend",
+          "layer": "27",
+          "cosine": -0.769843578338623,
+          "above_0_67": true,
+          "note": "abs cosine above 0.67. A comparison between these two arms cannot be resolved by a dose grid whose finest step is 1.5x."
+        },
+        {
+          "artifact": "..\\g1-norms\\contrastive.json",
+          "pair": "C1_legend",
+          "layer": "29",
+          "cosine": -0.751428484916687,
+          "above_0_67": true,
+          "note": "abs cosine above 0.67. A comparison between these two arms cannot be resolved by a dose grid whose finest step is 1.5x."
+        },
+        {
+          "artifact": "..\\g1-norms\\contrastive.json",
+          "pair": "C1_legend",
+          "layer": "31",
+          "cosine": -0.8305068612098694,
+          "above_0_67": true,
+          "note": "abs cosine above 0.67. A comparison between these two arms cannot be resolved by a dose grid whose finest step is 1.5x."
+        },
+        {
+          "artifact": "..\\g1-norms\\contrastive.json",
+          "pair": "C2_grey_B1",
+          "layer": "27",
+          "cosine": -0.11915965378284454,
+          "above_0_67": false,
+          "note": ""
+        },
+        {
+          "artifact": "..\\g1-norms\\contrastive.json",
+          "pair": "C2_grey_B1",
+          "layer": "29",
+          "cosine": -0.10588875412940979,
+          "above_0_67": false,
+          "note": ""
+        },
+        {
+          "artifact": "..\\g1-norms\\contrastive.json",
+          "pair": "C2_grey_B1",
+          "layer": "31",
+          "cosine": -0.08279401808977127,
+          "above_0_67": false,
+          "note": ""
+        },
+        {
+          "artifact": "..\\g1-norms\\contrastive.json",
+          "pair": "C2_noimg_A",
+          "layer": "27",
+          "cosine": -0.0005403452669270337,
+          "above_0_67": false,
+          "note": ""
+        },
+        {
+          "artifact": "..\\g1-norms\\contrastive.json",
+          "pair": "C2_noimg_A",
+          "layer": "29",
+          "cosine": 0.04396125674247742,
+          "above_0_67": false,
+          "note": ""
+        },
+        {
+          "artifact": "..\\g1-norms\\contrastive.json",
+          "pair": "C2_noimg_A",
+          "layer": "31",
+          "cosine": -0.09720402210950851,
+          "above_0_67": false,
+          "note": ""
+        },
+        {
+          "artifact": "..\\g1-norms\\contrastive.json",
+          "pair": "C3_textonly_B1",
+          "layer": "27",
+          "cosine": -0.13522741198539734,
+          "above_0_67": false,
+          "note": ""
+        },
+        {
+          "artifact": "..\\g1-norms\\contrastive.json",
+          "pair": "C3_textonly_B1",
+          "layer": "29",
+          "cosine": -0.10638034343719482,
+          "above_0_67": false,
+          "note": ""
+        },
+        {
+          "artifact": "..\\g1-norms\\contrastive.json",
+          "pair": "C3_textonly_B1",
+          "layer": "31",
+          "cosine": -0.1533702313899994,
+          "above_0_67": false,
+          "note": ""
+        },
+        {
+          "artifact": "..\\g1-norms\\contrastive.json",
+          "pair": "C5_shuffle_A",
+          "layer": "27",
+          "cosine": 0.3281913697719574,
+          "above_0_67": false,
+          "note": ""
+        },
+        {
+          "artifact": "..\\g1-norms\\contrastive.json",
+          "pair": "C5_shuffle_A",
+          "layer": "29",
+          "cosine": 0.26597943902015686,
+          "above_0_67": false,
+          "note": ""
+        },
+        {
+          "artifact": "..\\g1-norms\\contrastive.json",
+          "pair": "C5_shuffle_A",
+          "layer": "31",
+          "cosine": 0.36793187260627747,
+          "above_0_67": false,
+          "note": ""
+        },
+        {
+          "artifact": "..\\g1-norms\\contrastive.json",
+          "pair": "C5_shuffle_B1",
+          "layer": "27",
+          "cosine": 0.17074987292289734,
+          "above_0_67": false,
+          "note": ""
+        },
+        {
+          "artifact": "..\\g1-norms\\contrastive.json",
+          "pair": "C5_shuffle_B1",
+          "layer": "29",
+          "cosine": 0.12559980154037476,
+          "above_0_67": false,
+          "note": ""
+        },
+        {
+          "artifact": "..\\g1-norms\\contrastive.json",
+          "pair": "C5_shuffle_B1",
+          "layer": "31",
+          "cosine": 0.2275821566581726,
+          "above_0_67": false,
+          "note": ""
+        },
+        {
+          "artifact": "..\\g1-norms\\contrastive.json",
+          "pair": "C5_shuffle_C1",
+          "layer": "27",
+          "cosine": 0.4519585967063904,
+          "above_0_67": false,
+          "note": ""
+        },
+        {
+          "artifact": "..\\g1-norms\\contrastive.json",
+          "pair": "C5_shuffle_C1",
+          "layer": "29",
+          "cosine": 0.36195215582847595,
+          "above_0_67": false,
+          "note": ""
+        },
+        {
+          "artifact": "..\\g1-norms\\contrastive.json",
+          "pair": "C5_shuffle_C1",
+          "layer": "31",
+          "cosine": 0.5153625011444092,
+          "above_0_67": false,
+          "note": ""
+        },
+        {
+          "artifact": "..\\g1-norms\\contrastive.json",
+          "pair": "armA_slot_vs_letter",
+          "layer": "27",
+          "cosine": -0.030833428725600243,
+          "above_0_67": false,
+          "note": ""
+        },
+        {
+          "artifact": "..\\g1-norms\\contrastive.json",
+          "pair": "armA_slot_vs_letter",
+          "layer": "29",
+          "cosine": 0.0010430363472551107,
+          "above_0_67": false,
+          "note": ""
+        },
+        {
+          "artifact": "..\\g1-norms\\contrastive.json",
+          "pair": "armA_slot_vs_letter",
+          "layer": "31",
+          "cosine": 0.12671388685703278,
+          "above_0_67": false,
+          "note": ""
+        },
+        {
+          "artifact": "..\\g1-norms\\contrastive.json",
+          "pair": "armA_vs_armB1",
+          "layer": "27",
+          "cosine": 0.9917848706245422,
+          "above_0_67": true,
+          "note": "abs cosine above 0.67. A comparison between these two arms cannot be resolved by a dose grid whose finest step is 1.5x."
+        },
+        {
+          "artifact": "..\\g1-norms\\contrastive.json",
+          "pair": "armA_vs_armB1",
+          "layer": "29",
+          "cosine": 0.9902389645576477,
+          "above_0_67": true,
+          "note": "abs cosine above 0.67. A comparison between these two arms cannot be resolved by a dose grid whose finest step is 1.5x."
+        },
+        {
+          "artifact": "..\\g1-norms\\contrastive.json",
+          "pair": "armA_vs_armB1",
+          "layer": "31",
+          "cosine": 0.9937813878059387,
+          "above_0_67": true,
+          "note": "abs cosine above 0.67. A comparison between these two arms cannot be resolved by a dose grid whose finest step is 1.5x."
+        },
+        {
+          "artifact": "..\\g1-norms\\contrastive.json",
+          "pair": "armA_vs_armB2",
+          "layer": "27",
+          "cosine": -0.47344133257865906,
+          "above_0_67": false,
+          "note": ""
+        },
+        {
+          "artifact": "..\\g1-norms\\contrastive.json",
+          "pair": "armA_vs_armB2",
+          "layer": "29",
+          "cosine": -0.4325898587703705,
+          "above_0_67": false,
+          "note": ""
+        },
+        {
+          "artifact": "..\\g1-norms\\contrastive.json",
+          "pair": "armA_vs_armB2",
+          "layer": "31",
+          "cosine": -0.43459898233413696,
+          "above_0_67": false,
+          "note": ""
+        },
+        {
+          "artifact": "..\\g1-norms\\contrastive.json",
+          "pair": "armA_vs_armC1",
+          "layer": "27",
+          "cosine": 0.9881807565689087,
+          "above_0_67": true,
+          "note": "abs cosine above 0.67. A comparison between these two arms cannot be resolved by a dose grid whose finest step is 1.5x."
+        },
+        {
+          "artifact": "..\\g1-norms\\contrastive.json",
+          "pair": "armA_vs_armC1",
+          "layer": "29",
+          "cosine": 0.985868513584137,
+          "above_0_67": true,
+          "note": "abs cosine above 0.67. A comparison between these two arms cannot be resolved by a dose grid whose finest step is 1.5x."
+        },
+        {
+          "artifact": "..\\g1-norms\\contrastive.json",
+          "pair": "armA_vs_armC1",
+          "layer": "31",
+          "cosine": 0.9880048036575317,
+          "above_0_67": true,
+          "note": "abs cosine above 0.67. A comparison between these two arms cannot be resolved by a dose grid whose finest step is 1.5x."
+        },
+        {
+          "artifact": "..\\g1-norms\\contrastive.json",
+          "pair": "armA_vs_armC2",
+          "layer": "27",
+          "cosine": 0.6533706188201904,
+          "above_0_67": false,
+          "note": ""
+        },
+        {
+          "artifact": "..\\g1-norms\\contrastive.json",
+          "pair": "armA_vs_armC2",
+          "layer": "29",
+          "cosine": 0.573580265045166,
+          "above_0_67": false,
+          "note": ""
+        },
+        {
+          "artifact": "..\\g1-norms\\contrastive.json",
+          "pair": "armA_vs_armC2",
+          "layer": "31",
+          "cosine": 0.5427234172821045,
+          "above_0_67": false,
+          "note": ""
+        },
+        {
+          "artifact": "..\\g1-norms\\contrastive.json",
+          "pair": "armAletter_vs_armA",
+          "layer": "27",
+          "cosine": 0.9394928216934204,
+          "above_0_67": true,
+          "note": "abs cosine above 0.67. A comparison between these two arms cannot be resolved by a dose grid whose finest step is 1.5x."
+        },
+        {
+          "artifact": "..\\g1-norms\\contrastive.json",
+          "pair": "armAletter_vs_armA",
+          "layer": "29",
+          "cosine": 0.9358416795730591,
+          "above_0_67": true,
+          "note": "abs cosine above 0.67. A comparison between these two arms cannot be resolved by a dose grid whose finest step is 1.5x."
+        },
+        {
+          "artifact": "..\\g1-norms\\contrastive.json",
+          "pair": "armAletter_vs_armA",
+          "layer": "31",
+          "cosine": 0.959780216217041,
+          "above_0_67": true,
+          "note": "abs cosine above 0.67. A comparison between these two arms cannot be resolved by a dose grid whose finest step is 1.5x."
+        },
+        {
+          "artifact": "..\\g1-norms\\contrastive.json",
+          "pair": "armAletter_vs_armAsw",
+          "layer": "27",
+          "cosine": -0.9419011473655701,
+          "above_0_67": true,
+          "note": "abs cosine above 0.67. A comparison between these two arms cannot be resolved by a dose grid whose finest step is 1.5x."
+        },
+        {
+          "artifact": "..\\g1-norms\\contrastive.json",
+          "pair": "armAletter_vs_armAsw",
+          "layer": "29",
+          "cosine": -0.935750424861908,
+          "above_0_67": true,
+          "note": "abs cosine above 0.67. A comparison between these two arms cannot be resolved by a dose grid whose finest step is 1.5x."
+        },
+        {
+          "artifact": "..\\g1-norms\\contrastive.json",
+          "pair": "armAletter_vs_armAsw",
+          "layer": "31",
+          "cosine": -0.9534855484962463,
+          "above_0_67": true,
+          "note": "abs cosine above 0.67. A comparison between these two arms cannot be resolved by a dose grid whose finest step is 1.5x."
+        },
+        {
+          "artifact": "..\\g1-norms\\contrastive.json",
+          "pair": "armAslot_vs_armA",
+          "layer": "27",
+          "cosine": 0.31343790888786316,
+          "above_0_67": false,
+          "note": ""
+        },
+        {
+          "artifact": "..\\g1-norms\\contrastive.json",
+          "pair": "armAslot_vs_armA",
+          "layer": "29",
+          "cosine": 0.3533965051174164,
+          "above_0_67": false,
+          "note": ""
+        },
+        {
+          "artifact": "..\\g1-norms\\contrastive.json",
+          "pair": "armAslot_vs_armA",
+          "layer": "31",
+          "cosine": 0.4001067280769348,
+          "above_0_67": false,
+          "note": ""
+        },
+        {
+          "artifact": "..\\g1-norms\\contrastive.json",
+          "pair": "armAslot_vs_armAsw",
+          "layer": "27",
+          "cosine": 0.3647727072238922,
+          "above_0_67": false,
+          "note": ""
+        },
+        {
+          "artifact": "..\\g1-norms\\contrastive.json",
+          "pair": "armAslot_vs_armAsw",
+          "layer": "29",
+          "cosine": 0.3516870141029358,
+          "above_0_67": false,
+          "note": ""
+        },
+        {
+          "artifact": "..\\g1-norms\\contrastive.json",
+          "pair": "armAslot_vs_armAsw",
+          "layer": "31",
+          "cosine": 0.17818915843963623,
+          "above_0_67": false,
+          "note": ""
+        },
+        {
+          "artifact": "..\\g1-norms\\contrastive.json",
+          "pair": "armAsw_vs_armB1",
+          "layer": "27",
+          "cosine": -0.7755928635597229,
+          "above_0_67": true,
+          "note": "abs cosine above 0.67. A comparison between these two arms cannot be resolved by a dose grid whose finest step is 1.5x."
+        },
+        {
+          "artifact": "..\\g1-norms\\contrastive.json",
+          "pair": "armAsw_vs_armB1",
+          "layer": "29",
+          "cosine": -0.7516176700592041,
+          "above_0_67": true,
+          "note": "abs cosine above 0.67. A comparison between these two arms cannot be resolved by a dose grid whose finest step is 1.5x."
+        },
+        {
+          "artifact": "..\\g1-norms\\contrastive.json",
+          "pair": "armAsw_vs_armB1",
+          "layer": "31",
+          "cosine": -0.8293408751487732,
+          "above_0_67": true,
+          "note": "abs cosine above 0.67. A comparison between these two arms cannot be resolved by a dose grid whose finest step is 1.5x."
+        },
+        {
+          "artifact": "..\\g1-norms\\contrastive.json",
+          "pair": "armAsw_vs_armB2",
+          "layer": "27",
+          "cosine": 0.4276198148727417,
+          "above_0_67": false,
+          "note": ""
+        },
+        {
+          "artifact": "..\\g1-norms\\contrastive.json",
+          "pair": "armAsw_vs_armB2",
+          "layer": "29",
+          "cosine": 0.3460014760494232,
+          "above_0_67": false,
+          "note": ""
+        },
+        {
+          "artifact": "..\\g1-norms\\contrastive.json",
+          "pair": "armAsw_vs_armB2",
+          "layer": "31",
+          "cosine": 0.3548714816570282,
+          "above_0_67": false,
+          "note": ""
+        },
+        {
+          "artifact": "..\\g1-norms\\contrastive.json",
+          "pair": "armAsw_vs_armC1",
+          "layer": "27",
+          "cosine": -0.7449139952659607,
+          "above_0_67": true,
+          "note": "abs cosine above 0.67. A comparison between these two arms cannot be resolved by a dose grid whose finest step is 1.5x."
+        },
+        {
+          "artifact": "..\\g1-norms\\contrastive.json",
+          "pair": "armAsw_vs_armC1",
+          "layer": "29",
+          "cosine": -0.7158415913581848,
+          "above_0_67": true,
+          "note": "abs cosine above 0.67. A comparison between these two arms cannot be resolved by a dose grid whose finest step is 1.5x."
+        },
+        {
+          "artifact": "..\\g1-norms\\contrastive.json",
+          "pair": "armAsw_vs_armC1",
+          "layer": "31",
+          "cosine": -0.7893585562705994,
+          "above_0_67": true,
+          "note": "abs cosine above 0.67. A comparison between these two arms cannot be resolved by a dose grid whose finest step is 1.5x."
+        },
+        {
+          "artifact": "..\\g1-norms\\contrastive.json",
+          "pair": "armAsw_vs_armC2",
+          "layer": "27",
+          "cosine": -0.5320540070533752,
+          "above_0_67": false,
+          "note": ""
+        },
+        {
+          "artifact": "..\\g1-norms\\contrastive.json",
+          "pair": "armAsw_vs_armC2",
+          "layer": "29",
+          "cosine": -0.42331787943840027,
+          "above_0_67": false,
+          "note": ""
+        },
+        {
+          "artifact": "..\\g1-norms\\contrastive.json",
+          "pair": "armAsw_vs_armC2",
+          "layer": "31",
+          "cosine": -0.4052457809448242,
+          "above_0_67": false,
+          "note": ""
+        },
+        {
+          "artifact": "..\\g1-norms\\contrastive.json",
+          "pair": "armB1_vs_armB2",
+          "layer": "27",
+          "cosine": -0.4888885021209717,
+          "above_0_67": false,
+          "note": ""
+        },
+        {
+          "artifact": "..\\g1-norms\\contrastive.json",
+          "pair": "armB1_vs_armB2",
+          "layer": "29",
+          "cosine": -0.442476749420166,
+          "above_0_67": false,
+          "note": ""
+        },
+        {
+          "artifact": "..\\g1-norms\\contrastive.json",
+          "pair": "armB1_vs_armB2",
+          "layer": "31",
+          "cosine": -0.44223275780677795,
+          "above_0_67": false,
+          "note": ""
+        },
+        {
+          "artifact": "..\\g1-norms\\contrastive.json",
+          "pair": "armB1_vs_armC1",
+          "layer": "27",
+          "cosine": 0.9799540638923645,
+          "above_0_67": true,
+          "note": "abs cosine above 0.67. A comparison between these two arms cannot be resolved by a dose grid whose finest step is 1.5x."
+        },
+        {
+          "artifact": "..\\g1-norms\\contrastive.json",
+          "pair": "armB1_vs_armC1",
+          "layer": "29",
+          "cosine": 0.9753416776657104,
+          "above_0_67": true,
+          "note": "abs cosine above 0.67. A comparison between these two arms cannot be resolved by a dose grid whose finest step is 1.5x."
+        },
+        {
+          "artifact": "..\\g1-norms\\contrastive.json",
+          "pair": "armB1_vs_armC1",
+          "layer": "31",
+          "cosine": 0.9808214902877808,
+          "above_0_67": true,
+          "note": "abs cosine above 0.67. A comparison between these two arms cannot be resolved by a dose grid whose finest step is 1.5x."
+        },
+        {
+          "artifact": "..\\g1-norms\\contrastive.json",
+          "pair": "armB1_vs_armC2",
+          "layer": "27",
+          "cosine": 0.6572259068489075,
+          "above_0_67": false,
+          "note": ""
+        },
+        {
+          "artifact": "..\\g1-norms\\contrastive.json",
+          "pair": "armB1_vs_armC2",
+          "layer": "29",
+          "cosine": 0.5704259276390076,
+          "above_0_67": false,
+          "note": ""
+        },
+        {
+          "artifact": "..\\g1-norms\\contrastive.json",
+          "pair": "armB1_vs_armC2",
+          "layer": "31",
+          "cosine": 0.5362085103988647,
+          "above_0_67": false,
+          "note": ""
+        },
+        {
+          "artifact": "..\\g1-norms\\contrastive.json",
+          "pair": "armB2_vs_armC1",
+          "layer": "27",
+          "cosine": -0.4590813219547272,
+          "above_0_67": false,
+          "note": ""
+        },
+        {
+          "artifact": "..\\g1-norms\\contrastive.json",
+          "pair": "armB2_vs_armC1",
+          "layer": "29",
+          "cosine": -0.4239994287490845,
+          "above_0_67": false,
+          "note": ""
+        },
+        {
+          "artifact": "..\\g1-norms\\contrastive.json",
+          "pair": "armB2_vs_armC1",
+          "layer": "31",
+          "cosine": -0.4406825304031372,
+          "above_0_67": false,
+          "note": ""
+        },
+        {
+          "artifact": "..\\g1-norms\\contrastive.json",
+          "pair": "armB2_vs_armC2",
+          "layer": "27",
+          "cosine": -0.21732237935066223,
+          "above_0_67": false,
+          "note": ""
+        },
+        {
+          "artifact": "..\\g1-norms\\contrastive.json",
+          "pair": "armB2_vs_armC2",
+          "layer": "29",
+          "cosine": -0.13547098636627197,
+          "above_0_67": false,
+          "note": ""
+        },
+        {
+          "artifact": "..\\g1-norms\\contrastive.json",
+          "pair": "armB2_vs_armC2",
+          "layer": "31",
+          "cosine": -0.09129529446363449,
+          "above_0_67": false,
+          "note": ""
+        },
+        {
+          "artifact": "..\\g1-norms\\contrastive.json",
+          "pair": "armC1_vs_armC2",
+          "layer": "27",
+          "cosine": 0.696234941482544,
+          "above_0_67": true,
+          "note": "abs cosine above 0.67. A comparison between these two arms cannot be resolved by a dose grid whose finest step is 1.5x."
+        },
+        {
+          "artifact": "..\\g1-norms\\contrastive.json",
+          "pair": "armC1_vs_armC2",
+          "layer": "29",
+          "cosine": 0.620503842830658,
+          "above_0_67": false,
+          "note": ""
+        },
+        {
+          "artifact": "..\\g1-norms\\contrastive.json",
+          "pair": "armC1_vs_armC2",
+          "layer": "31",
+          "cosine": 0.5793236494064331,
+          "above_0_67": false,
+          "note": ""
+        }
+      ],
+      "base_rows_stats": null,
+      "verdict": "DEFERRED_TO_OPERATOR"
+    }
+  ],
+  "flags": [
+    {
+      "kind": "VALUE_AT_OR_NEAR_ONE",
+      "artifact": "..\\g1-norms\\contrastive.json",
+      "condition_key": "cosine armA_vs_armB1 L27",
+      "field": "cosine",
+      "value": 0.9917848706245422,
+      "threshold": 0.99,
+      "observation": "[redacted for release]"
+    },
+    {
+      "kind": "VALUE_AT_OR_NEAR_ONE",
+      "artifact": "..\\g1-norms\\contrastive.json",
+      "condition_key": "cosine armA_vs_armB1 L29",
+      "field": "cosine",
+      "value": 0.9902389645576477,
+      "threshold": 0.99,
+      "observation": "[redacted for release]"
+    },
+    {
+      "kind": "VALUE_AT_OR_NEAR_ONE",
+      "artifact": "..\\g1-norms\\contrastive.json",
+      "condition_key": "cosine armA_vs_armB1 L31",
+      "field": "cosine",
+      "value": 0.9937813878059387,
+      "threshold": 0.99,
+      "observation": "[redacted for release]"
+    }
+  ],
+  "gate1_excluded_count": 0,
+  "condition_count": 0,
+  "verdict": "DEFERRED_TO_OPERATOR"
+}

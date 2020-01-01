@@ -1,0 +1,1959 @@
+{
+  "payload": {
+    "attention_implementation_note": "set_attn_implementation('eager')",
+    "build": "one",
+    "delta_provenance": {
+      "fit_ids": [
+        "idx-0000-e7af6df6abdf",
+        "idx-0001-0e038435c5d7",
+        "idx-0002-27d0108460e9",
+        "idx-0003-ba80800cdf9d",
+        "idx-0004-f2f705ce7952",
+        "idx-0005-4d63b9311d7c",
+        "idx-0006-dffc66cbf0d2",
+        "idx-0007-42575a897bd5",
+        "idx-0008-f9938eaf0d42",
+        "idx-0009-6e40291f0f32",
+        "idx-0010-4850fba8924d",
+        "idx-0011-86a0dcb6018a",
+        "idx-0012-a699aafa9975",
+        "idx-0013-c2921033eef9",
+        "idx-0014-d3dd15dd001b",
+        "idx-0015-1975f65bfe98",
+        "idx-0016-c06d14d50bc3",
+        "idx-0017-4590737823e0",
+        "idx-0018-c49a6aa8add3",
+        "idx-0019-05ea19b088ca",
+        "idx-0020-aa610e67743c",
+        "idx-0021-d6120907fe3a",
+        "idx-0022-dbe0ed830c0b",
+        "idx-0023-92791e78101d"
+      ],
+      "layers": [
+        0,
+        2,
+        4,
+        6,
+        8,
+        10,
+        12,
+        14,
+        16,
+        18,
+        20,
+        22,
+        24,
+        26
+      ],
+      "legend": "identity",
+      "n_fit_cells": 48,
+      "question": "index",
+      "setdir": "out\\sets\\distinct-60",
+      "transferred_from": null
+    },
+    "fit_test_disjoint": true,
+    "gradient_checkpointing": false,
+    "human_signed": false,
+    "layers": [
+      12
+    ],
+    "model": {
+      "device": "cuda:0",
+      "dtype": "bfloat16",
+      "is_anchor_model": true,
+      "model_id": "Qwen/Qwen2-VL-7B-Instruct",
+      "preflight": {
+        "cuda_available": true,
+        "device_name": "[redacted for release]",
+        "executable": "[redacted for release]",
+        "torch": "2.11.0",
+        "transformers": "4.57.6",
+        "warnings": []
+      },
+      "scope_note": "Qwen2-VL-7B-Instruct. The intake method description this reimplements ran Qwen2.5-VL-3B-Instruct on MPS. Different model and different size; numbers from the two must never be merged into one table."
+    },
+    "note": "cos(delta, v_grad) > 0 with a negative dT/dalpha is the faithful sign. The null is tight by construction in a space this wide and clearing it is a weak bar; the decomposition in run_decompose.py is the decisive test.",
+    "parameters_frozen": 730,
+    "peak_memory_bytes": 19795770368,
+    "primary_readout": "logit_diff",
+    "readouts": [
+      "logit_diff",
+      "attn_mass"
+    ],
+    "results": {
+      "attn_mass": {
+        "n_fit_cells": 48,
+        "per_cell": [
+          {
+            "cell_index": 0,
+            "dT_dalpha_by_layer": {
+              "12": 0.970390796661377
+            },
+            "grad_norm_by_layer": {
+              "12": 0.01909659057855606
+            },
+            "item_id": "idx-0000-e7af6df6abdf",
+            "n_tokens": 584,
+            "order": [
+              0,
+              1
+            ],
+            "target_value": -1.390625
+          },
+          {
+            "cell_index": 1,
+            "dT_dalpha_by_layer": {
+              "12": 3.4328348636627197
+            },
+            "grad_norm_by_layer": {
+              "12": 0.017876096069812775
+            },
+            "item_id": "idx-0000-e7af6df6abdf",
+            "n_tokens": 584,
+            "order": [
+              1,
+              0
+            ],
+            "target_value": -4.0625
+          },
+          {
+            "cell_index": 2,
+            "dT_dalpha_by_layer": {
+              "12": 1.3869433403015137
+            },
+            "grad_norm_by_layer": {
+              "12": 0.020134393125772476
+            },
+            "item_id": "idx-0001-0e038435c5d7",
+            "n_tokens": 584,
+            "order": [
+              0,
+              1
+            ],
+            "target_value": 5.75
+          },
+          {
+            "cell_index": 3,
+            "dT_dalpha_by_layer": {
+              "12": 3.763742446899414
+            },
+            "grad_norm_by_layer": {
+              "12": 0.016659123823046684
+            },
+            "item_id": "idx-0001-0e038435c5d7",
+            "n_tokens": 584,
+            "order": [
+              1,
+              0
+            ],
+            "target_value": -9.5
+          },
+          {
+            "cell_index": 4,
+            "dT_dalpha_by_layer": {
+              "12": 1.422079086303711
+            },
+            "grad_norm_by_layer": {
+              "12": 0.019693681970238686
+            },
+            "item_id": "idx-0002-27d0108460e9",
+            "n_tokens": 585,
+            "order": [
+              0,
+              1
+            ],
+            "target_value": 2.09375
+          },
+          {
+            "cell_index": 5,
+            "dT_dalpha_by_layer": {
+              "12": 3.0537638664245605
+            },
+            "grad_norm_by_layer": {
+              "12": 0.016326775774359703
+            },
+            "item_id": "idx-0002-27d0108460e9",
+            "n_tokens": 585,
+            "order": [
+              1,
+              0
+            ],
+            "target_value": -5.9375
+          },
+          {
+            "cell_index": 6,
+            "dT_dalpha_by_layer": {
+              "12": 0.5080232620239258
+            },
+            "grad_norm_by_layer": {
+              "12": 0.019489243626594543
+            },
+            "item_id": "idx-0003-ba80800cdf9d",
+            "n_tokens": 585,
+            "order": [
+              0,
+              1
+            ],
+            "target_value": 0.43359375
+          },
+          {
+            "cell_index": 7,
+            "dT_dalpha_by_layer": {
+              "12": 3.271982431411743
+            },
+            "grad_norm_by_layer": {
+              "12": 0.015493035316467285
+            },
+            "item_id": "idx-0003-ba80800cdf9d",
+            "n_tokens": 585,
+            "order": [
+              1,
+              0
+            ],
+            "target_value": -2.609375
+          },
+          {
+            "cell_index": 8,
+            "dT_dalpha_by_layer": {
+              "12": 1.4154624938964844
+            },
+            "grad_norm_by_layer": {
+              "12": 0.020433751866221428
+            },
+            "item_id": "idx-0004-f2f705ce7952",
+            "n_tokens": 584,
+            "order": [
+              0,
+              1
+            ],
+            "target_value": 4.625
+          },
+          {
+            "cell_index": 9,
+            "dT_dalpha_by_layer": {
+              "12": 3.6914076805114746
+            },
+            "grad_norm_by_layer": {
+              "12": 0.016620250418782234
+            },
+            "item_id": "idx-0004-f2f705ce7952",
+            "n_tokens": 584,
+            "order": [
+              1,
+              0
+            ],
+            "target_value": -6.71875
+          },
+          {
+            "cell_index": 10,
+            "dT_dalpha_by_layer": {
+              "12": 0.34357357025146484
+            },
+            "grad_norm_by_layer": {
+              "12": 0.019167808815836906
+            },
+            "item_id": "idx-0005-4d63b9311d7c",
+            "n_tokens": 584,
+            "order": [
+              0,
+              1
+            ],
+            "target_value": -3.375
+          },
+          {
+            "cell_index": 11,
+            "dT_dalpha_by_layer": {
+              "12": 3.576655387878418
+            },
+            "grad_norm_by_layer": {
+              "12": 0.018314717337489128
+            },
+            "item_id": "idx-0005-4d63b9311d7c",
+            "n_tokens": 584,
+            "order": [
+              1,
+              0
+            ],
+            "target_value": -2.46875
+          },
+          {
+            "cell_index": 12,
+            "dT_dalpha_by_layer": {
+              "12": -0.012063026428222656
+            },
+            "grad_norm_by_layer": {
+              "12": 0.01731158047914505
+            },
+            "item_id": "idx-0006-dffc66cbf0d2",
+            "n_tokens": 584,
+            "order": [
+              0,
+              1
+            ],
+            "target_value": 1.0859375
+          },
+          {
+            "cell_index": 13,
+            "dT_dalpha_by_layer": {
+              "12": 2.7519540786743164
+            },
+            "grad_norm_by_layer": {
+              "12": 0.015417744405567646
+            },
+            "item_id": "idx-0006-dffc66cbf0d2",
+            "n_tokens": 584,
+            "order": [
+              1,
+              0
+            ],
+            "target_value": -5.84375
+          },
+          {
+            "cell_index": 14,
+            "dT_dalpha_by_layer": {
+              "12": 1.0776519775390625
+            },
+            "grad_norm_by_layer": {
+              "12": 0.01993362046778202
+            },
+            "item_id": "idx-0007-42575a897bd5",
+            "n_tokens": 584,
+            "order": [
+              0,
+              1
+            ],
+            "target_value": 4.0625
+          },
+          {
+            "cell_index": 15,
+            "dT_dalpha_by_layer": {
+              "12": 3.0317869186401367
+            },
+            "grad_norm_by_layer": {
+              "12": 0.015660524368286133
+            },
+            "item_id": "idx-0007-42575a897bd5",
+            "n_tokens": 584,
+            "order": [
+              1,
+              0
+            ],
+            "target_value": -6.625
+          },
+          {
+            "cell_index": 16,
+            "dT_dalpha_by_layer": {
+              "12": 1.462803840637207
+            },
+            "grad_norm_by_layer": {
+              "12": 0.02009078860282898
+            },
+            "item_id": "idx-0008-f9938eaf0d42",
+            "n_tokens": 584,
+            "order": [
+              0,
+              1
+            ],
+            "target_value": 2.78125
+          },
+          {
+            "cell_index": 17,
+            "dT_dalpha_by_layer": {
+              "12": 3.2903084754943848
+            },
+            "grad_norm_by_layer": {
+              "12": 0.016318000853061676
+            },
+            "item_id": "idx-0008-f9938eaf0d42",
+            "n_tokens": 584,
+            "order": [
+              1,
+              0
+            ],
+            "target_value": -6.75
+          },
+          {
+            "cell_index": 18,
+            "dT_dalpha_by_layer": {
+              "12": 0.9378829002380371
+            },
+            "grad_norm_by_layer": {
+              "12": 0.018692633137106895
+            },
+            "item_id": "idx-0009-6e40291f0f32",
+            "n_tokens": 584,
+            "order": [
+              0,
+              1
+            ],
+            "target_value": 1.8671875
+          },
+          {
+            "cell_index": 19,
+            "dT_dalpha_by_layer": {
+              "12": 3.9679362773895264
+            },
+            "grad_norm_by_layer": {
+              "12": 0.018686145544052124
+            },
+            "item_id": "idx-0009-6e40291f0f32",
+            "n_tokens": 584,
+            "order": [
+              1,
+              0
+            ],
+            "target_value": -5.75
+          },
+          {
+            "cell_index": 20,
+            "dT_dalpha_by_layer": {
+              "12": 0.528717041015625
+            },
+            "grad_norm_by_layer": {
+              "12": 0.018072418868541718
+            },
+            "item_id": "idx-0010-4850fba8924d",
+            "n_tokens": 585,
+            "order": [
+              0,
+              1
+            ],
+            "target_value": 2.78125
+          },
+          {
+            "cell_index": 21,
+            "dT_dalpha_by_layer": {
+              "12": 2.6873321533203125
+            },
+            "grad_norm_by_layer": {
+              "12": 0.015061215497553349
+            },
+            "item_id": "idx-0010-4850fba8924d",
+            "n_tokens": 585,
+            "order": [
+              1,
+              0
+            ],
+            "target_value": -5.25
+          },
+          {
+            "cell_index": 22,
+            "dT_dalpha_by_layer": {
+              "12": 0.16642332077026367
+            },
+            "grad_norm_by_layer": {
+              "12": 0.01715182326734066
+            },
+            "item_id": "idx-0011-86a0dcb6018a",
+            "n_tokens": 585,
+            "order": [
+              0,
+              1
+            ],
+            "target_value": -0.01953125
+          },
+          {
+            "cell_index": 23,
+            "dT_dalpha_by_layer": {
+              "12": 2.983577013015747
+            },
+            "grad_norm_by_layer": {
+              "12": 0.015877462923526764
+            },
+            "item_id": "idx-0011-86a0dcb6018a",
+            "n_tokens": 585,
+            "order": [
+              1,
+              0
+            ],
+            "target_value": -4.25
+          },
+          {
+            "cell_index": 24,
+            "dT_dalpha_by_layer": {
+              "12": 1.3180580139160156
+            },
+            "grad_norm_by_layer": {
+              "12": 0.020227031782269478
+            },
+            "item_id": "idx-0012-a699aafa9975",
+            "n_tokens": 584,
+            "order": [
+              0,
+              1
+            ],
+            "target_value": -1.7421875
+          },
+          {
+            "cell_index": 25,
+            "dT_dalpha_by_layer": {
+              "12": 5.286901950836182
+            },
+            "grad_norm_by_layer": {
+              "12": 0.01839161477982998
+            },
+            "item_id": "idx-0012-a699aafa9975",
+            "n_tokens": 584,
+            "order": [
+              1,
+              0
+            ],
+            "target_value": -3.5625
+          },
+          {
+            "cell_index": 26,
+            "dT_dalpha_by_layer": {
+              "12": 1.565396785736084
+            },
+            "grad_norm_by_layer": {
+              "12": 0.017955096438527107
+            },
+            "item_id": "idx-0013-c2921033eef9",
+            "n_tokens": 584,
+            "order": [
+              0,
+              1
+            ],
+            "target_value": -1.015625
+          },
+          {
+            "cell_index": 27,
+            "dT_dalpha_by_layer": {
+              "12": 3.5394644737243652
+            },
+            "grad_norm_by_layer": {
+              "12": 0.015785928815603256
+            },
+            "item_id": "idx-0013-c2921033eef9",
+            "n_tokens": 584,
+            "order": [
+              1,
+              0
+            ],
+            "target_value": -5.78125
+          },
+          {
+            "cell_index": 28,
+            "dT_dalpha_by_layer": {
+              "12": 1.2597441673278809
+            },
+            "grad_norm_by_layer": {
+              "12": 0.020985087379813194
+            },
+            "item_id": "idx-0014-d3dd15dd001b",
+            "n_tokens": 584,
+            "order": [
+              0,
+              1
+            ],
+            "target_value": 1.2890625
+          },
+          {
+            "cell_index": 29,
+            "dT_dalpha_by_layer": {
+              "12": 3.708310604095459
+            },
+            "grad_norm_by_layer": {
+              "12": 0.017542365938425064
+            },
+            "item_id": "idx-0014-d3dd15dd001b",
+            "n_tokens": 584,
+            "order": [
+              1,
+              0
+            ],
+            "target_value": -7.625
+          },
+          {
+            "cell_index": 30,
+            "dT_dalpha_by_layer": {
+              "12": 2.1396427154541016
+            },
+            "grad_norm_by_layer": {
+              "12": 0.01909807324409485
+            },
+            "item_id": "idx-0015-1975f65bfe98",
+            "n_tokens": 585,
+            "order": [
+              0,
+              1
+            ],
+            "target_value": -0.8046875
+          },
+          {
+            "cell_index": 31,
+            "dT_dalpha_by_layer": {
+              "12": 3.4731268882751465
+            },
+            "grad_norm_by_layer": {
+              "12": 0.01662042923271656
+            },
+            "item_id": "idx-0015-1975f65bfe98",
+            "n_tokens": 585,
+            "order": [
+              1,
+              0
+            ],
+            "target_value": -2.984375
+          },
+          {
+            "cell_index": 32,
+            "dT_dalpha_by_layer": {
+              "12": 1.446537971496582
+            },
+            "grad_norm_by_layer": {
+              "12": 0.01884942688047886
+            },
+            "item_id": "idx-0016-c06d14d50bc3",
+            "n_tokens": 584,
+            "order": [
+              0,
+              1
+            ],
+            "target_value": -4.25
+          },
+          {
+            "cell_index": 33,
+            "dT_dalpha_by_layer": {
+              "12": 4.485891342163086
+            },
+            "grad_norm_by_layer": {
+              "12": 0.017551342025399208
+            },
+            "item_id": "idx-0016-c06d14d50bc3",
+            "n_tokens": 584,
+            "order": [
+              1,
+              0
+            ],
+            "target_value": -2.828125
+          },
+          {
+            "cell_index": 34,
+            "dT_dalpha_by_layer": {
+              "12": 1.0802488327026367
+            },
+            "grad_norm_by_layer": {
+              "12": 0.019564466550946236
+            },
+            "item_id": "idx-0017-4590737823e0",
+            "n_tokens": 584,
+            "order": [
+              0,
+              1
+            ],
+            "target_value": -0.9296875
+          },
+          {
+            "cell_index": 35,
+            "dT_dalpha_by_layer": {
+              "12": 3.7271504402160645
+            },
+            "grad_norm_by_layer": {
+              "12": 0.017839273437857628
+            },
+            "item_id": "idx-0017-4590737823e0",
+            "n_tokens": 584,
+            "order": [
+              1,
+              0
+            ],
+            "target_value": -3.1875
+          },
+          {
+            "cell_index": 36,
+            "dT_dalpha_by_layer": {
+              "12": 1.5429773330688477
+            },
+            "grad_norm_by_layer": {
+              "12": 0.02195584401488304
+            },
+            "item_id": "idx-0018-c49a6aa8add3",
+            "n_tokens": 584,
+            "order": [
+              0,
+              1
+            ],
+            "target_value": -2.984375
+          },
+          {
+            "cell_index": 37,
+            "dT_dalpha_by_layer": {
+              "12": 5.809732913970947
+            },
+            "grad_norm_by_layer": {
+              "12": 0.019584015011787415
+            },
+            "item_id": "idx-0018-c49a6aa8add3",
+            "n_tokens": 584,
+            "order": [
+              1,
+              0
+            ],
+            "target_value": -0.59375
+          },
+          {
+            "cell_index": 38,
+            "dT_dalpha_by_layer": {
+              "12": 1.6152143478393555
+            },
+            "grad_norm_by_layer": {
+              "12": 0.02004101499915123
+            },
+            "item_id": "idx-0019-05ea19b088ca",
+            "n_tokens": 584,
+            "order": [
+              0,
+              1
+            ],
+            "target_value": -4.90625
+          },
+          {
+            "cell_index": 39,
+            "dT_dalpha_by_layer": {
+              "12": 3.574589252471924
+            },
+            "grad_norm_by_layer": {
+              "12": 0.018209312111139297
+            },
+            "item_id": "idx-0019-05ea19b088ca",
+            "n_tokens": 584,
+            "order": [
+              1,
+              0
+            ],
+            "target_value": -2.28125
+          },
+          {
+            "cell_index": 40,
+            "dT_dalpha_by_layer": {
+              "12": 1.4773449897766113
+            },
+            "grad_norm_by_layer": {
+              "12": 0.021360237151384354
+            },
+            "item_id": "idx-0020-aa610e67743c",
+            "n_tokens": 584,
+            "order": [
+              0,
+              1
+            ],
+            "target_value": -0.109375
+          },
+          {
+            "cell_index": 41,
+            "dT_dalpha_by_layer": {
+              "12": 4.70394229888916
+            },
+            "grad_norm_by_layer": {
+              "12": 0.017797520384192467
+            },
+            "item_id": "idx-0020-aa610e67743c",
+            "n_tokens": 584,
+            "order": [
+              1,
+              0
+            ],
+            "target_value": -4.59375
+          },
+          {
+            "cell_index": 42,
+            "dT_dalpha_by_layer": {
+              "12": 0.9243240356445312
+            },
+            "grad_norm_by_layer": {
+              "12": 0.018720509484410286
+            },
+            "item_id": "idx-0021-d6120907fe3a",
+            "n_tokens": 584,
+            "order": [
+              0,
+              1
+            ],
+            "target_value": -1.3125
+          },
+          {
+            "cell_index": 43,
+            "dT_dalpha_by_layer": {
+              "12": 3.2858800888061523
+            },
+            "grad_norm_by_layer": {
+              "12": 0.017399592325091362
+            },
+            "item_id": "idx-0021-d6120907fe3a",
+            "n_tokens": 584,
+            "order": [
+              1,
+              0
+            ],
+            "target_value": -5.3125
+          },
+          {
+            "cell_index": 44,
+            "dT_dalpha_by_layer": {
+              "12": 1.834634780883789
+            },
+            "grad_norm_by_layer": {
+              "12": 0.02109280228614807
+            },
+            "item_id": "idx-0022-dbe0ed830c0b",
+            "n_tokens": 585,
+            "order": [
+              0,
+              1
+            ],
+            "target_value": 4.03125
+          },
+          {
+            "cell_index": 45,
+            "dT_dalpha_by_layer": {
+              "12": 3.570420742034912
+            },
+            "grad_norm_by_layer": {
+              "12": 0.01588079147040844
+            },
+            "item_id": "idx-0022-dbe0ed830c0b",
+            "n_tokens": 585,
+            "order": [
+              1,
+              0
+            ],
+            "target_value": -6.59375
+          },
+          {
+            "cell_index": 46,
+            "dT_dalpha_by_layer": {
+              "12": 0.7698240280151367
+            },
+            "grad_norm_by_layer": {
+              "12": 0.020200373604893684
+            },
+            "item_id": "idx-0023-92791e78101d",
+            "n_tokens": 584,
+            "order": [
+              0,
+              1
+            ],
+            "target_value": -2.765625
+          },
+          {
+            "cell_index": 47,
+            "dT_dalpha_by_layer": {
+              "12": 4.120506286621094
+            },
+            "grad_norm_by_layer": {
+              "12": 0.01772194728255272
+            },
+            "item_id": "idx-0023-92791e78101d",
+            "n_tokens": 584,
+            "order": [
+              1,
+              0
+            ],
+            "target_value": -2.71875
+          }
+        ],
+        "per_layer": {
+          "12": {
+            "clears_null": false,
+            "cos_delta_vgrad": -0.039125555811127255,
+            "delta_norm": 13.86471939086914,
+            "mean_dT_dalpha": 2.4160632391770682,
+            "n_cells_dT": 48,
+            "n_cells_dT_negative": 1,
+            "null": {
+              "abs_max": 0.044797351469537554,
+              "abs_p95": 0.04073310321382874,
+              "abs_p975": 0.04268308513056237,
+              "max": 0.042381047082137344,
+              "mean": 0.0019927492302425167,
+              "min": -0.044797351469537554,
+              "n_draws": 36,
+              "reading": "[redacted for release]",
+              "seeds": [
+                110456749,
+                278021888,
+                290889894,
+                513999419,
+                561346044,
+                791712563,
+                801787921,
+                830421334,
+                1191521799,
+                1247121548,
+                1248295703,
+                1407768820,
+                1526062110,
+                1546531430,
+                1640303425,
+                1738114200,
+                1742996228,
+                1786457018,
+                1802265093,
+                1988431100,
+                2019841250,
+                2257812599,
+                2420278491,
+                2447291103,
+                2481972786,
+                2876084782,
+                2973392682,
+                3167206259,
+                3232744299,
+                3555656812,
+                3697219497,
+                3736664048,
+                3874276232,
+                3973161059,
+                4087686141,
+                4219885701
+              ],
+              "values": [
+                -0.003504184029817422,
+                -0.020859829599403284,
+                -0.005120519497478816,
+                0.007493191154627543,
+                0.029572558394564505,
+                0.0029679766177901808,
+                0.011827935614352497,
+                -0.044797351469537554,
+                -0.007407428536269999,
+                -0.03078562033625593,
+                0.008294630332267154,
+                0.012712904677542512,
+                0.013559890480342425,
+                0.037556075499518095,
+                -0.0008547797177534624,
+                0.005410424296271881,
+                0.042381047082137344,
+                0.021660644434085538,
+                0.010157548517658155,
+                0.014153225463917122,
+                -0.012612202379990221,
+                -0.00856684455535829,
+                0.005942029077094964,
+                0.027368638609942045,
+                0.00152513069696127,
+                -0.04018378859105921,
+                0.02968019715424408,
+                0.020278258770748424,
+                0.01967700060021136,
+                -0.022152648912397207,
+                0.009456611222205317,
+                0.006324137813508291,
+                -0.014268168531567907,
+                -0.009155111770981434,
+                -0.01725805704139057,
+                -0.028734549251998802
+              ]
+            },
+            "vgrad_raw_mean_norm": 0.017397895455360413
+          }
+        },
+        "sign_convention": "v_grad = normalise( mean over fit cells of ( mean_t g[slot0] - mean_t g[slot1] ) ), where T = logit(slot-0 label) - logit(slot-1 label). A direction the model reads as slot identity has cos(delta, v_grad) > 0 and dT/dalpha < 0.",
+        "status": "RUN"
+      },
+      "logit_diff": {
+        "n_fit_cells": 48,
+        "per_cell": [
+          {
+            "cell_index": 0,
+            "dT_dalpha_by_layer": {
+              "12": 0.24777495861053467
+            },
+            "grad_norm_by_layer": {
+              "12": 0.004720487631857395
+            },
+            "item_id": "idx-0000-e7af6df6abdf",
+            "n_tokens": 584,
+            "order": [
+              0,
+              1
+            ],
+            "target_value": 4.5
+          },
+          {
+            "cell_index": 1,
+            "dT_dalpha_by_layer": {
+              "12": -0.0774141401052475
+            },
+            "grad_norm_by_layer": {
+              "12": 0.00340664922259748
+            },
+            "item_id": "idx-0000-e7af6df6abdf",
+            "n_tokens": 584,
+            "order": [
+              1,
+              0
+            ],
+            "target_value": -5.125
+          },
+          {
+            "cell_index": 2,
+            "dT_dalpha_by_layer": {
+              "12": -0.3449660539627075
+            },
+            "grad_norm_by_layer": {
+              "12": 0.003548796521499753
+            },
+            "item_id": "idx-0001-0e038435c5d7",
+            "n_tokens": 584,
+            "order": [
+              0,
+              1
+            ],
+            "target_value": 6.5
+          },
+          {
+            "cell_index": 3,
+            "dT_dalpha_by_layer": {
+              "12": -0.4519103169441223
+            },
+            "grad_norm_by_layer": {
+              "12": 0.0022101483773440123
+            },
+            "item_id": "idx-0001-0e038435c5d7",
+            "n_tokens": 584,
+            "order": [
+              1,
+              0
+            ],
+            "target_value": -7.0
+          },
+          {
+            "cell_index": 4,
+            "dT_dalpha_by_layer": {
+              "12": -0.4937690198421478
+            },
+            "grad_norm_by_layer": {
+              "12": 0.0057133156806230545
+            },
+            "item_id": "idx-0002-27d0108460e9",
+            "n_tokens": 585,
+            "order": [
+              0,
+              1
+            ],
+            "target_value": 5.5
+          },
+          {
+            "cell_index": 5,
+            "dT_dalpha_by_layer": {
+              "12": -0.18691037595272064
+            },
+            "grad_norm_by_layer": {
+              "12": 0.002701278543099761
+            },
+            "item_id": "idx-0002-27d0108460e9",
+            "n_tokens": 585,
+            "order": [
+              1,
+              0
+            ],
+            "target_value": -6.0
+          },
+          {
+            "cell_index": 6,
+            "dT_dalpha_by_layer": {
+              "12": -1.0702009201049805
+            },
+            "grad_norm_by_layer": {
+              "12": 0.004016859922558069
+            },
+            "item_id": "idx-0003-ba80800cdf9d",
+            "n_tokens": 585,
+            "order": [
+              0,
+              1
+            ],
+            "target_value": 6.25
+          },
+          {
+            "cell_index": 7,
+            "dT_dalpha_by_layer": {
+              "12": -0.31836527585983276
+            },
+            "grad_norm_by_layer": {
+              "12": 0.0023434720933437347
+            },
+            "item_id": "idx-0003-ba80800cdf9d",
+            "n_tokens": 585,
+            "order": [
+              1,
+              0
+            ],
+            "target_value": -6.25
+          },
+          {
+            "cell_index": 8,
+            "dT_dalpha_by_layer": {
+              "12": -0.30986517667770386
+            },
+            "grad_norm_by_layer": {
+              "12": 0.003969676326960325
+            },
+            "item_id": "idx-0004-f2f705ce7952",
+            "n_tokens": 584,
+            "order": [
+              0,
+              1
+            ],
+            "target_value": 6.5
+          },
+          {
+            "cell_index": 9,
+            "dT_dalpha_by_layer": {
+              "12": -0.29247379302978516
+            },
+            "grad_norm_by_layer": {
+              "12": 0.0021408982574939728
+            },
+            "item_id": "idx-0004-f2f705ce7952",
+            "n_tokens": 584,
+            "order": [
+              1,
+              0
+            ],
+            "target_value": -6.9375
+          },
+          {
+            "cell_index": 10,
+            "dT_dalpha_by_layer": {
+              "12": 0.7506874799728394
+            },
+            "grad_norm_by_layer": {
+              "12": 0.005814339965581894
+            },
+            "item_id": "idx-0005-4d63b9311d7c",
+            "n_tokens": 584,
+            "order": [
+              0,
+              1
+            ],
+            "target_value": 4.875
+          },
+          {
+            "cell_index": 11,
+            "dT_dalpha_by_layer": {
+              "12": -0.34291642904281616
+            },
+            "grad_norm_by_layer": {
+              "12": 0.003957857843488455
+            },
+            "item_id": "idx-0005-4d63b9311d7c",
+            "n_tokens": 584,
+            "order": [
+              1,
+              0
+            ],
+            "target_value": -4.5
+          },
+          {
+            "cell_index": 12,
+            "dT_dalpha_by_layer": {
+              "12": 0.21870078146457672
+            },
+            "grad_norm_by_layer": {
+              "12": 0.0028344523161649704
+            },
+            "item_id": "idx-0006-dffc66cbf0d2",
+            "n_tokens": 584,
+            "order": [
+              0,
+              1
+            ],
+            "target_value": 7.0
+          },
+          {
+            "cell_index": 13,
+            "dT_dalpha_by_layer": {
+              "12": -0.22299665212631226
+            },
+            "grad_norm_by_layer": {
+              "12": 0.004078432451933622
+            },
+            "item_id": "idx-0006-dffc66cbf0d2",
+            "n_tokens": 584,
+            "order": [
+              1,
+              0
+            ],
+            "target_value": -5.25
+          },
+          {
+            "cell_index": 14,
+            "dT_dalpha_by_layer": {
+              "12": -0.17256924510002136
+            },
+            "grad_norm_by_layer": {
+              "12": 0.002731707878410816
+            },
+            "item_id": "idx-0007-42575a897bd5",
+            "n_tokens": 584,
+            "order": [
+              0,
+              1
+            ],
+            "target_value": 6.75
+          },
+          {
+            "cell_index": 15,
+            "dT_dalpha_by_layer": {
+              "12": -0.19218596816062927
+            },
+            "grad_norm_by_layer": {
+              "12": 0.001770090777426958
+            },
+            "item_id": "idx-0007-42575a897bd5",
+            "n_tokens": 584,
+            "order": [
+              1,
+              0
+            ],
+            "target_value": -6.625
+          },
+          {
+            "cell_index": 16,
+            "dT_dalpha_by_layer": {
+              "12": -0.05616903305053711
+            },
+            "grad_norm_by_layer": {
+              "12": 0.0030618025921285152
+            },
+            "item_id": "idx-0008-f9938eaf0d42",
+            "n_tokens": 584,
+            "order": [
+              0,
+              1
+            ],
+            "target_value": 7.25
+          },
+          {
+            "cell_index": 17,
+            "dT_dalpha_by_layer": {
+              "12": -0.26482054591178894
+            },
+            "grad_norm_by_layer": {
+              "12": 0.0019776145927608013
+            },
+            "item_id": "idx-0008-f9938eaf0d42",
+            "n_tokens": 584,
+            "order": [
+              1,
+              0
+            ],
+            "target_value": -7.125
+          },
+          {
+            "cell_index": 18,
+            "dT_dalpha_by_layer": {
+              "12": 0.037343382835388184
+            },
+            "grad_norm_by_layer": {
+              "12": 0.002426083665341139
+            },
+            "item_id": "idx-0009-6e40291f0f32",
+            "n_tokens": 584,
+            "order": [
+              0,
+              1
+            ],
+            "target_value": 7.0
+          },
+          {
+            "cell_index": 19,
+            "dT_dalpha_by_layer": {
+              "12": -0.012879885733127594
+            },
+            "grad_norm_by_layer": {
+              "12": 0.0019185934215784073
+            },
+            "item_id": "idx-0009-6e40291f0f32",
+            "n_tokens": 584,
+            "order": [
+              1,
+              0
+            ],
+            "target_value": -6.625
+          },
+          {
+            "cell_index": 20,
+            "dT_dalpha_by_layer": {
+              "12": -0.05478288233280182
+            },
+            "grad_norm_by_layer": {
+              "12": 0.002790015423670411
+            },
+            "item_id": "idx-0010-4850fba8924d",
+            "n_tokens": 585,
+            "order": [
+              0,
+              1
+            ],
+            "target_value": 6.375
+          },
+          {
+            "cell_index": 21,
+            "dT_dalpha_by_layer": {
+              "12": -0.3668214678764343
+            },
+            "grad_norm_by_layer": {
+              "12": 0.002994420239701867
+            },
+            "item_id": "idx-0010-4850fba8924d",
+            "n_tokens": 585,
+            "order": [
+              1,
+              0
+            ],
+            "target_value": -6.0
+          },
+          {
+            "cell_index": 22,
+            "dT_dalpha_by_layer": {
+              "12": -0.049864619970321655
+            },
+            "grad_norm_by_layer": {
+              "12": 0.0032619356643408537
+            },
+            "item_id": "idx-0011-86a0dcb6018a",
+            "n_tokens": 585,
+            "order": [
+              0,
+              1
+            ],
+            "target_value": 6.625
+          },
+          {
+            "cell_index": 23,
+            "dT_dalpha_by_layer": {
+              "12": 0.14799875020980835
+            },
+            "grad_norm_by_layer": {
+              "12": 0.002827752148732543
+            },
+            "item_id": "idx-0011-86a0dcb6018a",
+            "n_tokens": 585,
+            "order": [
+              1,
+              0
+            ],
+            "target_value": -5.875
+          },
+          {
+            "cell_index": 24,
+            "dT_dalpha_by_layer": {
+              "12": 0.8279051780700684
+            },
+            "grad_norm_by_layer": {
+              "12": 0.0039008401799947023
+            },
+            "item_id": "idx-0012-a699aafa9975",
+            "n_tokens": 584,
+            "order": [
+              0,
+              1
+            ],
+            "target_value": 6.625
+          },
+          {
+            "cell_index": 25,
+            "dT_dalpha_by_layer": {
+              "12": -0.32734817266464233
+            },
+            "grad_norm_by_layer": {
+              "12": 0.003259252989664674
+            },
+            "item_id": "idx-0012-a699aafa9975",
+            "n_tokens": 584,
+            "order": [
+              1,
+              0
+            ],
+            "target_value": -5.875
+          },
+          {
+            "cell_index": 26,
+            "dT_dalpha_by_layer": {
+              "12": -0.1005295068025589
+            },
+            "grad_norm_by_layer": {
+              "12": 0.002285061404109001
+            },
+            "item_id": "idx-0013-c2921033eef9",
+            "n_tokens": 584,
+            "order": [
+              0,
+              1
+            ],
+            "target_value": 7.5
+          },
+          {
+            "cell_index": 27,
+            "dT_dalpha_by_layer": {
+              "12": -1.056362509727478
+            },
+            "grad_norm_by_layer": {
+              "12": 0.003855409100651741
+            },
+            "item_id": "idx-0013-c2921033eef9",
+            "n_tokens": 584,
+            "order": [
+              1,
+              0
+            ],
+            "target_value": -5.375
+          },
+          {
+            "cell_index": 28,
+            "dT_dalpha_by_layer": {
+              "12": -0.6131643652915955
+            },
+            "grad_norm_by_layer": {
+              "12": 0.004608707968145609
+            },
+            "item_id": "idx-0014-d3dd15dd001b",
+            "n_tokens": 584,
+            "order": [
+              0,
+              1
+            ],
+            "target_value": 6.125
+          },
+          {
+            "cell_index": 29,
+            "dT_dalpha_by_layer": {
+              "12": -0.6504197120666504
+            },
+            "grad_norm_by_layer": {
+              "12": 0.0029206646140664816
+            },
+            "item_id": "idx-0014-d3dd15dd001b",
+            "n_tokens": 584,
+            "order": [
+              1,
+              0
+            ],
+            "target_value": -6.375
+          },
+          {
+            "cell_index": 30,
+            "dT_dalpha_by_layer": {
+              "12": -0.3052144944667816
+            },
+            "grad_norm_by_layer": {
+              "12": 0.0033705621026456356
+            },
+            "item_id": "idx-0015-1975f65bfe98",
+            "n_tokens": 585,
+            "order": [
+              0,
+              1
+            ],
+            "target_value": 6.375
+          },
+          {
+            "cell_index": 31,
+            "dT_dalpha_by_layer": {
+              "12": -0.5055210590362549
+            },
+            "grad_norm_by_layer": {
+              "12": 0.002616864163428545
+            },
+            "item_id": "idx-0015-1975f65bfe98",
+            "n_tokens": 585,
+            "order": [
+              1,
+              0
+            ],
+            "target_value": -6.5
+          },
+          {
+            "cell_index": 32,
+            "dT_dalpha_by_layer": {
+              "12": -0.24832625687122345
+            },
+            "grad_norm_by_layer": {
+              "12": 0.002877364633604884
+            },
+            "item_id": "idx-0016-c06d14d50bc3",
+            "n_tokens": 584,
+            "order": [
+              0,
+              1
+            ],
+            "target_value": 6.875
+          },
+          {
+            "cell_index": 33,
+            "dT_dalpha_by_layer": {
+              "12": -0.3593510687351227
+            },
+            "grad_norm_by_layer": {
+              "12": 0.002812029095366597
+            },
+            "item_id": "idx-0016-c06d14d50bc3",
+            "n_tokens": 584,
+            "order": [
+              1,
+              0
+            ],
+            "target_value": -6.75
+          },
+          {
+            "cell_index": 34,
+            "dT_dalpha_by_layer": {
+              "12": 0.761252760887146
+            },
+            "grad_norm_by_layer": {
+              "12": 0.0035411613062024117
+            },
+            "item_id": "idx-0017-4590737823e0",
+            "n_tokens": 584,
+            "order": [
+              0,
+              1
+            ],
+            "target_value": 6.75
+          },
+          {
+            "cell_index": 35,
+            "dT_dalpha_by_layer": {
+              "12": -0.1431879997253418
+            },
+            "grad_norm_by_layer": {
+              "12": 0.0020407941192388535
+            },
+            "item_id": "idx-0017-4590737823e0",
+            "n_tokens": 584,
+            "order": [
+              1,
+              0
+            ],
+            "target_value": -6.875
+          },
+          {
+            "cell_index": 36,
+            "dT_dalpha_by_layer": {
+              "12": -0.16556283831596375
+            },
+            "grad_norm_by_layer": {
+              "12": 0.004962645936757326
+            },
+            "item_id": "idx-0018-c49a6aa8add3",
+            "n_tokens": 584,
+            "order": [
+              0,
+              1
+            ],
+            "target_value": 6.0
+          },
+          {
+            "cell_index": 37,
+            "dT_dalpha_by_layer": {
+              "12": -0.719906210899353
+            },
+            "grad_norm_by_layer": {
+              "12": 0.003004176076501608
+            },
+            "item_id": "idx-0018-c49a6aa8add3",
+            "n_tokens": 584,
+            "order": [
+              1,
+              0
+            ],
+            "target_value": -6.625
+          },
+          {
+            "cell_index": 38,
+            "dT_dalpha_by_layer": {
+              "12": 0.7275400161743164
+            },
+            "grad_norm_by_layer": {
+              "12": 0.003942927345633507
+            },
+            "item_id": "idx-0019-05ea19b088ca",
+            "n_tokens": 584,
+            "order": [
+              0,
+              1
+            ],
+            "target_value": 6.25
+          },
+          {
+            "cell_index": 39,
+            "dT_dalpha_by_layer": {
+              "12": -0.5152134299278259
+            },
+            "grad_norm_by_layer": {
+              "12": 0.0039098672568798065
+            },
+            "item_id": "idx-0019-05ea19b088ca",
+            "n_tokens": 584,
+            "order": [
+              1,
+              0
+            ],
+            "target_value": -5.875
+          },
+          {
+            "cell_index": 40,
+            "dT_dalpha_by_layer": {
+              "12": -0.15699779987335205
+            },
+            "grad_norm_by_layer": {
+              "12": 0.00488478085026145
+            },
+            "item_id": "idx-0020-aa610e67743c",
+            "n_tokens": 584,
+            "order": [
+              0,
+              1
+            ],
+            "target_value": 6.125
+          },
+          {
+            "cell_index": 41,
+            "dT_dalpha_by_layer": {
+              "12": -0.17006906867027283
+            },
+            "grad_norm_by_layer": {
+              "12": 0.002336119534447789
+            },
+            "item_id": "idx-0020-aa610e67743c",
+            "n_tokens": 584,
+            "order": [
+              1,
+              0
+            ],
+            "target_value": -7.0
+          },
+          {
+            "cell_index": 42,
+            "dT_dalpha_by_layer": {
+              "12": 0.39591383934020996
+            },
+            "grad_norm_by_layer": {
+              "12": 0.003337327390909195
+            },
+            "item_id": "idx-0021-d6120907fe3a",
+            "n_tokens": 584,
+            "order": [
+              0,
+              1
+            ],
+            "target_value": 7.25
+          },
+          {
+            "cell_index": 43,
+            "dT_dalpha_by_layer": {
+              "12": -0.552178680896759
+            },
+            "grad_norm_by_layer": {
+              "12": 0.0030652733985334635
+            },
+            "item_id": "idx-0021-d6120907fe3a",
+            "n_tokens": 584,
+            "order": [
+              1,
+              0
+            ],
+            "target_value": -6.625
+          },
+          {
+            "cell_index": 44,
+            "dT_dalpha_by_layer": {
+              "12": -0.6212758421897888
+            },
+            "grad_norm_by_layer": {
+              "12": 0.004548954777419567
+            },
+            "item_id": "idx-0022-dbe0ed830c0b",
+            "n_tokens": 585,
+            "order": [
+              0,
+              1
+            ],
+            "target_value": 6.25
+          },
+          {
+            "cell_index": 45,
+            "dT_dalpha_by_layer": {
+              "12": -0.38476884365081787
+            },
+            "grad_norm_by_layer": {
+              "12": 0.00209919735789299
+            },
+            "item_id": "idx-0022-dbe0ed830c0b",
+            "n_tokens": 585,
+            "order": [
+              1,
+              0
+            ],
+            "target_value": -6.625
+          },
+          {
+            "cell_index": 46,
+            "dT_dalpha_by_layer": {
+              "12": -0.023209474980831146
+            },
+            "grad_norm_by_layer": {
+              "12": 0.004282436333596706
+            },
+            "item_id": "idx-0023-92791e78101d",
+            "n_tokens": 584,
+            "order": [
+              0,
+              1
+            ],
+            "target_value": 4.875
+          },
+          {
+            "cell_index": 47,
+            "dT_dalpha_by_layer": {
+              "12": -0.09429247677326202
+            },
+            "grad_norm_by_layer": {
+              "12": 0.0031716888770461082
+            },
+            "item_id": "idx-0023-92791e78101d",
+            "n_tokens": 584,
+            "order": [
+              1,
+              0
+            ],
+            "target_value": -5.875
+          }
+        ],
+        "per_layer": {
+          "12": {
+            "clears_null": false,
+            "cos_delta_vgrad": 0.028924191726602967,
+            "delta_norm": 13.86471939086914,
+            "mean_dT_dalpha": -0.1849930097038547,
+            "n_cells_dT": 48,
+            "n_cells_dT_negative": 39,
+            "null": {
+              "abs_max": 0.03695763103468294,
+              "abs_p95": 0.031948298745735876,
+              "abs_p975": 0.033434006217851794,
+              "max": 0.03162085457964157,
+              "mean": -0.0026977627704526347,
+              "min": -0.03695763103468294,
+              "n_draws": 36,
+              "reading": "[redacted for release]",
+              "seeds": [
+                110456749,
+                278021888,
+                290889894,
+                513999419,
+                561346044,
+                791712563,
+                801787921,
+                830421334,
+                1191521799,
+                1247121548,
+                1248295703,
+                1407768820,
+                1526062110,
+                1546531430,
+                1640303425,
+                1738114200,
+                1742996228,
+                1786457018,
+                1802265093,
+                1988431100,
+                2019841250,
+                2257812599,
+                2420278491,
+                2447291103,
+                2481972786,
+                2876084782,
+                2973392682,
+                3167206259,
+                3232744299,
+                3555656812,
+                3697219497,
+                3736664048,
+                3874276232,
+                3973161059,
+                4087686141,
+                4219885701
+              ],
+              "values": [
+                -0.007074238651217908,
+                0.012280873156891645,
+                0.005740484791700328,
+                -0.017260506742507262,
+                -0.0028428532231372897,
+                0.005253181383527863,
+                0.0027299189888176736,
+                -0.0158987043318185,
+                0.008262940043735772,
+                -0.0031654833998843875,
+                -0.01660587313666035,
+                0.0032176011245468924,
+                0.019427361064070326,
+                -0.008375469525585402,
+                -0.03695763103468294,
+                0.0010333085575367099,
+                -0.010822400290338357,
+                -0.03293063124401878,
+                -0.02732230973451206,
+                -0.0011894012010831318,
+                -0.01934545325074729,
+                0.005503883331140262,
+                -0.012716989142682116,
+                0.009445491593740469,
+                0.0056278696360920885,
+                0.005679470333078098,
+                -0.004388252167856141,
+                -0.004303180258686557,
+                0.008688271810866425,
+                -0.018983081447704848,
+                -0.014962706555661728,
+                0.0034265193576589748,
+                0.01478486499442091,
+                -7.456482348927413e-05,
+                0.01537737567851349,
+                0.03162085457964157
+              ]
+            },
+            "vgrad_raw_mean_norm": 0.0018019508570432663
+          }
+        },
+        "sign_convention": "v_grad = normalise( mean over fit cells of ( mean_t g[slot0] - mean_t g[slot1] ) ), where T = logit(slot-0 label) - logit(slot-1 label). A direction the model reads as slot identity has cos(delta, v_grad) > 0 and dT/dalpha < 0.",
+        "status": "RUN"
+      }
+    },
+    "saved_per_cell_grads": true,
+    "split": {
+      "fit_ids": [
+        "idx-0000-e7af6df6abdf",
+        "idx-0001-0e038435c5d7",
+        "idx-0002-27d0108460e9",
+        "idx-0003-ba80800cdf9d",
+        "idx-0004-f2f705ce7952",
+        "idx-0005-4d63b9311d7c",
+        "idx-0006-dffc66cbf0d2",
+        "idx-0007-42575a897bd5",
+        "idx-0008-f9938eaf0d42",
+        "idx-0009-6e40291f0f32",
+        "idx-0010-4850fba8924d",
+        "idx-0011-86a0dcb6018a",
+        "idx-0012-a699aafa9975",
+        "idx-0013-c2921033eef9",
+        "idx-0014-d3dd15dd001b",
+        "idx-0015-1975f65bfe98",
+        "idx-0016-c06d14d50bc3",
+        "idx-0017-4590737823e0",
+        "idx-0018-c49a6aa8add3",
+        "idx-0019-05ea19b088ca",
+        "idx-0020-aa610e67743c",
+        "idx-0021-d6120907fe3a",
+        "idx-0022-dbe0ed830c0b",
+        "idx-0023-92791e78101d"
+      ],
+      "mode": "distinct",
+      "test_ids": [
+        "idx-0024-e8a0e1b3dd90",
+        "idx-0025-94237f125c2f",
+        "idx-0026-c4c35867baff",
+        "idx-0027-a9a51fb1186b",
+        "idx-0028-249b775c2d43",
+        "idx-0029-1417ab9576b4",
+        "idx-0030-12487fdd55c4",
+        "idx-0031-0bba9ab4b3c6",
+        "idx-0032-d76e426af7e7",
+        "idx-0033-149338d78de8",
+        "idx-0034-5715464a7cc0",
+        "idx-0035-c81bf311efb8",
+        "idx-0036-f9bf5c89a8ba",
+        "idx-0037-6432feb2f0ff",
+        "idx-0038-7aaf560b0c5a",
+        "idx-0039-238aab200d5b",
+        "idx-0040-e61507d14ec1",
+        "idx-0041-e829ea0f7058",
+        "idx-0042-cf6c2ce397c9",
+        "idx-0043-8bef0483f751",
+        "idx-0044-bab012031a6a",
+        "idx-0045-c24ef9743441",
+        "idx-0046-8f694c828c34",
+        "idx-0047-d245329d3154",
+        "idx-0048-9d021ffc1837",
+        "idx-0049-dd4899721af6",
+        "idx-0050-78dd4e712b96",
+        "idx-0051-47b93abe2458",
+        "idx-0052-ecc72a43570b",
+        "idx-0053-7d831920f629",
+        "idx-0054-01f91c012e25",
+        "idx-0055-703b16aa6298",
+        "idx-0056-432f073464a1",
+        "idx-0057-be13a5751250",
+        "idx-0058-376743ec070c",
+        "idx-0059-19fa4c8ecc58"
+      ]
+    },
+    "step": "vgrad and cosines",
+    "wall_clock_seconds": 19.61137366294861
+  },
+  "payload_hash": "be1d339dfebb84c51f7d354849220c60e05d82a8655ab21748267bdb991ff45d",
+  "provenance": {
+    "argv": [
+      "run_grad.py",
+      "--set",
+      "../experiment-index-binding/out/sets/distinct-60",
+      "--delta-in",
+      "../experiment-index-binding/out/partB/main/delta.pt",
+      "--partb",
+      "../experiment-index-binding/out/partB/main/part_b.json",
+      "--outdir",
+      "out/gradient-wide-fit",
+      "--layers",
+      "12",
+      "--readouts",
+      "logit_diff,attn_mass",
+      "--save-per-cell-grads",
+      "--limit-fit",
+      "0"
+    ],
+    "config": {
+      "build": "one",
+      "delta_in": "../experiment-index-binding/out/partB/main/delta.pt",
+      "layers": [
+        12
+      ],
+      "null_alpha": 2.0,
+      "partb": "../experiment-index-binding/out/partB/main/part_b.json",
+      "readouts": [
+        "logit_diff",
+        "attn_mass"
+      ],
+      "setdir": "..\\experiment-index-binding\\out\\sets\\distinct-60",
+      "stub": false
+    },
+    "git": {
+      "commit": "[redacted for release]",
+      "dirty": "[redacted for release]"
+    },
+    "hardware": {
+      "cuda_available": true,
+      "device_name": "[redacted for release]",
+      "executable": "[redacted for release]",
+      "platform": "[redacted for release]"
+    },
+    "libraries": {
+      "PIL": "12.3.0",
+      "numpy": "2.4.6",
+      "python": "3.11.9",
+      "torch": "2.11.0",
+      "transformers": "4.57.6"
+    },
+    "schema_version": "idxbind-artifact-1",
+    "seeds": {
+      "seed_base": 20260816,
+      "stimulus_seed": 20260816
+    },
+    "written_utc": "[redacted for release]"
+  }
+}

@@ -1,0 +1,348 @@
+{
+  "layer": 12,
+  "rows": [
+    {
+      "activation PC subspace": {
+        "accuracy": 1.0,
+        "answers_changed": 0,
+        "ci_high": 4.2274305472583125,
+        "ci_low": 3.9713541603756255,
+        "condition": "remove_delta_k1",
+        "cost_per_unit_energy": 11.09945701213529,
+        "label_counts": {
+          "slot0": 72,
+          "slot1": 72
+        },
+        "margin_cost": 4.10503471571024,
+        "n_cells": 144,
+        "removed_energy_fraction": 0.3698410391807556
+      },
+      "k": 1,
+      "random (dimension) k": {
+        "accuracy": 1.0,
+        "answers_changed": 0,
+        "ci_high": 0.01475691396580007,
+        "ci_low": -0.01128470007748377,
+        "condition": "remove_random_k1",
+        "cost_per_unit_energy": 4.794776635903825,
+        "label_counts": {
+          "slot0": 72,
+          "slot1": 72
+        },
+        "margin_cost": 0.001736096552324145,
+        "n_cells": 144,
+        "removed_energy_fraction": 0.0003620807983679697
+      },
+      "read subspace": {
+        "accuracy": 1.0,
+        "answers_changed": 0,
+        "ci_high": 0.8576388640253286,
+        "ci_low": 0.6588541239818747,
+        "condition": "remove_delta_k1",
+        "cost_per_unit_energy": 14.020079771306305,
+        "label_counts": {
+          "slot0": 72,
+          "slot1": 72
+        },
+        "margin_cost": 0.7465277633729985,
+        "n_cells": 144,
+        "removed_energy_fraction": 0.05324704106897116
+      },
+      "read_over_actpc_cost_per_energy": 1.2631320393401075
+    },
+    {
+      "activation PC subspace": {
+        "accuracy": 1.0,
+        "answers_changed": 0,
+        "ci_high": 4.279513908605409,
+        "ci_low": 4.007812496383551,
+        "condition": "remove_delta_k2",
+        "cost_per_unit_energy": 9.276188633789516,
+        "label_counts": {
+          "slot0": 72,
+          "slot1": 72
+        },
+        "margin_cost": 4.151909720224568,
+        "n_cells": 144,
+        "removed_energy_fraction": 0.44758789241313934
+      },
+      "k": 2,
+      "random (dimension) k": {
+        "accuracy": 1.0,
+        "answers_changed": 0,
+        "ci_high": 0.01562502635389701,
+        "ci_low": -0.010416707463749732,
+        "condition": "remove_random_k2",
+        "cost_per_unit_energy": 5.183266245030276,
+        "label_counts": {
+          "slot0": 72,
+          "slot1": 72
+        },
+        "margin_cost": 0.0017360977128393846,
+        "n_cells": 144,
+        "removed_energy_fraction": 0.0003349428006913513
+      },
+      "read subspace": {
+        "accuracy": 1.0,
+        "answers_changed": 0,
+        "ci_high": 1.0182291531285215,
+        "ci_low": 0.8043093514046846,
+        "condition": "remove_delta_k2",
+        "cost_per_unit_energy": 16.65315263014468,
+        "label_counts": {
+          "slot0": 72,
+          "slot1": 72
+        },
+        "margin_cost": 0.8967013719561187,
+        "n_cells": 144,
+        "removed_energy_fraction": 0.05384574271738529
+      },
+      "read_over_actpc_cost_per_energy": 1.79525808363618
+    },
+    {
+      "activation PC subspace": {
+        "accuracy": 0.8819444444444444,
+        "answers_changed": 17,
+        "ci_high": 5.565972227093205,
+        "ci_low": 5.279513879938413,
+        "condition": "remove_delta_k4",
+        "cost_per_unit_energy": 10.521464998418681,
+        "label_counts": {
+          "slot0": 55,
+          "slot1": 89
+        },
+        "margin_cost": 5.43402777091655,
+        "n_cells": 144,
+        "removed_energy_fraction": 0.5164706408977509
+      },
+      "k": 4,
+      "random (dimension) k": {
+        "accuracy": 1.0,
+        "answers_changed": 0,
+        "ci_high": 0.01822918352829233,
+        "ci_low": -0.012152786518761246,
+        "condition": "remove_random_k4",
+        "cost_per_unit_energy": 3.122011948354981,
+        "label_counts": {
+          "slot0": 72,
+          "slot1": 72
+        },
+        "margin_cost": 0.002604167863965914,
+        "n_cells": 144,
+        "removed_energy_fraction": 0.0008341312932316214
+      },
+      "read subspace": {
+        "accuracy": 1.0,
+        "answers_changed": 0,
+        "ci_high": 1.1076388983016345,
+        "ci_low": 0.8993055543428722,
+        "condition": "remove_delta_k4",
+        "cost_per_unit_energy": 18.13153878014673,
+        "label_counts": {
+          "slot0": 72,
+          "slot1": 72
+        },
+        "margin_cost": 0.9939236102282949,
+        "n_cells": 144,
+        "removed_energy_fraction": 0.0548173887655139
+      },
+      "read_over_actpc_cost_per_energy": 1.7232903196343667
+    },
+    {
+      "activation PC subspace": {
+        "accuracy": 0.8680555555555556,
+        "answers_changed": 19,
+        "ci_high": 5.272569427514691,
+        "ci_low": 4.971354154793128,
+        "condition": "remove_delta_k8",
+        "cost_per_unit_energy": 8.559866491710299,
+        "label_counts": {
+          "slot0": 53,
+          "slot1": 91
+        },
+        "margin_cost": 5.126736103577262,
+        "n_cells": 144,
+        "removed_energy_fraction": 0.5989271104335785
+      },
+      "k": 8,
+      "random (dimension) k": {
+        "accuracy": 1.0,
+        "answers_changed": 0,
+        "ci_high": 0.023437524346363137,
+        "ci_low": -0.010416660722933221,
+        "condition": "remove_random_k8",
+        "cost_per_unit_energy": 3.2183553920647388,
+        "label_counts": {
+          "slot0": 72,
+          "slot1": 72
+        },
+        "margin_cost": 0.006944439555405147,
+        "n_cells": 144,
+        "removed_energy_fraction": 0.0021577603183686733
+      },
+      "read subspace": {
+        "accuracy": 1.0,
+        "answers_changed": 0,
+        "ci_high": 1.4045138867400302,
+        "ci_low": 1.178819440274806,
+        "condition": "remove_delta_k8",
+        "cost_per_unit_energy": 21.962560408319394,
+        "label_counts": {
+          "slot0": 72,
+          "slot1": 72
+        },
+        "margin_cost": 1.282986111399724,
+        "n_cells": 144,
+        "removed_energy_fraction": 0.05841696448624134
+      },
+      "read_over_actpc_cost_per_energy": 2.5657596914144367
+    },
+    {
+      "activation PC subspace": {
+        "accuracy": 0.6458333333333334,
+        "answers_changed": 51,
+        "ci_high": 5.927083336901571,
+        "ci_low": 5.643229156440418,
+        "condition": "remove_delta_k16",
+        "cost_per_unit_energy": 8.569676375905456,
+        "label_counts": {
+          "slot0": 21,
+          "slot1": 123
+        },
+        "margin_cost": 5.803819436703634,
+        "n_cells": 144,
+        "removed_energy_fraction": 0.6772507131099701
+      },
+      "k": 16,
+      "random (dimension) k": {
+        "accuracy": 1.0,
+        "answers_changed": 0,
+        "ci_high": 0.029513921904942068,
+        "ci_low": -1.6258474798785585e-08,
+        "condition": "remove_random_k16",
+        "cost_per_unit_energy": 3.1379177233727105,
+        "label_counts": {
+          "slot0": 72,
+          "slot1": 72
+        },
+        "margin_cost": 0.015624996349894596,
+        "n_cells": 144,
+        "removed_energy_fraction": 0.004979415563866496
+      },
+      "read subspace": {
+        "accuracy": 0.9930555555555556,
+        "answers_changed": 1,
+        "ci_high": 1.658854109368089,
+        "ci_low": 1.3776041456241752,
+        "condition": "remove_delta_k16",
+        "cost_per_unit_energy": 23.305456299359236,
+        "label_counts": {
+          "slot0": 71,
+          "slot1": 73
+        },
+        "margin_cost": 1.4991319233773135,
+        "n_cells": 144,
+        "removed_energy_fraction": 0.06432536244392395
+      },
+      "read_over_actpc_cost_per_energy": 2.719525834707711
+    },
+    {
+      "activation PC subspace": {
+        "accuracy": 0.6041666666666666,
+        "answers_changed": 57,
+        "ci_high": 6.080265673959165,
+        "ci_low": 5.770833316390391,
+        "condition": "remove_delta_k32",
+        "cost_per_unit_energy": 7.864512460780693,
+        "label_counts": {
+          "slot0": 15,
+          "slot1": 129
+        },
+        "margin_cost": 5.953993050194792,
+        "n_cells": 144,
+        "removed_energy_fraction": 0.7570708394050598
+      },
+      "k": 32,
+      "random (dimension) k": {
+        "accuracy": 1.0,
+        "answers_changed": 0,
+        "ci_high": 0.043402749655095677,
+        "ci_low": 0.005208315537689379,
+        "condition": "remove_random_k32",
+        "cost_per_unit_energy": 3.2751244876940673,
+        "label_counts": {
+          "slot0": 72,
+          "slot1": 72
+        },
+        "margin_cost": 0.02430553434573489,
+        "n_cells": 144,
+        "removed_energy_fraction": 0.007421255111694336
+      },
+      "read subspace": {
+        "accuracy": 0.9930555555555556,
+        "answers_changed": 1,
+        "ci_high": 1.8723958397936484,
+        "ci_low": 1.569444428275547,
+        "condition": "remove_delta_k32",
+        "cost_per_unit_energy": 23.390932073258764,
+        "label_counts": {
+          "slot0": 71,
+          "slot1": 73
+        },
+        "margin_cost": 1.7057291618233041,
+        "n_cells": 144,
+        "removed_energy_fraction": 0.07292266748845577
+      },
+      "read_over_actpc_cost_per_energy": 2.9742380331783207
+    },
+    {
+      "activation PC subspace": {
+        "accuracy": 0.5486111111111112,
+        "answers_changed": 65,
+        "ci_high": 6.151909720398793,
+        "ci_low": 5.845112278600052,
+        "condition": "remove_delta_k48",
+        "cost_per_unit_energy": 7.533554418352795,
+        "label_counts": {
+          "slot0": 7,
+          "slot1": 137
+        },
+        "margin_cost": 6.028645825799483,
+        "n_cells": 144,
+        "removed_energy_fraction": 0.800239235162735
+      },
+      "k": 48,
+      "random (dimension) k": {
+        "accuracy": 1.0,
+        "answers_changed": 0,
+        "ci_high": 0.02170139810759897,
+        "ci_low": -0.019097265285044924,
+        "condition": "remove_random_k48",
+        "cost_per_unit_energy": 0.2864807904377935,
+        "label_counts": {
+          "slot0": 72,
+          "slot1": 72
+        },
+        "margin_cost": 0.003472210704785539,
+        "n_cells": 144,
+        "removed_energy_fraction": 0.012120221741497517
+      },
+      "read subspace": {
+        "accuracy": 0.9791666666666666,
+        "answers_changed": 3,
+        "ci_high": 2.421875000138825,
+        "ci_low": 2.130208325718555,
+        "condition": "remove_delta_k48",
+        "cost_per_unit_energy": 27.812748510440862,
+        "label_counts": {
+          "slot0": 69,
+          "slot1": 75
+        },
+        "margin_cost": 2.2612847193934917,
+        "n_cells": 144,
+        "removed_energy_fraction": 0.08130389265716076
+      },
+      "read_over_actpc_cost_per_energy": 3.691849420067254
+    }
+  ]
+}

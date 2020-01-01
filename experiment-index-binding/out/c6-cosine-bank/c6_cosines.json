@@ -1,0 +1,306 @@
+{
+  "generated_utc": "[redacted for release]",
+  "what": "mean cosine between the C6 cosine-matched control and the arm direction it controls, over 20 seeded draws, in 2048 dimensions, with the arm direction carrying the artifact's own cosine to the A_letter reference axis",
+  "function": "idxbind.hooks.cosine_matched_random_direction(direction, reference, seed)",
+  "function_source": "experiment-index-binding/idxbind/hooks.py:813 (SHIPPED, unmodified)",
+  "hidden_size": 2048,
+  "n_draws": 20,
+  "seed_convention": "seed = 500000 + draw_index, draw_index 0..19. This is the convention already used by analysis-r2/r2_control_cosine_distribution.py part3_cosine_matched, which is the only other place in the repo that draws this function over a seed range off-GPU. The original derivation recorded no seeds, so this convention is DECLARED here, not recovered.",
+  "construction": "reference r and direction d are built on a CPU generator seeded 20260831. r = randn(2048). d is randn(2048) reprojected so that cos(d, r) is exactly the artifact's stored cosine for that layer.",
+  "analytic": "cos(draw, d) = c^2 + (1 - c^2) * t, t the cosine of two random vectors in the (D-1)-dim complement. mean = c^2, sd = (1 - c^2)/sqrt(D-1).",
+  "device": "cpu",
+  "torch": "2.11.0",
+  "layers": {
+    "L27": {
+      "target_cos_direction_to_reference": 0.9395,
+      "realised_cos_direction_to_reference": 0.9395000000249275,
+      "per_seed": [
+        {
+          "seed": 500000,
+          "cos_control_vs_arm": 0.8844618688370721
+        },
+        {
+          "seed": 500001,
+          "cos_control_vs_arm": 0.8792840704571858
+        },
+        {
+          "seed": 500002,
+          "cos_control_vs_arm": 0.8837465495676236
+        },
+        {
+          "seed": 500003,
+          "cos_control_vs_arm": 0.882338276230361
+        },
+        {
+          "seed": 500004,
+          "cos_control_vs_arm": 0.87880113849421
+        },
+        {
+          "seed": 500005,
+          "cos_control_vs_arm": 0.8841502480681263
+        },
+        {
+          "seed": 500006,
+          "cos_control_vs_arm": 0.8796677029210083
+        },
+        {
+          "seed": 500007,
+          "cos_control_vs_arm": 0.8800306628557084
+        },
+        {
+          "seed": 500008,
+          "cos_control_vs_arm": 0.8818774626003156
+        },
+        {
+          "seed": 500009,
+          "cos_control_vs_arm": 0.8797494221013069
+        },
+        {
+          "seed": 500010,
+          "cos_control_vs_arm": 0.8818518780048225
+        },
+        {
+          "seed": 500011,
+          "cos_control_vs_arm": 0.8867395180866244
+        },
+        {
+          "seed": 500012,
+          "cos_control_vs_arm": 0.8781213586484808
+        },
+        {
+          "seed": 500013,
+          "cos_control_vs_arm": 0.8852286382754359
+        },
+        {
+          "seed": 500014,
+          "cos_control_vs_arm": 0.8798319987473051
+        },
+        {
+          "seed": 500015,
+          "cos_control_vs_arm": 0.88375993741318
+        },
+        {
+          "seed": 500016,
+          "cos_control_vs_arm": 0.8811207136336519
+        },
+        {
+          "seed": 500017,
+          "cos_control_vs_arm": 0.8847653137442353
+        },
+        {
+          "seed": 500018,
+          "cos_control_vs_arm": 0.8824441570531796
+        },
+        {
+          "seed": 500019,
+          "cos_control_vs_arm": 0.8826029142465502
+        }
+      ],
+      "mean": 0.8820286914993192,
+      "sd": 0.0024123716277117194,
+      "min": 0.8781213586484808,
+      "max": 0.8867395180866244,
+      "analytic_mean_c_squared": 0.88266025,
+      "analytic_sd_per_draw": 0.0025934999099918522,
+      "analytic_sd_of_mean": 0.0005799242098381368,
+      "paper_value": 0.8838,
+      "mean_rounded_4dp": 0.882,
+      "reproduces_paper_to_4dp": false,
+      "abs_diff_vs_paper": 0.001771308500680857
+    },
+    "L29": {
+      "target_cos_direction_to_reference": 0.9358,
+      "realised_cos_direction_to_reference": 0.9358000000713349,
+      "per_seed": [
+        {
+          "seed": 500000,
+          "cos_control_vs_arm": 0.8776297938892228
+        },
+        {
+          "seed": 500001,
+          "cos_control_vs_arm": 0.8721458183787573
+        },
+        {
+          "seed": 500002,
+          "cos_control_vs_arm": 0.8768721762403728
+        },
+        {
+          "seed": 500003,
+          "cos_control_vs_arm": 0.8753806267462881
+        },
+        {
+          "seed": 500004,
+          "cos_control_vs_arm": 0.8716343290583206
+        },
+        {
+          "seed": 500005,
+          "cos_control_vs_arm": 0.8772997459987876
+        },
+        {
+          "seed": 500006,
+          "cos_control_vs_arm": 0.8725521360232903
+        },
+        {
+          "seed": 500007,
+          "cos_control_vs_arm": 0.8729365584340923
+        },
+        {
+          "seed": 500008,
+          "cos_control_vs_arm": 0.8748925651831987
+        },
+        {
+          "seed": 500009,
+          "cos_control_vs_arm": 0.8726386871073646
+        },
+        {
+          "seed": 500010,
+          "cos_control_vs_arm": 0.8748654660722763
+        },
+        {
+          "seed": 500011,
+          "cos_control_vs_arm": 0.8800421265228802
+        },
+        {
+          "seed": 500012,
+          "cos_control_vs_arm": 0.8709143519417005
+        },
+        {
+          "seed": 500013,
+          "cos_control_vs_arm": 0.8784419038966149
+        },
+        {
+          "seed": 500014,
+          "cos_control_vs_arm": 0.8727261464394149
+        },
+        {
+          "seed": 500015,
+          "cos_control_vs_arm": 0.8768863551541874
+        },
+        {
+          "seed": 500016,
+          "cos_control_vs_arm": 0.8740910667957436
+        },
+        {
+          "seed": 500017,
+          "cos_control_vs_arm": 0.8779511821666359
+        },
+        {
+          "seed": 500018,
+          "cos_control_vs_arm": 0.8754927688196561
+        },
+        {
+          "seed": 500019,
+          "cos_control_vs_arm": 0.8756609151919389
+        }
+      ],
+      "mean": 0.8750527360030371,
+      "sd": 0.002555021714639402,
+      "min": 0.8709143519417005,
+      "max": 0.8800421265228802,
+      "analytic_mean_c_squared": 0.87572164,
+      "analytic_sd_per_draw": 0.002746860424314311,
+      "analytic_sd_of_mean": 0.0006142166633470715,
+      "paper_value": 0.8765,
+      "mean_rounded_4dp": 0.8751,
+      "reproduces_paper_to_4dp": false,
+      "abs_diff_vs_paper": 0.001447263996962822
+    },
+    "L31": {
+      "target_cos_direction_to_reference": 0.9598,
+      "realised_cos_direction_to_reference": 0.9597999999239212,
+      "per_seed": [
+        {
+          "seed": 500000,
+          "cos_control_vs_arm": 0.9224256784494359
+        },
+        {
+          "seed": 500001,
+          "cos_control_vs_arm": 0.9189492139746955
+        },
+        {
+          "seed": 500002,
+          "cos_control_vs_arm": 0.9219454013920334
+        },
+        {
+          "seed": 500003,
+          "cos_control_vs_arm": 0.9209998613258675
+        },
+        {
+          "seed": 500004,
+          "cos_control_vs_arm": 0.9186249649510752
+        },
+        {
+          "seed": 500005,
+          "cos_control_vs_arm": 0.9222164506882403
+        },
+        {
+          "seed": 500006,
+          "cos_control_vs_arm": 0.9192067917789092
+        },
+        {
+          "seed": 500007,
+          "cos_control_vs_arm": 0.9194504887470509
+        },
+        {
+          "seed": 500008,
+          "cos_control_vs_arm": 0.9206904629951085
+        },
+        {
+          "seed": 500009,
+          "cos_control_vs_arm": 0.9192616586969875
+        },
+        {
+          "seed": 500010,
+          "cos_control_vs_arm": 0.920673284410521
+        },
+        {
+          "seed": 500011,
+          "cos_control_vs_arm": 0.9239549319157622
+        },
+        {
+          "seed": 500012,
+          "cos_control_vs_arm": 0.9181685489579743
+        },
+        {
+          "seed": 500013,
+          "cos_control_vs_arm": 0.9229405004053537
+        },
+        {
+          "seed": 500014,
+          "cos_control_vs_arm": 0.9193171022052995
+        },
+        {
+          "seed": 500015,
+          "cos_control_vs_arm": 0.9219543898022284
+        },
+        {
+          "seed": 500016,
+          "cos_control_vs_arm": 0.9201823680232555
+        },
+        {
+          "seed": 500017,
+          "cos_control_vs_arm": 0.9226294167394832
+        },
+        {
+          "seed": 500018,
+          "cos_control_vs_arm": 0.9210709513854423
+        },
+        {
+          "seed": 500019,
+          "cos_control_vs_arm": 0.9211775444389972
+        }
+      ],
+      "mean": 0.920792000564186,
+      "sd": 0.001619708609563218,
+      "min": 0.9181685489579743,
+      "max": 0.9239549319157622,
+      "analytic_mean_c_squared": 0.92121604,
+      "analytic_sd_per_draw": 0.001741321190549679,
+      "analytic_sd_of_mean": 0.00038937125527299465,
+      "paper_value": 0.9213,
+      "mean_rounded_4dp": 0.9208,
+      "reproduces_paper_to_4dp": false,
+      "abs_diff_vs_paper": 0.0005079994358140327
+    }
+  }
+}

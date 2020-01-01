@@ -1,0 +1,2 @@
+# Freeze byte content exactly as released: no end-of-line conversion on any platform.
+* -text

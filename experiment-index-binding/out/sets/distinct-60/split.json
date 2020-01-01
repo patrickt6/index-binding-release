@@ -1,0 +1,140 @@
+{
+  "all_pairs_byte_identical": false,
+  "background": [
+    160,
+    160,
+    160
+  ],
+  "canvas": 448,
+  "check": {
+    "min_occurrences_for_slot_check": 6,
+    "mode": "distinct",
+    "n_items": 60,
+    "ok": true,
+    "problems": [],
+    "slot_counts": {
+      "colour": {
+        "blue": {
+          "0": 15,
+          "1": 6
+        },
+        "green": {
+          "0": 7,
+          "1": 10
+        },
+        "orange": {
+          "0": 7,
+          "1": 12
+        },
+        "purple": {
+          "0": 9,
+          "1": 8
+        },
+        "red": {
+          "0": 13,
+          "1": 9
+        },
+        "yellow": {
+          "0": 9,
+          "1": 15
+        }
+      },
+      "shape": {
+        "circle": {
+          "0": 12,
+          "1": 9
+        },
+        "diamond": {
+          "0": 6,
+          "1": 16
+        },
+        "hexagon": {
+          "0": 13,
+          "1": 7
+        },
+        "square": {
+          "0": 10,
+          "1": 13
+        },
+        "star": {
+          "0": 10,
+          "1": 7
+        },
+        "triangle": {
+          "0": 9,
+          "1": 8
+        }
+      }
+    }
+  },
+  "fit_ids": [
+    "idx-0000-e7af6df6abdf",
+    "idx-0001-0e038435c5d7",
+    "idx-0002-27d0108460e9",
+    "idx-0003-ba80800cdf9d",
+    "idx-0004-f2f705ce7952",
+    "idx-0005-4d63b9311d7c",
+    "idx-0006-dffc66cbf0d2",
+    "idx-0007-42575a897bd5",
+    "idx-0008-f9938eaf0d42",
+    "idx-0009-6e40291f0f32",
+    "idx-0010-4850fba8924d",
+    "idx-0011-86a0dcb6018a",
+    "idx-0012-a699aafa9975",
+    "idx-0013-c2921033eef9",
+    "idx-0014-d3dd15dd001b",
+    "idx-0015-1975f65bfe98",
+    "idx-0016-c06d14d50bc3",
+    "idx-0017-4590737823e0",
+    "idx-0018-c49a6aa8add3",
+    "idx-0019-05ea19b088ca",
+    "idx-0020-aa610e67743c",
+    "idx-0021-d6120907fe3a",
+    "idx-0022-dbe0ed830c0b",
+    "idx-0023-92791e78101d"
+  ],
+  "generator_version": "idxbind-stimuli-1.1.0",
+  "mode": "distinct",
+  "n_images_per_item": 2,
+  "n_items": 60,
+  "seed": 20260816,
+  "test_ids": [
+    "idx-0024-e8a0e1b3dd90",
+    "idx-0025-94237f125c2f",
+    "idx-0026-c4c35867baff",
+    "idx-0027-a9a51fb1186b",
+    "idx-0028-249b775c2d43",
+    "idx-0029-1417ab9576b4",
+    "idx-0030-12487fdd55c4",
+    "idx-0031-0bba9ab4b3c6",
+    "idx-0032-d76e426af7e7",
+    "idx-0033-149338d78de8",
+    "idx-0034-5715464a7cc0",
+    "idx-0035-c81bf311efb8",
+    "idx-0036-f9bf5c89a8ba",
+    "idx-0037-6432feb2f0ff",
+    "idx-0038-7aaf560b0c5a",
+    "idx-0039-238aab200d5b",
+    "idx-0040-e61507d14ec1",
+    "idx-0041-e829ea0f7058",
+    "idx-0042-cf6c2ce397c9",
+    "idx-0043-8bef0483f751",
+    "idx-0044-bab012031a6a",
+    "idx-0045-c24ef9743441",
+    "idx-0046-8f694c828c34",
+    "idx-0047-d245329d3154",
+    "idx-0048-9d021ffc1837",
+    "idx-0049-dd4899721af6",
+    "idx-0050-78dd4e712b96",
+    "idx-0051-47b93abe2458",
+    "idx-0052-ecc72a43570b",
+    "idx-0053-7d831920f629",
+    "idx-0054-01f91c012e25",
+    "idx-0055-703b16aa6298",
+    "idx-0056-432f073464a1",
+    "idx-0057-be13a5751250",
+    "idx-0058-376743ec070c",
+    "idx-0059-19fa4c8ecc58"
+  ],
+  "tokens_per_image_expected": 256
+}

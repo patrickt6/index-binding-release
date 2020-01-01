@@ -1,0 +1,508 @@
+{
+  "what_this_is": "E6 stage 1, CPU only, computed entirely from artifacts already on disk. This is NOT the split half refit. The split half refit is BLOCKED because no run writes the per cell difference vectors to disk.",
+  "blocker": {
+    "missing": "the 48 per cell vectors d_i = mean h[slot0] - mean h[slot1] for the fit cells of one set, at layers 10, 12, 14",
+    "why_cache_does_not_have_it": "idxbind.engine.estimate_delta accumulates into a running total and returns only the mean. run_label_shuffle.capture_fit_means does build the per cell list, but run_label_shuffle.py writes only delta_honest.pt (the aggregated mean) and summary scalars. No torch.save call in the repository persists the per cell tensors.",
+    "what_would_unblock_it": "one forward pass over the 48 fit cells of out/sets/distinct-60 with capture_fit_means, saving the per cell tensors; every later number in E6 is then pure CPU arithmetic over that file"
+  },
+  "hidden_dim": 3584,
+  "cross_set_cosines_recomputed": [
+    {
+      "a": "s1",
+      "b": "s17",
+      "layer": 10,
+      "n_overlapping_items": 23,
+      "n_items_a": 24,
+      "n_items_b": 24,
+      "cosine": 0.9999496551238704
+    },
+    {
+      "a": "s1",
+      "b": "s17",
+      "layer": 12,
+      "n_overlapping_items": 23,
+      "n_items_a": 24,
+      "n_items_b": 24,
+      "cosine": 0.9999373914487588
+    },
+    {
+      "a": "s1",
+      "b": "s17",
+      "layer": 14,
+      "n_overlapping_items": 23,
+      "n_items_a": 24,
+      "n_items_b": 24,
+      "cosine": 0.9999230667932683
+    },
+    {
+      "a": "s1",
+      "b": "s18",
+      "layer": 10,
+      "n_overlapping_items": 22,
+      "n_items_a": 24,
+      "n_items_b": 24,
+      "cosine": 0.999926808845527
+    },
+    {
+      "a": "s1",
+      "b": "s18",
+      "layer": 12,
+      "n_overlapping_items": 22,
+      "n_items_a": 24,
+      "n_items_b": 24,
+      "cosine": 0.9999159299179121
+    },
+    {
+      "a": "s1",
+      "b": "s18",
+      "layer": 14,
+      "n_overlapping_items": 22,
+      "n_items_a": 24,
+      "n_items_b": 24,
+      "cosine": 0.9998891423121536
+    },
+    {
+      "a": "s1",
+      "b": "fresh-refit",
+      "layer": 10,
+      "n_overlapping_items": 0,
+      "n_items_a": 24,
+      "n_items_b": 24,
+      "cosine": 0.9992551832823565
+    },
+    {
+      "a": "s1",
+      "b": "fresh-refit",
+      "layer": 12,
+      "n_overlapping_items": 0,
+      "n_items_a": 24,
+      "n_items_b": 24,
+      "cosine": 0.9990768854858897
+    },
+    {
+      "a": "s1",
+      "b": "fresh-refit",
+      "layer": 14,
+      "n_overlapping_items": 0,
+      "n_items_a": 24,
+      "n_items_b": 24,
+      "cosine": 0.9988028774626232
+    },
+    {
+      "a": "s1",
+      "b": "ceiling-full",
+      "layer": 10,
+      "n_overlapping_items": 0,
+      "n_items_a": 24,
+      "n_items_b": 24,
+      "cosine": 0.9992551832823565
+    },
+    {
+      "a": "s1",
+      "b": "ceiling-full",
+      "layer": 12,
+      "n_overlapping_items": 0,
+      "n_items_a": 24,
+      "n_items_b": 24,
+      "cosine": 0.9990768854858897
+    },
+    {
+      "a": "s1",
+      "b": "ceiling-full",
+      "layer": 14,
+      "n_overlapping_items": 0,
+      "n_items_a": 24,
+      "n_items_b": 24,
+      "cosine": 0.9988028774626232
+    },
+    {
+      "a": "s1",
+      "b": "label-shuffle-honest",
+      "layer": 10,
+      "n_overlapping_items": 24,
+      "n_items_a": 24,
+      "n_items_b": 24,
+      "cosine": 1.0000001121349127
+    },
+    {
+      "a": "s1",
+      "b": "label-shuffle-honest",
+      "layer": 12,
+      "n_overlapping_items": 24,
+      "n_items_a": 24,
+      "n_items_b": 24,
+      "cosine": 0.9999999711017632
+    },
+    {
+      "a": "s1",
+      "b": "label-shuffle-honest",
+      "layer": 14,
+      "n_overlapping_items": 24,
+      "n_items_a": 24,
+      "n_items_b": 24,
+      "cosine": 1.0000002495247964
+    },
+    {
+      "a": "s17",
+      "b": "s18",
+      "layer": 10,
+      "n_overlapping_items": 23,
+      "n_items_a": 24,
+      "n_items_b": 24,
+      "cosine": 0.9999533134707966
+    },
+    {
+      "a": "s17",
+      "b": "s18",
+      "layer": 12,
+      "n_overlapping_items": 23,
+      "n_items_a": 24,
+      "n_items_b": 24,
+      "cosine": 0.9999507622009621
+    },
+    {
+      "a": "s17",
+      "b": "s18",
+      "layer": 14,
+      "n_overlapping_items": 23,
+      "n_items_a": 24,
+      "n_items_b": 24,
+      "cosine": 0.9999395442687845
+    },
+    {
+      "a": "s17",
+      "b": "fresh-refit",
+      "layer": 10,
+      "n_overlapping_items": 0,
+      "n_items_a": 24,
+      "n_items_b": 24,
+      "cosine": 0.999431039726203
+    },
+    {
+      "a": "s17",
+      "b": "fresh-refit",
+      "layer": 12,
+      "n_overlapping_items": 0,
+      "n_items_a": 24,
+      "n_items_b": 24,
+      "cosine": 0.9993087055390644
+    },
+    {
+      "a": "s17",
+      "b": "fresh-refit",
+      "layer": 14,
+      "n_overlapping_items": 0,
+      "n_items_a": 24,
+      "n_items_b": 24,
+      "cosine": 0.9990998116833679
+    },
+    {
+      "a": "s17",
+      "b": "ceiling-full",
+      "layer": 10,
+      "n_overlapping_items": 0,
+      "n_items_a": 24,
+      "n_items_b": 24,
+      "cosine": 0.999431039726203
+    },
+    {
+      "a": "s17",
+      "b": "ceiling-full",
+      "layer": 12,
+      "n_overlapping_items": 0,
+      "n_items_a": 24,
+      "n_items_b": 24,
+      "cosine": 0.9993087055390644
+    },
+    {
+      "a": "s17",
+      "b": "ceiling-full",
+      "layer": 14,
+      "n_overlapping_items": 0,
+      "n_items_a": 24,
+      "n_items_b": 24,
+      "cosine": 0.9990998116833679
+    },
+    {
+      "a": "s17",
+      "b": "label-shuffle-honest",
+      "layer": 10,
+      "n_overlapping_items": 23,
+      "n_items_a": 24,
+      "n_items_b": 24,
+      "cosine": 0.9999496551238704
+    },
+    {
+      "a": "s17",
+      "b": "label-shuffle-honest",
+      "layer": 12,
+      "n_overlapping_items": 23,
+      "n_items_a": 24,
+      "n_items_b": 24,
+      "cosine": 0.9999373914487588
+    },
+    {
+      "a": "s17",
+      "b": "label-shuffle-honest",
+      "layer": 14,
+      "n_overlapping_items": 23,
+      "n_items_a": 24,
+      "n_items_b": 24,
+      "cosine": 0.9999230667932683
+    },
+    {
+      "a": "s18",
+      "b": "fresh-refit",
+      "layer": 10,
+      "n_overlapping_items": 0,
+      "n_items_a": 24,
+      "n_items_b": 24,
+      "cosine": 0.9994725395289769
+    },
+    {
+      "a": "s18",
+      "b": "fresh-refit",
+      "layer": 12,
+      "n_overlapping_items": 0,
+      "n_items_a": 24,
+      "n_items_b": 24,
+      "cosine": 0.9993191654736993
+    },
+    {
+      "a": "s18",
+      "b": "fresh-refit",
+      "layer": 14,
+      "n_overlapping_items": 0,
+      "n_items_a": 24,
+      "n_items_b": 24,
+      "cosine": 0.9991256058677019
+    },
+    {
+      "a": "s18",
+      "b": "ceiling-full",
+      "layer": 10,
+      "n_overlapping_items": 0,
+      "n_items_a": 24,
+      "n_items_b": 24,
+      "cosine": 0.9994725395289769
+    },
+    {
+      "a": "s18",
+      "b": "ceiling-full",
+      "layer": 12,
+      "n_overlapping_items": 0,
+      "n_items_a": 24,
+      "n_items_b": 24,
+      "cosine": 0.9993191654736993
+    },
+    {
+      "a": "s18",
+      "b": "ceiling-full",
+      "layer": 14,
+      "n_overlapping_items": 0,
+      "n_items_a": 24,
+      "n_items_b": 24,
+      "cosine": 0.9991256058677019
+    },
+    {
+      "a": "s18",
+      "b": "label-shuffle-honest",
+      "layer": 10,
+      "n_overlapping_items": 22,
+      "n_items_a": 24,
+      "n_items_b": 24,
+      "cosine": 0.999926808845527
+    },
+    {
+      "a": "s18",
+      "b": "label-shuffle-honest",
+      "layer": 12,
+      "n_overlapping_items": 22,
+      "n_items_a": 24,
+      "n_items_b": 24,
+      "cosine": 0.9999159299179121
+    },
+    {
+      "a": "s18",
+      "b": "label-shuffle-honest",
+      "layer": 14,
+      "n_overlapping_items": 22,
+      "n_items_a": 24,
+      "n_items_b": 24,
+      "cosine": 0.9998891423121536
+    },
+    {
+      "a": "fresh-refit",
+      "b": "ceiling-full",
+      "layer": 10,
+      "n_overlapping_items": 24,
+      "n_items_a": 24,
+      "n_items_b": 24,
+      "cosine": 1.0000000516078151
+    },
+    {
+      "a": "fresh-refit",
+      "b": "ceiling-full",
+      "layer": 12,
+      "n_overlapping_items": 24,
+      "n_items_a": 24,
+      "n_items_b": 24,
+      "cosine": 1.0000001489691144
+    },
+    {
+      "a": "fresh-refit",
+      "b": "ceiling-full",
+      "layer": 14,
+      "n_overlapping_items": 24,
+      "n_items_a": 24,
+      "n_items_b": 24,
+      "cosine": 0.9999997684757228
+    },
+    {
+      "a": "fresh-refit",
+      "b": "label-shuffle-honest",
+      "layer": 10,
+      "n_overlapping_items": 0,
+      "n_items_a": 24,
+      "n_items_b": 24,
+      "cosine": 0.9992551832823565
+    },
+    {
+      "a": "fresh-refit",
+      "b": "label-shuffle-honest",
+      "layer": 12,
+      "n_overlapping_items": 0,
+      "n_items_a": 24,
+      "n_items_b": 24,
+      "cosine": 0.9990768854858897
+    },
+    {
+      "a": "fresh-refit",
+      "b": "label-shuffle-honest",
+      "layer": 14,
+      "n_overlapping_items": 0,
+      "n_items_a": 24,
+      "n_items_b": 24,
+      "cosine": 0.9988028774626232
+    },
+    {
+      "a": "ceiling-full",
+      "b": "label-shuffle-honest",
+      "layer": 10,
+      "n_overlapping_items": 0,
+      "n_items_a": 24,
+      "n_items_b": 24,
+      "cosine": 0.9992551832823565
+    },
+    {
+      "a": "ceiling-full",
+      "b": "label-shuffle-honest",
+      "layer": 12,
+      "n_overlapping_items": 0,
+      "n_items_a": 24,
+      "n_items_b": 24,
+      "cosine": 0.9990768854858897
+    },
+    {
+      "a": "ceiling-full",
+      "b": "label-shuffle-honest",
+      "layer": 14,
+      "n_overlapping_items": 0,
+      "n_items_a": 24,
+      "n_items_b": 24,
+      "cosine": 0.9988028774626232
+    }
+  ],
+  "per_cell_dispersion_source": "[redacted for release]",
+  "noise_model_predictions": {
+    "10": {
+      "mean_norm": 12.090934753417969,
+      "rms_deviation": 11.751543285311596,
+      "n_cells": 48,
+      "half_size": 24,
+      "E_sq_norm_half_mean_deviation": 3.0007881123379354,
+      "E_sq_norm_full_mean_deviation": 2.8770576997198347,
+      "predicted_split_half_cosine": 0.959772664168546,
+      "predicted_two_independent_full_fits_cosine": 0.9806996651580816,
+      "mean_pairwise_cosine_between_cells": 0.5088932412015491,
+      "shared_fraction": 0.5071173698378806
+    },
+    "12": {
+      "mean_norm": 13.86471939086914,
+      "rms_deviation": 12.038630895679951,
+      "n_cells": 48,
+      "half_size": 24,
+      "E_sq_norm_half_mean_deviation": 3.1491962084364657,
+      "E_sq_norm_full_mean_deviation": 3.019346538383747,
+      "predicted_split_half_cosine": 0.9677633124055169,
+      "predicted_two_independent_full_fits_cosine": 0.9845359806361706,
+      "mean_pairwise_cosine_between_cells": 0.5645259875602932,
+      "shared_fraction": 0.5352481141433166
+    },
+    "14": {
+      "mean_norm": 15.193161010742188,
+      "rms_deviation": 12.27609695320424,
+      "n_cells": 48,
+      "half_size": 24,
+      "E_sq_norm_half_mean_deviation": 3.274659442016559,
+      "E_sq_norm_full_mean_deviation": 3.1396365917598,
+      "predicted_split_half_cosine": 0.972024226303012,
+      "predicted_two_independent_full_fits_cosine": 0.9865811312057012,
+      "mean_pairwise_cosine_between_cells": 0.5994150807298022,
+      "shared_fraction": 0.5530968849134297
+    }
+  },
+  "prediction_vs_observation": {
+    "10": {
+      "predicted_two_independent_full_fits_cosine": 0.9806996651580816,
+      "observed_disjoint_set_cosine_s1_vs_fresh_refit": 0.9992551832823565,
+      "observed_minus_predicted": 0.018555518124274917,
+      "predicted_1_minus_cos": 0.0193003348419184,
+      "observed_1_minus_cos": 0.0007448167176434817,
+      "ratio_of_1_minus_cos_predicted_over_observed": 25.912864715204755
+    },
+    "12": {
+      "predicted_two_independent_full_fits_cosine": 0.9845359806361706,
+      "observed_disjoint_set_cosine_s1_vs_fresh_refit": 0.9990768854858897,
+      "observed_minus_predicted": 0.014540904849719039,
+      "predicted_1_minus_cos": 0.015464019363829351,
+      "observed_1_minus_cos": 0.0009231145141103125,
+      "ratio_of_1_minus_cos_predicted_over_observed": 16.7520054418529
+    },
+    "14": {
+      "predicted_two_independent_full_fits_cosine": 0.9865811312057012,
+      "observed_disjoint_set_cosine_s1_vs_fresh_refit": 0.9988028774626232,
+      "observed_minus_predicted": 0.012221746256921961,
+      "predicted_1_minus_cos": 0.013418868794298766,
+      "observed_1_minus_cos": 0.0011971225373768046,
+      "ratio_of_1_minus_cos_predicted_over_observed": 11.209269206227518
+    }
+  },
+  "matched_random_null_from_label_shuffle_artifact": {
+    "10": {
+      "max": 0.05744424422961869,
+      "max_abs": 0.06136406598998508,
+      "mean": -0.0013162858307972389,
+      "min": -0.06136406598998508,
+      "n_draws": 200,
+      "sd": 0.017062578104664557
+    },
+    "12": {
+      "max": 0.04250147956073824,
+      "max_abs": 0.04250147956073824,
+      "mean": -0.0008950349612695342,
+      "min": -0.04181995350814906,
+      "n_draws": 200,
+      "sd": 0.01532900445887656
+    },
+    "14": {
+      "max": 0.04996840183102237,
+      "max_abs": 0.04996840183102237,
+      "mean": 0.0017384896552058904,
+      "min": -0.04160518836568278,
+      "n_draws": 200,
+      "sd": 0.01688303448158342
+    }
+  },
+  "no_auto_verdict": "This file deliberately emits no verdict field. The verdict is written by hand in a ceiling note kept outside this bundle."
+}

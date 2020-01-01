@@ -1,0 +1,42 @@
+# Runtime and test dependencies.
+#
+# Derived from the actual imports in the shipping code, not from a template.
+# Nothing is pinned that the code does not import.
+#
+# Install a CUDA build of torch first, from the PyTorch index appropriate to your
+# driver, then install the rest of this file. A CPU-only torch will pass the test
+# suites and fail the capability check in idxbind/model.py, which is deliberate.
+
+# --- core, required by every driver -------------------------------------------
+# The model, the processor and the decoder stack the hooks attach to.
+# MAJOR VERSION 4 IS MANDATORY AND IS ENFORCED AT RUN TIME. The hooks resolve the
+# decoder stack by module path against the 4.x layout; on 5.x they attach to the
+# wrong modules and the run returns a plausible wrong number instead of an error.
+# The 4.56 floor is the release that accepts the `dtype=` keyword the loader passes
+# to from_pretrained.
+transformers>=4.56,<5
+
+# Tensors, hooks, bfloat16, and the linear algebra in the whitening step
+# (vector_norm, eigvalsh, solve). Install the CUDA variant.
+torch>=2.1
+
+# Required because the model loaders pass device_map to from_pretrained.
+accelerate>=0.26
+
+# Aggregation in the transfer driver and in figures/make_figure.py.
+numpy>=1.24
+
+# Stimulus rendering (Image, ImageDraw).
+pillow>=10.0
+
+# --- tests only ---------------------------------------------------------------
+pytest>=7.4
+
+# Used directly by the chat-template test, which renders the shipped template with
+# the same engine the processor uses. Also a transitive dependency of transformers.
+jinja2>=3.1
+
+# --- figure only --------------------------------------------------------------
+# Needed by figures/make_figure.py and by nothing else. Drop this line if you
+# are not rebuilding the figure.
+matplotlib>=3.7

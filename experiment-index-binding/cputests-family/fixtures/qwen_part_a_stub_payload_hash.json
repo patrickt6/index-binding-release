@@ -1,0 +1,4 @@
+{
+ "part_a_stub_payload_hash": "8880c36b653ffb2591626a9f0265bf806742519c128c35d2191b7c6e3e830edf",
+ "recorded": "[date redacted], from the pre-port code at git HEAD, run_part_a.py --set out/sets/distinct-60 --limit 3 --stub"
+}

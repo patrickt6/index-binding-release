@@ -1,0 +1,182 @@
+# This file is a leak control as much as a convenience.
+#
+# Compiled Python bytecode stores the ABSOLUTE PATH of the source file it was
+# compiled from, inside the module's own constants. A __pycache__ directory that
+# reaches a public repository therefore publishes the home directory, and often the
+# account name, of whoever ran the tests, even if every .py file is clean and even
+# if the matching .py file has since been deleted. Nothing below is optional.
+
+# --- compiled Python ---------------------------------------------------------
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyd
+*.so
+
+# --- test and tool caches ----------------------------------------------------
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.dmypy.json
+.cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.nox/
+.hypothesis/
+
+# --- packaging and installation ----------------------------------------------
+build/
+dist/
+sdist/
+wheels/
+*.egg-info/
+*.egg
+.eggs/
+pip-log.txt
+pip-wheel-metadata/
+
+# --- virtual environments -----------------------------------------------------
+# Every common layout, because one stray activate script leaks an absolute path.
+.venv/
+venv/
+env/
+ENV/
+.env
+.env.*
+*-venv/
+*_venv/
+venv*/
+.python-version
+.conda/
+conda-meta/
+Pipfile.lock
+poetry.lock
+
+# --- editor and IDE configuration --------------------------------------------
+# These carry local absolute paths, interpreter locations and user names.
+.vscode/
+.idea/
+*.iml
+*.sublime-project
+*.sublime-workspace
+.spyproject/
+.spyderproject/
+.ropeproject/
+*.code-workspace
+*.swp
+*.swo
+*~
+.\#*
+\#*\#
+.vim/
+tags
+TAGS
+
+# --- operating system metadata ------------------------------------------------
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+.fseventsd
+.AppleDouble
+.LSOverride
+Icon?
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+ehthumbs_vista.db
+Desktop.ini
+$RECYCLE.BIN/
+*.lnk
+*.stackdump
+
+# --- large output artifacts ---------------------------------------------------
+# Run outputs are large and regenerable, and they carry per-host provenance
+# (interpreter path, device name, wall-clock stamps). The rule here is deliberately
+# by TYPE rather than by directory: the curated JSON and JSONL artifacts that back
+# the reported numbers live under out/ and are meant to be tracked, while the heavy
+# and the throwaway classes are not. Do not replace this with a blanket out/ rule
+# without checking what that would silently untrack.
+
+# Stub-model rehearsal output. Evidence of nothing.
+out-cputest/
+out-*test*/
+
+# Console logs.
+*.log
+
+# Saved tensors and archives: regenerable, and hundreds of megabytes.
+*.pt
+# EXCEPT the two shipped direction vectors, about 325 KB together. Both verifiers read
+# them, so untracking these two would make every shipped number unverifiable.
+!experiment-index-binding/out/partB/main/delta.pt
+!experiment-readout/out/gradient/vgrad.pt
+# The direction vectors added in the second round, on the same reasoning: each one is a
+# single vector per layer, tens of kilobytes, and a number in the repository is checked
+# against it. The per-cell gradient MATRICES from the same runs are NOT re-included:
+# they run to several megabytes each, no shipped number is re-derived from them, and
+# run_grad.py rebuilds them from the shipped stimulus sets.
+!experiment-index-binding/out/partB/fresh-refit/delta.pt
+!experiment-index-binding/out/partB/content-ceiling/delta.pt
+!experiment-index-binding/out/label-shuffle/main/delta_honest.pt
+!experiment-readout/out/gradient-attn-mass/vgrad.pt
+!experiment-readout/out/gradient-per-cell/vgrad.pt
+!experiment-readout/out/activation-pc-basis/delta.pt
+!experiment-index-binding/out/partB/idefics3-main/delta.pt
+*.pth
+*.bin
+*.ckpt
+*.safetensors
+*.npy
+*.npz
+*.h5
+*.parquet
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+*.7z
+
+# Every rendered image, with no exception. The stimulus manifests are the record and the
+# pixels are rebuilt by the generator; figures/make_figure.py is the record and its pages are
+# rebuilt by running it. Nothing rendered is tracked, which keeps the image-metadata leak
+# surface permanently empty.
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.bmp
+*.tiff
+*.pdf
+*.svg
+*.eps
+# Re-include the figure SOURCE only, never anything rendered and never bytecode. A
+# broad negation here would win over the bytecode rules above for this one directory,
+# and a single .pyc under it would publish an account name.
+!figures/*.py
+# Re-include the one poster PDF. It is a hand authored document, not a run output: it
+# was built by a pipeline that strips every PDF metadata field and scans the extracted
+# text for leaks, and it is the overview a reader of this repository is pointed at.
+!poster/poster.pdf
+
+# --- model weights and caches -------------------------------------------------
+# Obtain these yourself; they must never enter version control.
+# ANCHORED with a leading slash on purpose. Unanchored, `models/` matches a directory of
+# that name at ANY depth, which silently excludes the model adapter source package and
+# leaves a clone unable to import it.
+/models/
+checkpoints/
+hf-cache/
+.cache_huggingface/
+
+# --- local scratch ------------------------------------------------------------
+scratch/
+tmp/
+temp/
+*.tmp
+*.bak
+*.orig
+*.rej

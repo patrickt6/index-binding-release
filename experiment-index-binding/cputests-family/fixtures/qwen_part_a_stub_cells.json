@@ -1,0 +1,578 @@
+[
+ {
+  "chosen_label": "A",
+  "chosen_slot": 0,
+  "gt_label": "A",
+  "item_id": "idx-0000-e7af6df6abdf",
+  "legend_id": "identity",
+  "n_tokens": 579,
+  "order": [
+   0,
+   1
+  ],
+  "prompt_sha256": "9014e6214af3a269f7b2c11ab7833ec9fec56d938677121a5f1f0257ef504540",
+  "query_scene": 0,
+  "spans": [
+   [
+    12,
+    268
+   ],
+   [
+    270,
+    526
+   ]
+  ]
+ },
+ {
+  "chosen_label": "A",
+  "chosen_slot": 0,
+  "gt_label": "B",
+  "item_id": "idx-0000-e7af6df6abdf",
+  "legend_id": "identity",
+  "n_tokens": 579,
+  "order": [
+   0,
+   1
+  ],
+  "prompt_sha256": "95349a9f698adb1dc54f8ae5bfda99831fa458ffc20db43a75804f8adcd49901",
+  "query_scene": 1,
+  "spans": [
+   [
+    12,
+    268
+   ],
+   [
+    270,
+    526
+   ]
+  ]
+ },
+ {
+  "chosen_label": "A",
+  "chosen_slot": 0,
+  "gt_label": "B",
+  "item_id": "idx-0000-e7af6df6abdf",
+  "legend_id": "identity",
+  "n_tokens": 579,
+  "order": [
+   1,
+   0
+  ],
+  "prompt_sha256": "9014e6214af3a269f7b2c11ab7833ec9fec56d938677121a5f1f0257ef504540",
+  "query_scene": 0,
+  "spans": [
+   [
+    12,
+    268
+   ],
+   [
+    270,
+    526
+   ]
+  ]
+ },
+ {
+  "chosen_label": "A",
+  "chosen_slot": 0,
+  "gt_label": "A",
+  "item_id": "idx-0000-e7af6df6abdf",
+  "legend_id": "identity",
+  "n_tokens": 579,
+  "order": [
+   1,
+   0
+  ],
+  "prompt_sha256": "95349a9f698adb1dc54f8ae5bfda99831fa458ffc20db43a75804f8adcd49901",
+  "query_scene": 1,
+  "spans": [
+   [
+    12,
+    268
+   ],
+   [
+    270,
+    526
+   ]
+  ]
+ },
+ {
+  "chosen_label": "A",
+  "chosen_slot": 1,
+  "gt_label": "B",
+  "item_id": "idx-0000-e7af6df6abdf",
+  "legend_id": "swapped",
+  "n_tokens": 579,
+  "order": [
+   0,
+   1
+  ],
+  "prompt_sha256": "c9f8a88e52ccc243101e9e2f7b69a7a2eaaab2efacd805f1d34ee805df4a4409",
+  "query_scene": 0,
+  "spans": [
+   [
+    12,
+    268
+   ],
+   [
+    270,
+    526
+   ]
+  ]
+ },
+ {
+  "chosen_label": "A",
+  "chosen_slot": 1,
+  "gt_label": "A",
+  "item_id": "idx-0000-e7af6df6abdf",
+  "legend_id": "swapped",
+  "n_tokens": 579,
+  "order": [
+   0,
+   1
+  ],
+  "prompt_sha256": "356e4b2b24b048f41a16065f0c7c83f64ab35e34d1dc7e2ce62684faa3c05ffd",
+  "query_scene": 1,
+  "spans": [
+   [
+    12,
+    268
+   ],
+   [
+    270,
+    526
+   ]
+  ]
+ },
+ {
+  "chosen_label": "A",
+  "chosen_slot": 1,
+  "gt_label": "A",
+  "item_id": "idx-0000-e7af6df6abdf",
+  "legend_id": "swapped",
+  "n_tokens": 579,
+  "order": [
+   1,
+   0
+  ],
+  "prompt_sha256": "c9f8a88e52ccc243101e9e2f7b69a7a2eaaab2efacd805f1d34ee805df4a4409",
+  "query_scene": 0,
+  "spans": [
+   [
+    12,
+    268
+   ],
+   [
+    270,
+    526
+   ]
+  ]
+ },
+ {
+  "chosen_label": "A",
+  "chosen_slot": 1,
+  "gt_label": "B",
+  "item_id": "idx-0000-e7af6df6abdf",
+  "legend_id": "swapped",
+  "n_tokens": 579,
+  "order": [
+   1,
+   0
+  ],
+  "prompt_sha256": "356e4b2b24b048f41a16065f0c7c83f64ab35e34d1dc7e2ce62684faa3c05ffd",
+  "query_scene": 1,
+  "spans": [
+   [
+    12,
+    268
+   ],
+   [
+    270,
+    526
+   ]
+  ]
+ },
+ {
+  "chosen_label": "A",
+  "chosen_slot": 0,
+  "gt_label": "A",
+  "item_id": "idx-0001-0e038435c5d7",
+  "legend_id": "identity",
+  "n_tokens": 579,
+  "order": [
+   0,
+   1
+  ],
+  "prompt_sha256": "d8d5de80e717583d6dcc216018a0ae649d65cac90d1dd102597226c94fd039e3",
+  "query_scene": 0,
+  "spans": [
+   [
+    12,
+    268
+   ],
+   [
+    270,
+    526
+   ]
+  ]
+ },
+ {
+  "chosen_label": "A",
+  "chosen_slot": 0,
+  "gt_label": "B",
+  "item_id": "idx-0001-0e038435c5d7",
+  "legend_id": "identity",
+  "n_tokens": 579,
+  "order": [
+   0,
+   1
+  ],
+  "prompt_sha256": "366866317f87dd39c83b64400d945dca42adbad97f29060fe88ee98f68196edb",
+  "query_scene": 1,
+  "spans": [
+   [
+    12,
+    268
+   ],
+   [
+    270,
+    526
+   ]
+  ]
+ },
+ {
+  "chosen_label": "A",
+  "chosen_slot": 0,
+  "gt_label": "B",
+  "item_id": "idx-0001-0e038435c5d7",
+  "legend_id": "identity",
+  "n_tokens": 579,
+  "order": [
+   1,
+   0
+  ],
+  "prompt_sha256": "d8d5de80e717583d6dcc216018a0ae649d65cac90d1dd102597226c94fd039e3",
+  "query_scene": 0,
+  "spans": [
+   [
+    12,
+    268
+   ],
+   [
+    270,
+    526
+   ]
+  ]
+ },
+ {
+  "chosen_label": "A",
+  "chosen_slot": 0,
+  "gt_label": "A",
+  "item_id": "idx-0001-0e038435c5d7",
+  "legend_id": "identity",
+  "n_tokens": 579,
+  "order": [
+   1,
+   0
+  ],
+  "prompt_sha256": "366866317f87dd39c83b64400d945dca42adbad97f29060fe88ee98f68196edb",
+  "query_scene": 1,
+  "spans": [
+   [
+    12,
+    268
+   ],
+   [
+    270,
+    526
+   ]
+  ]
+ },
+ {
+  "chosen_label": "A",
+  "chosen_slot": 1,
+  "gt_label": "B",
+  "item_id": "idx-0001-0e038435c5d7",
+  "legend_id": "swapped",
+  "n_tokens": 579,
+  "order": [
+   0,
+   1
+  ],
+  "prompt_sha256": "c2b6057942ad59c1159bf783671c2acf4f7b6e7dec3daeba433849b16f898ff4",
+  "query_scene": 0,
+  "spans": [
+   [
+    12,
+    268
+   ],
+   [
+    270,
+    526
+   ]
+  ]
+ },
+ {
+  "chosen_label": "A",
+  "chosen_slot": 1,
+  "gt_label": "A",
+  "item_id": "idx-0001-0e038435c5d7",
+  "legend_id": "swapped",
+  "n_tokens": 579,
+  "order": [
+   0,
+   1
+  ],
+  "prompt_sha256": "2f89f25b27fc562817cf9494cdf321129327105922a2d63847e3b343cbd36478",
+  "query_scene": 1,
+  "spans": [
+   [
+    12,
+    268
+   ],
+   [
+    270,
+    526
+   ]
+  ]
+ },
+ {
+  "chosen_label": "A",
+  "chosen_slot": 1,
+  "gt_label": "A",
+  "item_id": "idx-0001-0e038435c5d7",
+  "legend_id": "swapped",
+  "n_tokens": 579,
+  "order": [
+   1,
+   0
+  ],
+  "prompt_sha256": "c2b6057942ad59c1159bf783671c2acf4f7b6e7dec3daeba433849b16f898ff4",
+  "query_scene": 0,
+  "spans": [
+   [
+    12,
+    268
+   ],
+   [
+    270,
+    526
+   ]
+  ]
+ },
+ {
+  "chosen_label": "A",
+  "chosen_slot": 1,
+  "gt_label": "B",
+  "item_id": "idx-0001-0e038435c5d7",
+  "legend_id": "swapped",
+  "n_tokens": 579,
+  "order": [
+   1,
+   0
+  ],
+  "prompt_sha256": "2f89f25b27fc562817cf9494cdf321129327105922a2d63847e3b343cbd36478",
+  "query_scene": 1,
+  "spans": [
+   [
+    12,
+    268
+   ],
+   [
+    270,
+    526
+   ]
+  ]
+ },
+ {
+  "chosen_label": "A",
+  "chosen_slot": 0,
+  "gt_label": "A",
+  "item_id": "idx-0002-27d0108460e9",
+  "legend_id": "identity",
+  "n_tokens": 579,
+  "order": [
+   0,
+   1
+  ],
+  "prompt_sha256": "31f115d0230fbad1c0daee548057e141d76629c6fafb96fdd87d6301abddca46",
+  "query_scene": 0,
+  "spans": [
+   [
+    12,
+    268
+   ],
+   [
+    270,
+    526
+   ]
+  ]
+ },
+ {
+  "chosen_label": "A",
+  "chosen_slot": 0,
+  "gt_label": "B",
+  "item_id": "idx-0002-27d0108460e9",
+  "legend_id": "identity",
+  "n_tokens": 579,
+  "order": [
+   0,
+   1
+  ],
+  "prompt_sha256": "eb024aa4845400e3699a2029278d8f51aeb619c1d3227d575ca1e2699339cd18",
+  "query_scene": 1,
+  "spans": [
+   [
+    12,
+    268
+   ],
+   [
+    270,
+    526
+   ]
+  ]
+ },
+ {
+  "chosen_label": "A",
+  "chosen_slot": 0,
+  "gt_label": "B",
+  "item_id": "idx-0002-27d0108460e9",
+  "legend_id": "identity",
+  "n_tokens": 579,
+  "order": [
+   1,
+   0
+  ],
+  "prompt_sha256": "31f115d0230fbad1c0daee548057e141d76629c6fafb96fdd87d6301abddca46",
+  "query_scene": 0,
+  "spans": [
+   [
+    12,
+    268
+   ],
+   [
+    270,
+    526
+   ]
+  ]
+ },
+ {
+  "chosen_label": "A",
+  "chosen_slot": 0,
+  "gt_label": "A",
+  "item_id": "idx-0002-27d0108460e9",
+  "legend_id": "identity",
+  "n_tokens": 579,
+  "order": [
+   1,
+   0
+  ],
+  "prompt_sha256": "eb024aa4845400e3699a2029278d8f51aeb619c1d3227d575ca1e2699339cd18",
+  "query_scene": 1,
+  "spans": [
+   [
+    12,
+    268
+   ],
+   [
+    270,
+    526
+   ]
+  ]
+ },
+ {
+  "chosen_label": "A",
+  "chosen_slot": 1,
+  "gt_label": "B",
+  "item_id": "idx-0002-27d0108460e9",
+  "legend_id": "swapped",
+  "n_tokens": 579,
+  "order": [
+   0,
+   1
+  ],
+  "prompt_sha256": "9e0c81547e1ad1b8627cf9065f6efa883d8c631253f2a3469bf8cd08e13d092a",
+  "query_scene": 0,
+  "spans": [
+   [
+    12,
+    268
+   ],
+   [
+    270,
+    526
+   ]
+  ]
+ },
+ {
+  "chosen_label": "A",
+  "chosen_slot": 1,
+  "gt_label": "A",
+  "item_id": "idx-0002-27d0108460e9",
+  "legend_id": "swapped",
+  "n_tokens": 579,
+  "order": [
+   0,
+   1
+  ],
+  "prompt_sha256": "153965ed084d6e99f1e5dd93f2e2fb272e2f44b1bc024b889050ce9ef4caaf4d",
+  "query_scene": 1,
+  "spans": [
+   [
+    12,
+    268
+   ],
+   [
+    270,
+    526
+   ]
+  ]
+ },
+ {
+  "chosen_label": "A",
+  "chosen_slot": 1,
+  "gt_label": "A",
+  "item_id": "idx-0002-27d0108460e9",
+  "legend_id": "swapped",
+  "n_tokens": 579,
+  "order": [
+   1,
+   0
+  ],
+  "prompt_sha256": "9e0c81547e1ad1b8627cf9065f6efa883d8c631253f2a3469bf8cd08e13d092a",
+  "query_scene": 0,
+  "spans": [
+   [
+    12,
+    268
+   ],
+   [
+    270,
+    526
+   ]
+  ]
+ },
+ {
+  "chosen_label": "A",
+  "chosen_slot": 1,
+  "gt_label": "B",
+  "item_id": "idx-0002-27d0108460e9",
+  "legend_id": "swapped",
+  "n_tokens": 579,
+  "order": [
+   1,
+   0
+  ],
+  "prompt_sha256": "153965ed084d6e99f1e5dd93f2e2fb272e2f44b1bc024b889050ce9ef4caaf4d",
+  "query_scene": 1,
+  "spans": [
+   [
+    12,
+    268
+   ],
+   [
+    270,
+    526
+   ]
+  ]
+ }
+]

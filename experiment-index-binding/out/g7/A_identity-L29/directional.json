@@ -1,0 +1,1136 @@
+{
+  "artifact": "out/g7/A_identity-L29/contrastive.json",
+  "base": {
+    "accuracy": 1.0,
+    "chose_slot0": 36,
+    "chose_slot1": 36,
+    "mean_on_label_mass": 0.9993031217018142,
+    "n": 72,
+    "near_boundary": 0
+  },
+  "conditions": {
+    "A_identity|C4_random|L29|a-0.280722": {
+      "ci95": {
+        "high": 0.050651172619026366,
+        "low": 3.469446951953614e-18,
+        "point": 0.0
+      },
+      "from_slot0": {
+        "exact_ties": 0,
+        "flip_rate": 0.0,
+        "flips": 0,
+        "mean_signed_shift": 0.1493055735093852,
+        "median_signed_shift": 0.12500007823109627,
+        "n": 36,
+        "near_boundary_base": 0
+      },
+      "from_slot1": {
+        "exact_ties": 0,
+        "flip_rate": 0.0,
+        "flips": 0,
+        "mean_signed_shift": 0.1736111058982917,
+        "median_signed_shift": 0.12500024307519197,
+        "n": 36,
+        "near_boundary_base": 0
+      },
+      "harness_flip_rate": 0.0,
+      "mean_on_label_mass": 0.9994671016918599,
+      "pooled": {
+        "flip_rate": 0.0,
+        "flips": 0,
+        "mean_signed_shift_towards_slot0": 0.16145833970383844,
+        "n": 72
+      }
+    },
+    "A_identity|C4_random|L29|a-0.347561": {
+      "ci95": {
+        "high": 0.050651172619026366,
+        "low": 3.469446951953614e-18,
+        "point": 0.0
+      },
+      "from_slot0": {
+        "exact_ties": 0,
+        "flip_rate": 0.0,
+        "flips": 0,
+        "mean_signed_shift": 0.1736111221058915,
+        "median_signed_shift": 0.12500004470348358,
+        "n": 36,
+        "near_boundary_base": 0
+      },
+      "from_slot1": {
+        "exact_ties": 0,
+        "flip_rate": 0.0,
+        "flips": 0,
+        "mean_signed_shift": 0.2013888837536797,
+        "median_signed_shift": 0.2499996069818735,
+        "n": 36,
+        "near_boundary_base": 0
+      },
+      "harness_flip_rate": 0.0,
+      "mean_on_label_mass": 0.9994878385946827,
+      "pooled": {
+        "flip_rate": 0.0,
+        "flips": 0,
+        "mean_signed_shift_towards_slot0": 0.1875000029297856,
+        "n": 72
+      }
+    },
+    "A_identity|C4_random|L29|a-0.427767": {
+      "ci95": {
+        "high": 0.050651172619026366,
+        "low": 3.469446951953614e-18,
+        "point": 0.0
+      },
+      "from_slot0": {
+        "exact_ties": 0,
+        "flip_rate": 0.0,
+        "flips": 0,
+        "mean_signed_shift": 0.20833335628008676,
+        "median_signed_shift": 0.24999997951090336,
+        "n": 36,
+        "near_boundary_base": 0
+      },
+      "from_slot1": {
+        "exact_ties": 0,
+        "flip_rate": 0.0,
+        "flips": 0,
+        "mean_signed_shift": 0.24305555468890816,
+        "median_signed_shift": 0.24999990733340383,
+        "n": 36,
+        "near_boundary_base": 0
+      },
+      "harness_flip_rate": 0.0,
+      "mean_on_label_mass": 0.9995067737408034,
+      "pooled": {
+        "flip_rate": 0.0,
+        "flips": 0,
+        "mean_signed_shift_towards_slot0": 0.22569445548449746,
+        "n": 72
+      }
+    },
+    "A_identity|C4_random|L29|a-0.534709": {
+      "ci95": {
+        "high": 0.050651172619026366,
+        "low": 3.469446951953614e-18,
+        "point": 0.0
+      },
+      "from_slot0": {
+        "exact_ties": 0,
+        "flip_rate": 0.0,
+        "flips": 0,
+        "mean_signed_shift": 0.24305553563560048,
+        "median_signed_shift": 0.2499999888241291,
+        "n": 36,
+        "near_boundary_base": 0
+      },
+      "from_slot1": {
+        "exact_ties": 1,
+        "flip_rate": 0.0,
+        "flips": 0,
+        "mean_signed_shift": 0.24305552937504318,
+        "median_signed_shift": 0.25000003818422556,
+        "n": 36,
+        "near_boundary_base": 0
+      },
+      "harness_flip_rate": 0.0,
+      "mean_on_label_mass": 0.9995240181063613,
+      "pooled": {
+        "flip_rate": 0.0,
+        "flips": 0,
+        "mean_signed_shift_towards_slot0": 0.24305553250532183,
+        "n": 72
+      }
+    },
+    "A_identity|C4_random|L29|a-0.668386": {
+      "ci95": {
+        "high": 0.050651172619026366,
+        "low": 3.469446951953614e-18,
+        "point": 0.0
+      },
+      "from_slot0": {
+        "exact_ties": 0,
+        "flip_rate": 0.0,
+        "flips": 0,
+        "mean_signed_shift": 0.3020833255205717,
+        "median_signed_shift": 0.2500001937150955,
+        "n": 36,
+        "near_boundary_base": 0
+      },
+      "from_slot1": {
+        "exact_ties": 0,
+        "flip_rate": 0.0,
+        "flips": 0,
+        "mean_signed_shift": 0.31250000776102144,
+        "median_signed_shift": 0.3749998342245817,
+        "n": 36,
+        "near_boundary_base": 0
+      },
+      "harness_flip_rate": 0.0,
+      "mean_on_label_mass": 0.9995271133892756,
+      "pooled": {
+        "flip_rate": 0.0,
+        "flips": 0,
+        "mean_signed_shift_towards_slot0": 0.3072916666407966,
+        "n": 72
+      }
+    },
+    "A_identity|C4_random|L29|a-0.802063": {
+      "ci95": {
+        "high": 0.050651172619026366,
+        "low": 3.469446951953614e-18,
+        "point": 0.0
+      },
+      "from_slot0": {
+        "exact_ties": 0,
+        "flip_rate": 0.0,
+        "flips": 0,
+        "mean_signed_shift": 0.33680554484534597,
+        "median_signed_shift": 0.37499992549419403,
+        "n": 36,
+        "near_boundary_base": 0
+      },
+      "from_slot1": {
+        "exact_ties": 0,
+        "flip_rate": 0.0,
+        "flips": 0,
+        "mean_signed_shift": 0.3194444395420659,
+        "median_signed_shift": 0.3749998053535819,
+        "n": 36,
+        "near_boundary_base": 0
+      },
+      "harness_flip_rate": 0.0,
+      "mean_on_label_mass": 0.9995207157335244,
+      "pooled": {
+        "flip_rate": 0.0,
+        "flips": 0,
+        "mean_signed_shift_towards_slot0": 0.32812499219370594,
+        "n": 72
+      }
+    },
+    "A_identity|C4_random|L29|a-1.00258": {
+      "ci95": {
+        "high": 0.050651172619026366,
+        "low": 3.469446951953614e-18,
+        "point": 0.0
+      },
+      "from_slot0": {
+        "exact_ties": 0,
+        "flip_rate": 0.0,
+        "flips": 0,
+        "mean_signed_shift": 0.3750000033631093,
+        "median_signed_shift": 0.3750000298023224,
+        "n": 36,
+        "near_boundary_base": 0
+      },
+      "from_slot1": {
+        "exact_ties": 0,
+        "flip_rate": 0.0,
+        "flips": 0,
+        "mean_signed_shift": 0.3402777867158875,
+        "median_signed_shift": 0.37499980721622705,
+        "n": 36,
+        "near_boundary_base": 0
+      },
+      "harness_flip_rate": 0.0,
+      "mean_on_label_mass": 0.9994881644120647,
+      "pooled": {
+        "flip_rate": 0.0,
+        "flips": 0,
+        "mean_signed_shift_towards_slot0": 0.3576388950394984,
+        "n": 72
+      }
+    },
+    "A_identity|C4_random|L29|a-1.20309": {
+      "ci95": {
+        "high": 0.050651172619026366,
+        "low": 3.469446951953614e-18,
+        "point": 0.0
+      },
+      "from_slot0": {
+        "exact_ties": 0,
+        "flip_rate": 0.0,
+        "flips": 0,
+        "mean_signed_shift": 0.3923611091191156,
+        "median_signed_shift": 0.3750000335276127,
+        "n": 36,
+        "near_boundary_base": 0
+      },
+      "from_slot1": {
+        "exact_ties": 0,
+        "flip_rate": 0.0,
+        "flips": 0,
+        "mean_signed_shift": 0.3541667008280961,
+        "median_signed_shift": 0.3749998938292265,
+        "n": 36,
+        "near_boundary_base": 0
+      },
+      "harness_flip_rate": 0.0,
+      "mean_on_label_mass": 0.9994130265420407,
+      "pooled": {
+        "flip_rate": 0.0,
+        "flips": 0,
+        "mean_signed_shift_towards_slot0": 0.37326390497360584,
+        "n": 72
+      }
+    },
+    "A_identity|C4_random|L29|a0.0": {
+      "ci95": {
+        "high": 0.050651172619026366,
+        "low": 3.469446951953614e-18,
+        "point": 0.0
+      },
+      "from_slot0": {
+        "exact_ties": 36,
+        "flip_rate": 0.0,
+        "flips": 0,
+        "mean_signed_shift": 0.0,
+        "median_signed_shift": 0.0,
+        "n": 36,
+        "near_boundary_base": 0
+      },
+      "from_slot1": {
+        "exact_ties": 36,
+        "flip_rate": 0.0,
+        "flips": 0,
+        "mean_signed_shift": 0.0,
+        "median_signed_shift": 0.0,
+        "n": 36,
+        "near_boundary_base": 0
+      },
+      "harness_flip_rate": 0.0,
+      "mean_on_label_mass": 0.9993031217018142,
+      "pooled": {
+        "flip_rate": 0.0,
+        "flips": 0,
+        "mean_signed_shift_towards_slot0": 0.0,
+        "n": 72
+      }
+    },
+    "A_identity|C4_random|L29|a0.280722": {
+      "ci95": {
+        "high": 0.050651172619026366,
+        "low": 3.469446951953614e-18,
+        "point": 0.0
+      },
+      "from_slot0": {
+        "exact_ties": 0,
+        "flip_rate": 0.0,
+        "flips": 0,
+        "mean_signed_shift": -0.14930554401750365,
+        "median_signed_shift": -0.12500003911554813,
+        "n": 36,
+        "near_boundary_base": 0
+      },
+      "from_slot1": {
+        "exact_ties": 0,
+        "flip_rate": 0.0,
+        "flips": 0,
+        "mean_signed_shift": -0.2187500091515378,
+        "median_signed_shift": -0.2499998235143721,
+        "n": 36,
+        "near_boundary_base": 0
+      },
+      "harness_flip_rate": 0.0,
+      "mean_on_label_mass": 0.998950568676163,
+      "pooled": {
+        "flip_rate": 0.0,
+        "flips": 0,
+        "mean_signed_shift_towards_slot0": -0.18402777658452074,
+        "n": 72
+      }
+    },
+    "A_identity|C4_random|L29|a0.347561": {
+      "ci95": {
+        "high": 0.050651172619026366,
+        "low": 3.469446951953614e-18,
+        "point": 0.0
+      },
+      "from_slot0": {
+        "exact_ties": 0,
+        "flip_rate": 0.0,
+        "flips": 0,
+        "mean_signed_shift": -0.1840277727589839,
+        "median_signed_shift": -0.12500014901161194,
+        "n": 36,
+        "near_boundary_base": 0
+      },
+      "from_slot1": {
+        "exact_ties": 0,
+        "flip_rate": 0.0,
+        "flips": 0,
+        "mean_signed_shift": -0.28472219016920364,
+        "median_signed_shift": -0.2500001036096364,
+        "n": 36,
+        "near_boundary_base": 0
+      },
+      "harness_flip_rate": 0.0,
+      "mean_on_label_mass": 0.9988226031321877,
+      "pooled": {
+        "flip_rate": 0.0,
+        "flips": 0,
+        "mean_signed_shift_towards_slot0": -0.23437498146409375,
+        "n": 72
+      }
+    },
+    "A_identity|C4_random|L29|a0.427767": {
+      "ci95": {
+        "high": 0.050651172619026366,
+        "low": 3.469446951953614e-18,
+        "point": 0.0
+      },
+      "from_slot0": {
+        "exact_ties": 0,
+        "flip_rate": 0.0,
+        "flips": 0,
+        "mean_signed_shift": -0.22916666340703765,
+        "median_signed_shift": -0.24999994970858097,
+        "n": 36,
+        "near_boundary_base": 0
+      },
+      "from_slot1": {
+        "exact_ties": 0,
+        "flip_rate": 0.0,
+        "flips": 0,
+        "mean_signed_shift": -0.343750012301219,
+        "median_signed_shift": -0.37499990640208125,
+        "n": 36,
+        "near_boundary_base": 0
+      },
+      "harness_flip_rate": 0.0,
+      "mean_on_label_mass": 0.9986436193689264,
+      "pooled": {
+        "flip_rate": 0.0,
+        "flips": 0,
+        "mean_signed_shift_towards_slot0": -0.28645833785412833,
+        "n": 72
+      }
+    },
+    "A_identity|C4_random|L29|a0.534709": {
+      "ci95": {
+        "high": 0.050651172619026366,
+        "low": 3.469446951953614e-18,
+        "point": 0.0
+      },
+      "from_slot0": {
+        "exact_ties": 0,
+        "flip_rate": 0.0,
+        "flips": 0,
+        "mean_signed_shift": -0.25694443052634597,
+        "median_signed_shift": -0.2499999925494194,
+        "n": 36,
+        "near_boundary_base": 0
+      },
+      "from_slot1": {
+        "exact_ties": 0,
+        "flip_rate": 0.0,
+        "flips": 0,
+        "mean_signed_shift": -0.43402774441832054,
+        "median_signed_shift": -0.4999997513368726,
+        "n": 36,
+        "near_boundary_base": 0
+      },
+      "harness_flip_rate": 0.0,
+      "mean_on_label_mass": 0.9983829593774216,
+      "pooled": {
+        "flip_rate": 0.0,
+        "flips": 0,
+        "mean_signed_shift_towards_slot0": -0.3454860874723333,
+        "n": 72
+      }
+    },
+    "A_identity|C4_random|L29|a0.668386": {
+      "ci95": {
+        "high": 0.050651172619026366,
+        "low": 3.469446951953614e-18,
+        "point": 0.0
+      },
+      "from_slot0": {
+        "exact_ties": 0,
+        "flip_rate": 0.0,
+        "flips": 0,
+        "mean_signed_shift": -0.3229166724615627,
+        "median_signed_shift": -0.374999962747097,
+        "n": 36,
+        "near_boundary_base": 0
+      },
+      "from_slot1": {
+        "exact_ties": 0,
+        "flip_rate": 0.0,
+        "flips": 0,
+        "mean_signed_shift": -0.5659721903567616,
+        "median_signed_shift": -0.6249997285194695,
+        "n": 36,
+        "near_boundary_base": 0
+      },
+      "harness_flip_rate": 0.0,
+      "mean_on_label_mass": 0.9980247037051918,
+      "pooled": {
+        "flip_rate": 0.0,
+        "flips": 0,
+        "mean_signed_shift_towards_slot0": -0.4444444314091622,
+        "n": 72
+      }
+    },
+    "A_identity|C4_random|L29|a0.802063": {
+      "ci95": {
+        "high": 0.050651172619026366,
+        "low": 3.469446951953614e-18,
+        "point": 0.0
+      },
+      "from_slot0": {
+        "exact_ties": 0,
+        "flip_rate": 0.0,
+        "flips": 0,
+        "mean_signed_shift": -0.3819444459449086,
+        "median_signed_shift": -0.3749999888241291,
+        "n": 36,
+        "near_boundary_base": 0
+      },
+      "from_slot1": {
+        "exact_ties": 0,
+        "flip_rate": 0.0,
+        "flips": 0,
+        "mean_signed_shift": -0.6840277567842148,
+        "median_signed_shift": -0.74999984446913,
+        "n": 36,
+        "near_boundary_base": 0
+      },
+      "harness_flip_rate": 0.0,
+      "mean_on_label_mass": 0.997557993320192,
+      "pooled": {
+        "flip_rate": 0.0,
+        "flips": 0,
+        "mean_signed_shift_towards_slot0": -0.5329861013645617,
+        "n": 72
+      }
+    },
+    "A_identity|C4_random|L29|a1.00258": {
+      "ci95": {
+        "high": 0.050651172619026366,
+        "low": 3.469446951953614e-18,
+        "point": 0.0
+      },
+      "from_slot0": {
+        "exact_ties": 0,
+        "flip_rate": 0.0,
+        "flips": 0,
+        "mean_signed_shift": -0.4444444340446757,
+        "median_signed_shift": -0.49999980069696903,
+        "n": 36,
+        "near_boundary_base": 0
+      },
+      "from_slot1": {
+        "exact_ties": 0,
+        "flip_rate": 0.0,
+        "flips": 0,
+        "mean_signed_shift": -0.8680555484606884,
+        "median_signed_shift": -0.874999932013452,
+        "n": 36,
+        "near_boundary_base": 0
+      },
+      "harness_flip_rate": 0.0,
+      "mean_on_label_mass": 0.9968425196679568,
+      "pooled": {
+        "flip_rate": 0.0,
+        "flips": 0,
+        "mean_signed_shift_towards_slot0": -0.656249991252682,
+        "n": 72
+      }
+    },
+    "A_identity|C4_random|L29|a1.20309": {
+      "ci95": {
+        "high": 0.050651172619026366,
+        "low": 3.469446951953614e-18,
+        "point": 0.0
+      },
+      "from_slot0": {
+        "exact_ties": 0,
+        "flip_rate": 0.0,
+        "flips": 0,
+        "mean_signed_shift": -0.49305557237110204,
+        "median_signed_shift": -0.5,
+        "n": 36,
+        "near_boundary_base": 0
+      },
+      "from_slot1": {
+        "exact_ties": 0,
+        "flip_rate": 0.0,
+        "flips": 0,
+        "mean_signed_shift": -1.0069444268204581,
+        "median_signed_shift": -0.9999999729916453,
+        "n": 36,
+        "near_boundary_base": 0
+      },
+      "harness_flip_rate": 0.0,
+      "mean_on_label_mass": 0.9961153016500046,
+      "pooled": {
+        "flip_rate": 0.0,
+        "flips": 0,
+        "mean_signed_shift_towards_slot0": -0.7499999995957801,
+        "n": 72
+      }
+    },
+    "A_identity|real|L29|a-0.280722": {
+      "ci95": {
+        "high": 0.09574175223774595,
+        "low": 0.007651021902445619,
+        "point": 0.027777777777777776
+      },
+      "from_slot0": {
+        "exact_ties": 0,
+        "flip_rate": 0.05555555555555555,
+        "flips": 2,
+        "mean_signed_shift": -1.9652777698615358,
+        "median_signed_shift": -1.9999999050050974,
+        "n": 36,
+        "near_boundary_base": 0
+      },
+      "from_slot1": {
+        "exact_ties": 0,
+        "flip_rate": 0.0,
+        "flips": 0,
+        "mean_signed_shift": -1.3715277648944821,
+        "median_signed_shift": -1.374999916413799,
+        "n": 36,
+        "near_boundary_base": 0
+      },
+      "harness_flip_rate": 0.027777777777777776,
+      "mean_on_label_mass": 0.9991479059826816,
+      "pooled": {
+        "flip_rate": 0.027777777777777776,
+        "flips": 2,
+        "mean_signed_shift_towards_slot0": -1.668402767378009,
+        "n": 72
+      }
+    },
+    "A_identity|real|L29|a-0.347561": {
+      "ci95": {
+        "high": 0.09574175223774595,
+        "low": 0.007651021902445619,
+        "point": 0.027777777777777776
+      },
+      "from_slot0": {
+        "exact_ties": 0,
+        "flip_rate": 0.05555555555555555,
+        "flips": 2,
+        "mean_signed_shift": -2.4826388938042023,
+        "median_signed_shift": -2.499999914318323,
+        "n": 36,
+        "near_boundary_base": 0
+      },
+      "from_slot1": {
+        "exact_ties": 0,
+        "flip_rate": 0.0,
+        "flips": 0,
+        "mean_signed_shift": -1.6979166668380559,
+        "median_signed_shift": -1.7499999448191375,
+        "n": 36,
+        "near_boundary_base": 0
+      },
+      "harness_flip_rate": 0.027777777777777776,
+      "mean_on_label_mass": 0.9990959105812686,
+      "pooled": {
+        "flip_rate": 0.027777777777777776,
+        "flips": 2,
+        "mean_signed_shift_towards_slot0": -2.090277780321129,
+        "n": 72
+      }
+    },
+    "A_identity|real|L29|a-0.427767": {
+      "ci95": {
+        "high": 0.3003275894865126,
+        "low": 0.11951479378067013,
+        "point": 0.19444444444444445
+      },
+      "from_slot0": {
+        "exact_ties": 0,
+        "flip_rate": 0.3888888888888889,
+        "flips": 14,
+        "mean_signed_shift": -3.121527773586826,
+        "median_signed_shift": -3.124999947845936,
+        "n": 36,
+        "near_boundary_base": 0
+      },
+      "from_slot1": {
+        "exact_ties": 0,
+        "flip_rate": 0.0,
+        "flips": 0,
+        "mean_signed_shift": -2.045138875688685,
+        "median_signed_shift": -2.0000002906890586,
+        "n": 36,
+        "near_boundary_base": 0
+      },
+      "harness_flip_rate": 0.19444444444444445,
+      "mean_on_label_mass": 0.999024253225798,
+      "pooled": {
+        "flip_rate": 0.19444444444444445,
+        "flips": 14,
+        "mean_signed_shift_towards_slot0": -2.5833333246377554,
+        "n": 72
+      }
+    },
+    "A_identity|real|L29|a-0.534709": {
+      "ci95": {
+        "high": 0.6125290769301721,
+        "low": 0.3874709230698279,
+        "point": 0.5
+      },
+      "from_slot0": {
+        "exact_ties": 0,
+        "flip_rate": 1.0,
+        "flips": 36,
+        "mean_signed_shift": -3.993055548881077,
+        "median_signed_shift": -3.999999977648258,
+        "n": 36,
+        "near_boundary_base": 0
+      },
+      "from_slot1": {
+        "exact_ties": 0,
+        "flip_rate": 0.0,
+        "flips": 0,
+        "mean_signed_shift": -2.552083354556493,
+        "median_signed_shift": -2.6249997647246346,
+        "n": 36,
+        "near_boundary_base": 0
+      },
+      "harness_flip_rate": 0.5,
+      "mean_on_label_mass": 0.9989458033982778,
+      "pooled": {
+        "flip_rate": 0.5,
+        "flips": 36,
+        "mean_signed_shift_towards_slot0": -3.2725694517187853,
+        "n": 72
+      }
+    },
+    "A_identity|real|L29|a-0.668386": {
+      "ci95": {
+        "high": 0.6125290769301721,
+        "low": 0.3874709230698279,
+        "point": 0.5
+      },
+      "from_slot0": {
+        "exact_ties": 0,
+        "flip_rate": 1.0,
+        "flips": 36,
+        "mean_signed_shift": -4.975694441081335,
+        "median_signed_shift": -4.999999914318323,
+        "n": 36,
+        "near_boundary_base": 0
+      },
+      "from_slot1": {
+        "exact_ties": 0,
+        "flip_rate": 0.0,
+        "flips": 0,
+        "mean_signed_shift": -3.111111009700431,
+        "median_signed_shift": -3.124999871244654,
+        "n": 36,
+        "near_boundary_base": 0
+      },
+      "harness_flip_rate": 0.5,
+      "mean_on_label_mass": 0.9988317356892367,
+      "pooled": {
+        "flip_rate": 0.5,
+        "flips": 36,
+        "mean_signed_shift_towards_slot0": -4.043402725390883,
+        "n": 72
+      }
+    },
+    "A_identity|real|L29|a-0.802063": {
+      "ci95": {
+        "high": 0.6125290769301721,
+        "low": 0.3874709230698279,
+        "point": 0.5
+      },
+      "from_slot0": {
+        "exact_ties": 0,
+        "flip_rate": 1.0,
+        "flips": 36,
+        "mean_signed_shift": -5.868055559643027,
+        "median_signed_shift": -5.87500012665987,
+        "n": 36,
+        "near_boundary_base": 0
+      },
+      "from_slot1": {
+        "exact_ties": 0,
+        "flip_rate": 0.0,
+        "flips": 0,
+        "mean_signed_shift": -3.5868055693766414,
+        "median_signed_shift": -3.6249998239800334,
+        "n": 36,
+        "near_boundary_base": 0
+      },
+      "harness_flip_rate": 0.5,
+      "mean_on_label_mass": 0.9986738607405843,
+      "pooled": {
+        "flip_rate": 0.5,
+        "flips": 36,
+        "mean_signed_shift_towards_slot0": -4.7274305645098345,
+        "n": 72
+      }
+    },
+    "A_identity|real|L29|a-1.00258": {
+      "ci95": {
+        "high": 0.6125290769301721,
+        "low": 0.3874709230698279,
+        "point": 0.5
+      },
+      "from_slot0": {
+        "exact_ties": 0,
+        "flip_rate": 1.0,
+        "flips": 36,
+        "mean_signed_shift": -6.989583330875677,
+        "median_signed_shift": -6.999999990686774,
+        "n": 36,
+        "near_boundary_base": 0
+      },
+      "from_slot1": {
+        "exact_ties": 0,
+        "flip_rate": 0.0,
+        "flips": 0,
+        "mean_signed_shift": -4.236111118063693,
+        "median_signed_shift": -4.249999911990017,
+        "n": 36,
+        "near_boundary_base": 0
+      },
+      "harness_flip_rate": 0.5,
+      "mean_on_label_mass": 0.9982847124458405,
+      "pooled": {
+        "flip_rate": 0.5,
+        "flips": 36,
+        "mean_signed_shift_towards_slot0": -5.612847224469685,
+        "n": 72
+      }
+    },
+    "A_identity|real|L29|a-1.20309": {
+      "ci95": {
+        "high": 0.6125290769301721,
+        "low": 0.3874709230698279,
+        "point": 0.5
+      },
+      "from_slot0": {
+        "exact_ties": 0,
+        "flip_rate": 1.0,
+        "flips": 36,
+        "mean_signed_shift": -8.052083365069443,
+        "median_signed_shift": -8.125000074505806,
+        "n": 36,
+        "near_boundary_base": 0
+      },
+      "from_slot1": {
+        "exact_ties": 0,
+        "flip_rate": 0.0,
+        "flips": 0,
+        "mean_signed_shift": -4.694444549994336,
+        "median_signed_shift": -4.6250004335306585,
+        "n": 36,
+        "near_boundary_base": 0
+      },
+      "harness_flip_rate": 0.5,
+      "mean_on_label_mass": 0.9975322186591661,
+      "pooled": {
+        "flip_rate": 0.5,
+        "flips": 36,
+        "mean_signed_shift_towards_slot0": -6.37326395753189,
+        "n": 72
+      }
+    },
+    "A_identity|real|L29|a0.0": {
+      "ci95": {
+        "high": 0.050651172619026366,
+        "low": 3.469446951953614e-18,
+        "point": 0.0
+      },
+      "from_slot0": {
+        "exact_ties": 36,
+        "flip_rate": 0.0,
+        "flips": 0,
+        "mean_signed_shift": 0.0,
+        "median_signed_shift": 0.0,
+        "n": 36,
+        "near_boundary_base": 0
+      },
+      "from_slot1": {
+        "exact_ties": 36,
+        "flip_rate": 0.0,
+        "flips": 0,
+        "mean_signed_shift": 0.0,
+        "median_signed_shift": 0.0,
+        "n": 36,
+        "near_boundary_base": 0
+      },
+      "harness_flip_rate": 0.0,
+      "mean_on_label_mass": 0.9993031217018142,
+      "pooled": {
+        "flip_rate": 0.0,
+        "flips": 0,
+        "mean_signed_shift_towards_slot0": 0.0,
+        "n": 72
+      }
+    },
+    "A_identity|real|L29|a0.280722": {
+      "ci95": {
+        "high": 0.050651172619026366,
+        "low": 3.469446951953614e-18,
+        "point": 0.0
+      },
+      "from_slot0": {
+        "exact_ties": 0,
+        "flip_rate": 0.0,
+        "flips": 0,
+        "mean_signed_shift": 1.1145833312637277,
+        "median_signed_shift": 1.1249999776482582,
+        "n": 36,
+        "near_boundary_base": 0
+      },
+      "from_slot1": {
+        "exact_ties": 0,
+        "flip_rate": 0.0,
+        "flips": 0,
+        "mean_signed_shift": 1.5694444717503049,
+        "median_signed_shift": 1.6249998700805008,
+        "n": 36,
+        "near_boundary_base": 0
+      },
+      "harness_flip_rate": 0.0,
+      "mean_on_label_mass": 0.9993322077271942,
+      "pooled": {
+        "flip_rate": 0.0,
+        "flips": 0,
+        "mean_signed_shift_towards_slot0": 1.3420139015070163,
+        "n": 72
+      }
+    },
+    "A_identity|real|L29|a0.347561": {
+      "ci95": {
+        "high": 0.07456602149751088,
+        "low": 0.002455951882098094,
+        "point": 0.013888888888888888
+      },
+      "from_slot0": {
+        "exact_ties": 0,
+        "flip_rate": 0.0,
+        "flips": 0,
+        "mean_signed_shift": 1.3229166576768168,
+        "median_signed_shift": 1.3749998807907104,
+        "n": 36,
+        "near_boundary_base": 0
+      },
+      "from_slot1": {
+        "exact_ties": 0,
+        "flip_rate": 0.027777777777777776,
+        "flips": 1,
+        "mean_signed_shift": 2.0208333656579875,
+        "median_signed_shift": 2.0000001075677574,
+        "n": 36,
+        "near_boundary_base": 0
+      },
+      "harness_flip_rate": 0.013888888888888888,
+      "mean_on_label_mass": 0.999330380187732,
+      "pooled": {
+        "flip_rate": 0.013888888888888888,
+        "flips": 1,
+        "mean_signed_shift_towards_slot0": 1.6718750116674022,
+        "n": 72
+      }
+    },
+    "A_identity|real|L29|a0.427767": {
+      "ci95": {
+        "high": 0.07456602149751088,
+        "low": 0.002455951882098094,
+        "point": 0.013888888888888888
+      },
+      "from_slot0": {
+        "exact_ties": 0,
+        "flip_rate": 0.0,
+        "flips": 0,
+        "mean_signed_shift": 1.503472236554242,
+        "median_signed_shift": 1.5000000223517418,
+        "n": 36,
+        "near_boundary_base": 0
+      },
+      "from_slot1": {
+        "exact_ties": 0,
+        "flip_rate": 0.027777777777777776,
+        "flips": 1,
+        "mean_signed_shift": 2.6041666923685827,
+        "median_signed_shift": 2.625000029336661,
+        "n": 36,
+        "near_boundary_base": 0
+      },
+      "harness_flip_rate": 0.013888888888888888,
+      "mean_on_label_mass": 0.9993159916129015,
+      "pooled": {
+        "flip_rate": 0.013888888888888888,
+        "flips": 1,
+        "mean_signed_shift_towards_slot0": 2.0538194644614123,
+        "n": 72
+      }
+    },
+    "A_identity|real|L29|a0.534709": {
+      "ci95": {
+        "high": 0.07456602149751088,
+        "low": 0.002455951882098094,
+        "point": 0.013888888888888888
+      },
+      "from_slot0": {
+        "exact_ties": 0,
+        "flip_rate": 0.0,
+        "flips": 0,
+        "mean_signed_shift": 1.7430555313993763,
+        "median_signed_shift": 1.7499998821876943,
+        "n": 36,
+        "near_boundary_base": 0
+      },
+      "from_slot1": {
+        "exact_ties": 0,
+        "flip_rate": 0.027777777777777776,
+        "flips": 1,
+        "mean_signed_shift": 3.4479166735351705,
+        "median_signed_shift": 3.5000000246800482,
+        "n": 36,
+        "near_boundary_base": 0
+      },
+      "harness_flip_rate": 0.013888888888888888,
+      "mean_on_label_mass": 0.9993011789790924,
+      "pooled": {
+        "flip_rate": 0.013888888888888888,
+        "flips": 1,
+        "mean_signed_shift_towards_slot0": 2.5954861024672735,
+        "n": 72
+      }
+    },
+    "A_identity|real|L29|a0.668386": {
+      "ci95": {
+        "high": 0.15247979486182323,
+        "low": 0.030025381560116145,
+        "point": 0.06944444444444445
+      },
+      "from_slot0": {
+        "exact_ties": 0,
+        "flip_rate": 0.0,
+        "flips": 0,
+        "mean_signed_shift": 1.9791666822275147,
+        "median_signed_shift": 2.000000028871,
+        "n": 36,
+        "near_boundary_base": 0
+      },
+      "from_slot1": {
+        "exact_ties": 0,
+        "flip_rate": 0.1388888888888889,
+        "flips": 5,
+        "mean_signed_shift": 4.5520833509637875,
+        "median_signed_shift": 4.624999965541065,
+        "n": 36,
+        "near_boundary_base": 0
+      },
+      "harness_flip_rate": 0.06944444444444445,
+      "mean_on_label_mass": 0.9992926069114927,
+      "pooled": {
+        "flip_rate": 0.06944444444444445,
+        "flips": 5,
+        "mean_signed_shift_towards_slot0": 3.265625016595651,
+        "n": 72
+      }
+    },
+    "A_identity|real|L29|a0.802063": {
+      "ci95": {
+        "high": 0.6125290769301721,
+        "low": 0.3874709230698279,
+        "point": 0.5
+      },
+      "from_slot0": {
+        "exact_ties": 0,
+        "flip_rate": 0.0,
+        "flips": 0,
+        "mean_signed_shift": 2.2152778391545223,
+        "median_signed_shift": 2.250000028638169,
+        "n": 36,
+        "near_boundary_base": 0
+      },
+      "from_slot1": {
+        "exact_ties": 0,
+        "flip_rate": 1.0,
+        "flips": 36,
+        "mean_signed_shift": 5.62152780203097,
+        "median_signed_shift": 5.749999965541065,
+        "n": 36,
+        "near_boundary_base": 0
+      },
+      "harness_flip_rate": 0.5,
+      "mean_on_label_mass": 0.9993129738011501,
+      "pooled": {
+        "flip_rate": 0.5,
+        "flips": 36,
+        "mean_signed_shift_towards_slot0": 3.918402820592746,
+        "n": 72
+      }
+    },
+    "A_identity|real|L29|a1.00258": {
+      "ci95": {
+        "high": 0.6125290769301721,
+        "low": 0.3874709230698279,
+        "point": 0.5
+      },
+      "from_slot0": {
+        "exact_ties": 0,
+        "flip_rate": 0.0,
+        "flips": 0,
+        "mean_signed_shift": 2.5208333509443843,
+        "median_signed_shift": 2.5000000721774995,
+        "n": 36,
+        "near_boundary_base": 0
+      },
+      "from_slot1": {
+        "exact_ties": 0,
+        "flip_rate": 1.0,
+        "flips": 36,
+        "mean_signed_shift": 6.944444456280002,
+        "median_signed_shift": 6.999999841675162,
+        "n": 36,
+        "near_boundary_base": 0
+      },
+      "harness_flip_rate": 0.5,
+      "mean_on_label_mass": 0.9993412567774713,
+      "pooled": {
+        "flip_rate": 0.5,
+        "flips": 36,
+        "mean_signed_shift_towards_slot0": 4.732638903612194,
+        "n": 72
+      }
+    },
+    "A_identity|real|L29|a1.20309": {
+      "ci95": {
+        "high": 0.6125290769301721,
+        "low": 0.3874709230698279,
+        "point": 0.5
+      },
+      "from_slot0": {
+        "exact_ties": 0,
+        "flip_rate": 0.0,
+        "flips": 0,
+        "mean_signed_shift": 2.763888874941687,
+        "median_signed_shift": 2.750000006519258,
+        "n": 36,
+        "near_boundary_base": 0
+      },
+      "from_slot1": {
+        "exact_ties": 0,
+        "flip_rate": 1.0,
+        "flips": 36,
+        "mean_signed_shift": 7.881944455193459,
+        "median_signed_shift": 7.9999999245628715,
+        "n": 36,
+        "near_boundary_base": 0
+      },
+      "harness_flip_rate": 0.5,
+      "mean_on_label_mass": 0.9993421693264585,
+      "pooled": {
+        "flip_rate": 0.5,
+        "flips": 36,
+        "mean_signed_shift_towards_slot0": 5.322916665067573,
+        "n": 72
+      }
+    }
+  },
+  "grid_step": 0.125
+}

@@ -1,0 +1,11 @@
+# CPU rehearsal output. Stub artifacts, evidence of nothing.
+out-cputest/
+# NOTE: there is deliberately NO `out/` rule here. The curated run artifacts that the
+# shipped numbers re-derive from live under out/, and they are meant to be tracked. An
+# `out/` rule here would also silently defeat the root .gitignore's negations for the
+# saved direction vectors, because git never descends into an excluded directory, so a
+# negation below an excluded parent can never fire. The heavy and throwaway output
+# classes are excluded by TYPE in the root .gitignore instead.
+__pycache__/
+*.pyc
+.pytest_cache/

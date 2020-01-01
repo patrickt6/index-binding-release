@@ -1,0 +1,2267 @@
+{
+  "arms_beating_their_matched_random": [],
+  "cells": {
+    "a10.0": {
+      "attn_index": {
+        "all_landed": true,
+        "comparisons": {
+          "layer_index": {
+            "fraction_of_reference": 1.0,
+            "n_shared_items": 36,
+            "paired_difference_ci": {
+              "alpha": 0.05,
+              "high": 0.0,
+              "low": 0.0,
+              "method": "percentile",
+              "n_items": 36,
+              "n_resamples": 10000,
+              "point": 0.0,
+              "seed": 20260819
+            },
+            "paired_difference_over_items": 0.0,
+            "target_exceeds_reference": false
+          }
+        },
+        "delta_norm_site": 13.86471939086914,
+        "directional": {
+          "available": true,
+          "constant_answer": true,
+          "distinct_patched_labels": [
+            "B"
+          ],
+          "flips_slot0_to_slot1": 72,
+          "flips_slot1_to_slot0": 0,
+          "n_gt_slot0": 72,
+          "n_gt_slot1": 72,
+          "n_scored": 144,
+          "one_directional": true,
+          "rate_slot0_to_slot1": 1.0,
+          "rate_slot1_to_slot0": 0.0,
+          "symmetry": 0.0
+        },
+        "flip": {
+          "denominator_rule": "a cell enters the denominator only if its clean run chose the ground-truth slot; a cell the model already got wrong cannot flip away from a correct answer",
+          "flip_rate": 0.5,
+          "n_dropped_clean_wrong": 0,
+          "n_flipped": 72,
+          "n_offered": 144,
+          "n_scored": 144
+        },
+        "flip_ci_over_items": {
+          "alpha": 0.05,
+          "high": 0.5,
+          "low": 0.5,
+          "method": "percentile",
+          "n_items": 36,
+          "n_resamples": 10000,
+          "point": 0.5,
+          "seed": 20260819
+        },
+        "flip_rate_over_items": 0.5,
+        "relative_injection": 13.578629860214328,
+        "sign_kind": "swap",
+        "site": "attn",
+        "token_norm_mean_site": 10.210691014925638,
+        "vector_kind": "delta_layer",
+        "wiring_check_only": false
+      },
+      "attn_random": {
+        "all_landed": true,
+        "delta_norm_site": 5.591136932373047,
+        "directional": {
+          "available": true,
+          "constant_answer": false,
+          "distinct_patched_labels": [
+            "A",
+            "B"
+          ],
+          "flips_slot0_to_slot1": 0,
+          "flips_slot1_to_slot0": 3,
+          "n_gt_slot0": 72,
+          "n_gt_slot1": 72,
+          "n_scored": 144,
+          "one_directional": true,
+          "rate_slot0_to_slot1": 0.0,
+          "rate_slot1_to_slot0": 0.041666666666666664,
+          "symmetry": 0.0
+        },
+        "flip": {
+          "denominator_rule": "a cell enters the denominator only if its clean run chose the ground-truth slot; a cell the model already got wrong cannot flip away from a correct answer",
+          "flip_rate": 0.020833333333333332,
+          "n_dropped_clean_wrong": 0,
+          "n_flipped": 3,
+          "n_offered": 144,
+          "n_scored": 144
+        },
+        "flip_ci_over_items": {
+          "alpha": 0.05,
+          "high": 0.0625,
+          "low": 0.0,
+          "method": "bca",
+          "n_items": 36,
+          "n_resamples": 10000,
+          "point": 0.020833333333333332,
+          "seed": 20260819
+        },
+        "flip_rate_over_items": 0.020833333333333332,
+        "relative_injection": 5.4757674325862125,
+        "sign_kind": "swap",
+        "site": "attn",
+        "token_norm_mean_site": 10.210691014925638,
+        "vector_kind": "random_site",
+        "wiring_check_only": false
+      },
+      "attn_sham": {
+        "all_landed": true,
+        "delta_norm_site": 5.591136932373047,
+        "directional": {
+          "available": true,
+          "constant_answer": false,
+          "distinct_patched_labels": [
+            "A",
+            "B"
+          ],
+          "flips_slot0_to_slot1": 3,
+          "flips_slot1_to_slot0": 0,
+          "n_gt_slot0": 72,
+          "n_gt_slot1": 72,
+          "n_scored": 144,
+          "one_directional": true,
+          "rate_slot0_to_slot1": 0.041666666666666664,
+          "rate_slot1_to_slot0": 0.0,
+          "symmetry": 0.0
+        },
+        "flip": {
+          "denominator_rule": "a cell enters the denominator only if its clean run chose the ground-truth slot; a cell the model already got wrong cannot flip away from a correct answer",
+          "flip_rate": 0.020833333333333332,
+          "n_dropped_clean_wrong": 0,
+          "n_flipped": 3,
+          "n_offered": 144,
+          "n_scored": 144
+        },
+        "flip_ci_over_items": {
+          "alpha": 0.05,
+          "high": 0.0625,
+          "low": 0.0,
+          "method": "bca",
+          "n_items": 36,
+          "n_resamples": 10000,
+          "point": 0.020833333333333332,
+          "seed": 20260819
+        },
+        "flip_rate_over_items": 0.020833333333333332,
+        "relative_injection": 5.4757674325862125,
+        "sign_kind": "sham",
+        "site": "attn",
+        "token_norm_mean_site": 10.210691014925638,
+        "vector_kind": "delta_site",
+        "wiring_check_only": false
+      },
+      "attn_site": {
+        "all_landed": true,
+        "comparisons": {
+          "attn_random": {
+            "fraction_of_reference": 12.0,
+            "n_shared_items": 36,
+            "paired_difference_ci": {
+              "alpha": 0.05,
+              "high": 0.2777777777777778,
+              "low": 0.16666666666666666,
+              "method": "bca",
+              "n_items": 36,
+              "n_resamples": 10000,
+              "point": 0.22916666666666666,
+              "seed": 20260819
+            },
+            "paired_difference_over_items": 0.22916666666666666,
+            "target_exceeds_reference": true
+          },
+          "attn_sham": {
+            "fraction_of_reference": 12.0,
+            "n_shared_items": 36,
+            "paired_difference_ci": {
+              "alpha": 0.05,
+              "high": 0.2777777777777778,
+              "low": 0.16666666666666666,
+              "method": "bca",
+              "n_items": 36,
+              "n_resamples": 10000,
+              "point": 0.22916666666666666,
+              "seed": 20260819
+            },
+            "paired_difference_over_items": 0.22916666666666666,
+            "target_exceeds_reference": true
+          },
+          "layer_index": {
+            "fraction_of_reference": 0.5,
+            "n_shared_items": 36,
+            "paired_difference_ci": {
+              "alpha": 0.05,
+              "high": -0.2013888888888889,
+              "low": -0.3055555555555556,
+              "method": "bca",
+              "n_items": 36,
+              "n_resamples": 10000,
+              "point": -0.25,
+              "seed": 20260819
+            },
+            "paired_difference_over_items": -0.25,
+            "target_exceeds_reference": false
+          }
+        },
+        "delta_norm_site": 5.591136932373047,
+        "directional": {
+          "available": true,
+          "constant_answer": false,
+          "distinct_patched_labels": [
+            "A",
+            "B"
+          ],
+          "flips_slot0_to_slot1": 36,
+          "flips_slot1_to_slot0": 0,
+          "n_gt_slot0": 72,
+          "n_gt_slot1": 72,
+          "n_scored": 144,
+          "one_directional": true,
+          "rate_slot0_to_slot1": 0.5,
+          "rate_slot1_to_slot0": 0.0,
+          "symmetry": 0.0
+        },
+        "flip": {
+          "denominator_rule": "a cell enters the denominator only if its clean run chose the ground-truth slot; a cell the model already got wrong cannot flip away from a correct answer",
+          "flip_rate": 0.25,
+          "n_dropped_clean_wrong": 0,
+          "n_flipped": 36,
+          "n_offered": 144,
+          "n_scored": 144
+        },
+        "flip_ci_over_items": {
+          "alpha": 0.05,
+          "high": 0.2986111111111111,
+          "low": 0.19444444444444445,
+          "method": "bca",
+          "n_items": 36,
+          "n_resamples": 10000,
+          "point": 0.25,
+          "seed": 20260819
+        },
+        "flip_rate_over_items": 0.25,
+        "relative_injection": 5.4757674325862125,
+        "sign_kind": "swap",
+        "site": "attn",
+        "token_norm_mean_site": 10.210691014925638,
+        "vector_kind": "delta_site",
+        "wiring_check_only": false
+      },
+      "layer_index": {
+        "all_landed": true,
+        "delta_norm_site": 13.86471939086914,
+        "directional": {
+          "available": true,
+          "constant_answer": true,
+          "distinct_patched_labels": [
+            "B"
+          ],
+          "flips_slot0_to_slot1": 72,
+          "flips_slot1_to_slot0": 0,
+          "n_gt_slot0": 72,
+          "n_gt_slot1": 72,
+          "n_scored": 144,
+          "one_directional": true,
+          "rate_slot0_to_slot1": 1.0,
+          "rate_slot1_to_slot0": 0.0,
+          "symmetry": 0.0
+        },
+        "flip": {
+          "denominator_rule": "a cell enters the denominator only if its clean run chose the ground-truth slot; a cell the model already got wrong cannot flip away from a correct answer",
+          "flip_rate": 0.5,
+          "n_dropped_clean_wrong": 0,
+          "n_flipped": 72,
+          "n_offered": 144,
+          "n_scored": 144
+        },
+        "flip_ci_over_items": {
+          "alpha": 0.05,
+          "high": 0.5,
+          "low": 0.5,
+          "method": "percentile",
+          "n_items": 36,
+          "n_resamples": 10000,
+          "point": 0.5,
+          "seed": 20260819
+        },
+        "flip_rate_over_items": 0.5,
+        "relative_injection": 2.1808421996842533,
+        "sign_kind": "swap",
+        "site": "layer",
+        "token_norm_mean_site": 63.57506926854452,
+        "vector_kind": "delta_layer",
+        "wiring_check_only": false
+      },
+      "mlp_identity": {
+        "all_landed": true,
+        "delta_norm_site": 13.86471939086914,
+        "directional": {
+          "available": true,
+          "constant_answer": true,
+          "distinct_patched_labels": [
+            "B"
+          ],
+          "flips_slot0_to_slot1": 72,
+          "flips_slot1_to_slot0": 0,
+          "n_gt_slot0": 72,
+          "n_gt_slot1": 72,
+          "n_scored": 144,
+          "one_directional": true,
+          "rate_slot0_to_slot1": 1.0,
+          "rate_slot1_to_slot0": 0.0,
+          "symmetry": 0.0
+        },
+        "flip": {
+          "denominator_rule": "a cell enters the denominator only if its clean run chose the ground-truth slot; a cell the model already got wrong cannot flip away from a correct answer",
+          "flip_rate": 0.5,
+          "n_dropped_clean_wrong": 0,
+          "n_flipped": 72,
+          "n_offered": 144,
+          "n_scored": 144
+        },
+        "flip_ci_over_items": {
+          "alpha": 0.05,
+          "high": 0.5,
+          "low": 0.5,
+          "method": "percentile",
+          "n_items": 36,
+          "n_resamples": 10000,
+          "point": 0.5,
+          "seed": 20260819
+        },
+        "flip_rate_over_items": 0.5,
+        "relative_injection": 7.160640525830999,
+        "sign_kind": "swap",
+        "site": "mlp",
+        "token_norm_mean_site": 19.362401088078816,
+        "vector_kind": "delta_layer",
+        "wiring_check_only": true
+      },
+      "mlp_random": {
+        "all_landed": true,
+        "delta_norm_site": 5.749162673950195,
+        "directional": {
+          "available": true,
+          "constant_answer": false,
+          "distinct_patched_labels": [
+            "A",
+            "B"
+          ],
+          "flips_slot0_to_slot1": 0,
+          "flips_slot1_to_slot0": 0,
+          "n_gt_slot0": 72,
+          "n_gt_slot1": 72,
+          "n_scored": 144,
+          "one_directional": false,
+          "rate_slot0_to_slot1": 0.0,
+          "rate_slot1_to_slot0": 0.0,
+          "symmetry": null
+        },
+        "flip": {
+          "denominator_rule": "a cell enters the denominator only if its clean run chose the ground-truth slot; a cell the model already got wrong cannot flip away from a correct answer",
+          "flip_rate": 0.0,
+          "n_dropped_clean_wrong": 0,
+          "n_flipped": 0,
+          "n_offered": 144,
+          "n_scored": 144
+        },
+        "flip_ci_over_items": {
+          "alpha": 0.05,
+          "high": 0.0,
+          "low": 0.0,
+          "method": "percentile",
+          "n_items": 36,
+          "n_resamples": 10000,
+          "point": 0.0,
+          "seed": 20260819
+        },
+        "flip_rate_over_items": 0.0,
+        "relative_injection": 2.9692405646373485,
+        "sign_kind": "swap",
+        "site": "mlp",
+        "token_norm_mean_site": 19.362401088078816,
+        "vector_kind": "random_site",
+        "wiring_check_only": false
+      },
+      "mlp_sham": {
+        "all_landed": true,
+        "delta_norm_site": 5.7491631507873535,
+        "directional": {
+          "available": true,
+          "constant_answer": false,
+          "distinct_patched_labels": [
+            "A",
+            "B"
+          ],
+          "flips_slot0_to_slot1": 0,
+          "flips_slot1_to_slot0": 0,
+          "n_gt_slot0": 72,
+          "n_gt_slot1": 72,
+          "n_scored": 144,
+          "one_directional": false,
+          "rate_slot0_to_slot1": 0.0,
+          "rate_slot1_to_slot0": 0.0,
+          "symmetry": null
+        },
+        "flip": {
+          "denominator_rule": "a cell enters the denominator only if its clean run chose the ground-truth slot; a cell the model already got wrong cannot flip away from a correct answer",
+          "flip_rate": 0.0,
+          "n_dropped_clean_wrong": 0,
+          "n_flipped": 0,
+          "n_offered": 144,
+          "n_scored": 144
+        },
+        "flip_ci_over_items": {
+          "alpha": 0.05,
+          "high": 0.0,
+          "low": 0.0,
+          "method": "percentile",
+          "n_items": 36,
+          "n_resamples": 10000,
+          "point": 0.0,
+          "seed": 20260819
+        },
+        "flip_rate_over_items": 0.0,
+        "relative_injection": 2.9692408109069905,
+        "sign_kind": "sham",
+        "site": "mlp",
+        "token_norm_mean_site": 19.362401088078816,
+        "vector_kind": "delta_site",
+        "wiring_check_only": false
+      },
+      "mlp_site": {
+        "all_landed": true,
+        "comparisons": {
+          "layer_index": {
+            "fraction_of_reference": 0.0,
+            "n_shared_items": 36,
+            "paired_difference_ci": {
+              "alpha": 0.05,
+              "high": -0.5,
+              "low": -0.5,
+              "method": "percentile",
+              "n_items": 36,
+              "n_resamples": 10000,
+              "point": -0.5,
+              "seed": 20260819
+            },
+            "paired_difference_over_items": -0.5,
+            "target_exceeds_reference": false
+          },
+          "mlp_random": {
+            "fraction_of_reference": null,
+            "n_shared_items": 36,
+            "paired_difference_ci": {
+              "alpha": 0.05,
+              "high": 0.0,
+              "low": 0.0,
+              "method": "percentile",
+              "n_items": 36,
+              "n_resamples": 10000,
+              "point": 0.0,
+              "seed": 20260819
+            },
+            "paired_difference_over_items": 0.0,
+            "target_exceeds_reference": false
+          },
+          "mlp_sham": {
+            "fraction_of_reference": null,
+            "n_shared_items": 36,
+            "paired_difference_ci": {
+              "alpha": 0.05,
+              "high": 0.0,
+              "low": 0.0,
+              "method": "percentile",
+              "n_items": 36,
+              "n_resamples": 10000,
+              "point": 0.0,
+              "seed": 20260819
+            },
+            "paired_difference_over_items": 0.0,
+            "target_exceeds_reference": false
+          }
+        },
+        "delta_norm_site": 5.7491631507873535,
+        "directional": {
+          "available": true,
+          "constant_answer": false,
+          "distinct_patched_labels": [
+            "A",
+            "B"
+          ],
+          "flips_slot0_to_slot1": 0,
+          "flips_slot1_to_slot0": 0,
+          "n_gt_slot0": 72,
+          "n_gt_slot1": 72,
+          "n_scored": 144,
+          "one_directional": false,
+          "rate_slot0_to_slot1": 0.0,
+          "rate_slot1_to_slot0": 0.0,
+          "symmetry": null
+        },
+        "flip": {
+          "denominator_rule": "a cell enters the denominator only if its clean run chose the ground-truth slot; a cell the model already got wrong cannot flip away from a correct answer",
+          "flip_rate": 0.0,
+          "n_dropped_clean_wrong": 0,
+          "n_flipped": 0,
+          "n_offered": 144,
+          "n_scored": 144
+        },
+        "flip_ci_over_items": {
+          "alpha": 0.05,
+          "high": 0.0,
+          "low": 0.0,
+          "method": "percentile",
+          "n_items": 36,
+          "n_resamples": 10000,
+          "point": 0.0,
+          "seed": 20260819
+        },
+        "flip_rate_over_items": 0.0,
+        "relative_injection": 2.9692408109069905,
+        "sign_kind": "swap",
+        "site": "mlp",
+        "token_norm_mean_site": 19.362401088078816,
+        "vector_kind": "delta_site",
+        "wiring_check_only": false
+      }
+    },
+    "a2.5": {
+      "attn_index": {
+        "all_landed": true,
+        "comparisons": {
+          "layer_index": {
+            "fraction_of_reference": 0.9338842975206612,
+            "n_shared_items": 36,
+            "paired_difference_ci": {
+              "alpha": 0.05,
+              "high": -0.027777777777777776,
+              "low": -0.10416666666666667,
+              "method": "bca",
+              "n_items": 36,
+              "n_resamples": 10000,
+              "point": -0.05555555555555555,
+              "seed": 20260819
+            },
+            "paired_difference_over_items": -0.05555555555555555,
+            "target_exceeds_reference": false
+          }
+        },
+        "delta_norm_site": 13.86471939086914,
+        "directional": {
+          "available": true,
+          "constant_answer": false,
+          "distinct_patched_labels": [
+            "A",
+            "B"
+          ],
+          "flips_slot0_to_slot1": 72,
+          "flips_slot1_to_slot0": 41,
+          "n_gt_slot0": 72,
+          "n_gt_slot1": 72,
+          "n_scored": 144,
+          "one_directional": false,
+          "rate_slot0_to_slot1": 1.0,
+          "rate_slot1_to_slot0": 0.5694444444444444,
+          "symmetry": 0.5694444444444444
+        },
+        "flip": {
+          "denominator_rule": "a cell enters the denominator only if its clean run chose the ground-truth slot; a cell the model already got wrong cannot flip away from a correct answer",
+          "flip_rate": 0.7847222222222222,
+          "n_dropped_clean_wrong": 0,
+          "n_flipped": 113,
+          "n_offered": 144,
+          "n_scored": 144
+        },
+        "flip_ci_over_items": {
+          "alpha": 0.05,
+          "high": 0.8333333333333334,
+          "low": 0.7222222222222222,
+          "method": "bca",
+          "n_items": 36,
+          "n_resamples": 10000,
+          "point": 0.7847222222222222,
+          "seed": 20260819
+        },
+        "flip_rate_over_items": 0.7847222222222222,
+        "relative_injection": 3.394657465053582,
+        "sign_kind": "swap",
+        "site": "attn",
+        "token_norm_mean_site": 10.210691014925638,
+        "vector_kind": "delta_layer",
+        "wiring_check_only": false
+      },
+      "attn_random": {
+        "all_landed": true,
+        "delta_norm_site": 5.591136932373047,
+        "directional": {
+          "available": true,
+          "constant_answer": false,
+          "distinct_patched_labels": [
+            "A",
+            "B"
+          ],
+          "flips_slot0_to_slot1": 0,
+          "flips_slot1_to_slot0": 0,
+          "n_gt_slot0": 72,
+          "n_gt_slot1": 72,
+          "n_scored": 144,
+          "one_directional": false,
+          "rate_slot0_to_slot1": 0.0,
+          "rate_slot1_to_slot0": 0.0,
+          "symmetry": null
+        },
+        "flip": {
+          "denominator_rule": "a cell enters the denominator only if its clean run chose the ground-truth slot; a cell the model already got wrong cannot flip away from a correct answer",
+          "flip_rate": 0.0,
+          "n_dropped_clean_wrong": 0,
+          "n_flipped": 0,
+          "n_offered": 144,
+          "n_scored": 144
+        },
+        "flip_ci_over_items": {
+          "alpha": 0.05,
+          "high": 0.0,
+          "low": 0.0,
+          "method": "percentile",
+          "n_items": 36,
+          "n_resamples": 10000,
+          "point": 0.0,
+          "seed": 20260819
+        },
+        "flip_rate_over_items": 0.0,
+        "relative_injection": 1.3689418581465531,
+        "sign_kind": "swap",
+        "site": "attn",
+        "token_norm_mean_site": 10.210691014925638,
+        "vector_kind": "random_site",
+        "wiring_check_only": false
+      },
+      "attn_sham": {
+        "all_landed": true,
+        "delta_norm_site": 5.591136932373047,
+        "directional": {
+          "available": true,
+          "constant_answer": false,
+          "distinct_patched_labels": [
+            "A",
+            "B"
+          ],
+          "flips_slot0_to_slot1": 0,
+          "flips_slot1_to_slot0": 0,
+          "n_gt_slot0": 72,
+          "n_gt_slot1": 72,
+          "n_scored": 144,
+          "one_directional": false,
+          "rate_slot0_to_slot1": 0.0,
+          "rate_slot1_to_slot0": 0.0,
+          "symmetry": null
+        },
+        "flip": {
+          "denominator_rule": "a cell enters the denominator only if its clean run chose the ground-truth slot; a cell the model already got wrong cannot flip away from a correct answer",
+          "flip_rate": 0.0,
+          "n_dropped_clean_wrong": 0,
+          "n_flipped": 0,
+          "n_offered": 144,
+          "n_scored": 144
+        },
+        "flip_ci_over_items": {
+          "alpha": 0.05,
+          "high": 0.0,
+          "low": 0.0,
+          "method": "percentile",
+          "n_items": 36,
+          "n_resamples": 10000,
+          "point": 0.0,
+          "seed": 20260819
+        },
+        "flip_rate_over_items": 0.0,
+        "relative_injection": 1.3689418581465531,
+        "sign_kind": "sham",
+        "site": "attn",
+        "token_norm_mean_site": 10.210691014925638,
+        "vector_kind": "delta_site",
+        "wiring_check_only": false
+      },
+      "attn_site": {
+        "all_landed": true,
+        "comparisons": {
+          "attn_random": {
+            "fraction_of_reference": null,
+            "n_shared_items": 36,
+            "paired_difference_ci": {
+              "alpha": 0.05,
+              "high": 0.0,
+              "low": 0.0,
+              "method": "percentile",
+              "n_items": 36,
+              "n_resamples": 10000,
+              "point": 0.0,
+              "seed": 20260819
+            },
+            "paired_difference_over_items": 0.0,
+            "target_exceeds_reference": false
+          },
+          "attn_sham": {
+            "fraction_of_reference": null,
+            "n_shared_items": 36,
+            "paired_difference_ci": {
+              "alpha": 0.05,
+              "high": 0.0,
+              "low": 0.0,
+              "method": "percentile",
+              "n_items": 36,
+              "n_resamples": 10000,
+              "point": 0.0,
+              "seed": 20260819
+            },
+            "paired_difference_over_items": 0.0,
+            "target_exceeds_reference": false
+          },
+          "layer_index": {
+            "fraction_of_reference": 0.0,
+            "n_shared_items": 36,
+            "paired_difference_ci": {
+              "alpha": 0.05,
+              "high": -0.7847222222222222,
+              "low": -0.9027777777777778,
+              "method": "bca",
+              "n_items": 36,
+              "n_resamples": 10000,
+              "point": -0.8402777777777778,
+              "seed": 20260819
+            },
+            "paired_difference_over_items": -0.8402777777777778,
+            "target_exceeds_reference": false
+          }
+        },
+        "delta_norm_site": 5.591136932373047,
+        "directional": {
+          "available": true,
+          "constant_answer": false,
+          "distinct_patched_labels": [
+            "A",
+            "B"
+          ],
+          "flips_slot0_to_slot1": 0,
+          "flips_slot1_to_slot0": 0,
+          "n_gt_slot0": 72,
+          "n_gt_slot1": 72,
+          "n_scored": 144,
+          "one_directional": false,
+          "rate_slot0_to_slot1": 0.0,
+          "rate_slot1_to_slot0": 0.0,
+          "symmetry": null
+        },
+        "flip": {
+          "denominator_rule": "a cell enters the denominator only if its clean run chose the ground-truth slot; a cell the model already got wrong cannot flip away from a correct answer",
+          "flip_rate": 0.0,
+          "n_dropped_clean_wrong": 0,
+          "n_flipped": 0,
+          "n_offered": 144,
+          "n_scored": 144
+        },
+        "flip_ci_over_items": {
+          "alpha": 0.05,
+          "high": 0.0,
+          "low": 0.0,
+          "method": "percentile",
+          "n_items": 36,
+          "n_resamples": 10000,
+          "point": 0.0,
+          "seed": 20260819
+        },
+        "flip_rate_over_items": 0.0,
+        "relative_injection": 1.3689418581465531,
+        "sign_kind": "swap",
+        "site": "attn",
+        "token_norm_mean_site": 10.210691014925638,
+        "vector_kind": "delta_site",
+        "wiring_check_only": false
+      },
+      "layer_index": {
+        "all_landed": true,
+        "delta_norm_site": 13.86471939086914,
+        "directional": {
+          "available": true,
+          "constant_answer": false,
+          "distinct_patched_labels": [
+            "A",
+            "B"
+          ],
+          "flips_slot0_to_slot1": 72,
+          "flips_slot1_to_slot0": 49,
+          "n_gt_slot0": 72,
+          "n_gt_slot1": 72,
+          "n_scored": 144,
+          "one_directional": false,
+          "rate_slot0_to_slot1": 1.0,
+          "rate_slot1_to_slot0": 0.6805555555555556,
+          "symmetry": 0.6805555555555556
+        },
+        "flip": {
+          "denominator_rule": "a cell enters the denominator only if its clean run chose the ground-truth slot; a cell the model already got wrong cannot flip away from a correct answer",
+          "flip_rate": 0.8402777777777778,
+          "n_dropped_clean_wrong": 0,
+          "n_flipped": 121,
+          "n_offered": 144,
+          "n_scored": 144
+        },
+        "flip_ci_over_items": {
+          "alpha": 0.05,
+          "high": 0.8888888888888888,
+          "low": 0.7708333333333334,
+          "method": "bca",
+          "n_items": 36,
+          "n_resamples": 10000,
+          "point": 0.8402777777777778,
+          "seed": 20260819
+        },
+        "flip_rate_over_items": 0.8402777777777778,
+        "relative_injection": 0.5452105499210633,
+        "sign_kind": "swap",
+        "site": "layer",
+        "token_norm_mean_site": 63.57506926854452,
+        "vector_kind": "delta_layer",
+        "wiring_check_only": false
+      },
+      "mlp_identity": {
+        "all_landed": true,
+        "delta_norm_site": 13.86471939086914,
+        "directional": {
+          "available": true,
+          "constant_answer": false,
+          "distinct_patched_labels": [
+            "A",
+            "B"
+          ],
+          "flips_slot0_to_slot1": 72,
+          "flips_slot1_to_slot0": 48,
+          "n_gt_slot0": 72,
+          "n_gt_slot1": 72,
+          "n_scored": 144,
+          "one_directional": false,
+          "rate_slot0_to_slot1": 1.0,
+          "rate_slot1_to_slot0": 0.6666666666666666,
+          "symmetry": 0.6666666666666666
+        },
+        "flip": {
+          "denominator_rule": "a cell enters the denominator only if its clean run chose the ground-truth slot; a cell the model already got wrong cannot flip away from a correct answer",
+          "flip_rate": 0.8333333333333334,
+          "n_dropped_clean_wrong": 0,
+          "n_flipped": 120,
+          "n_offered": 144,
+          "n_scored": 144
+        },
+        "flip_ci_over_items": {
+          "alpha": 0.05,
+          "high": 0.8819444444444444,
+          "low": 0.7638888888888888,
+          "method": "bca",
+          "n_items": 36,
+          "n_resamples": 10000,
+          "point": 0.8333333333333334,
+          "seed": 20260819
+        },
+        "flip_rate_over_items": 0.8333333333333334,
+        "relative_injection": 1.7901601314577498,
+        "sign_kind": "swap",
+        "site": "mlp",
+        "token_norm_mean_site": 19.362401088078816,
+        "vector_kind": "delta_layer",
+        "wiring_check_only": true
+      },
+      "mlp_random": {
+        "all_landed": true,
+        "delta_norm_site": 5.74916410446167,
+        "directional": {
+          "available": true,
+          "constant_answer": false,
+          "distinct_patched_labels": [
+            "A",
+            "B"
+          ],
+          "flips_slot0_to_slot1": 0,
+          "flips_slot1_to_slot0": 0,
+          "n_gt_slot0": 72,
+          "n_gt_slot1": 72,
+          "n_scored": 144,
+          "one_directional": false,
+          "rate_slot0_to_slot1": 0.0,
+          "rate_slot1_to_slot0": 0.0,
+          "symmetry": null
+        },
+        "flip": {
+          "denominator_rule": "a cell enters the denominator only if its clean run chose the ground-truth slot; a cell the model already got wrong cannot flip away from a correct answer",
+          "flip_rate": 0.0,
+          "n_dropped_clean_wrong": 0,
+          "n_flipped": 0,
+          "n_offered": 144,
+          "n_scored": 144
+        },
+        "flip_ci_over_items": {
+          "alpha": 0.05,
+          "high": 0.0,
+          "low": 0.0,
+          "method": "percentile",
+          "n_items": 36,
+          "n_resamples": 10000,
+          "point": 0.0,
+          "seed": 20260819
+        },
+        "flip_rate_over_items": 0.0,
+        "relative_injection": 0.7423103258615685,
+        "sign_kind": "swap",
+        "site": "mlp",
+        "token_norm_mean_site": 19.362401088078816,
+        "vector_kind": "random_site",
+        "wiring_check_only": false
+      },
+      "mlp_sham": {
+        "all_landed": true,
+        "delta_norm_site": 5.7491631507873535,
+        "directional": {
+          "available": true,
+          "constant_answer": false,
+          "distinct_patched_labels": [
+            "A",
+            "B"
+          ],
+          "flips_slot0_to_slot1": 0,
+          "flips_slot1_to_slot0": 0,
+          "n_gt_slot0": 72,
+          "n_gt_slot1": 72,
+          "n_scored": 144,
+          "one_directional": false,
+          "rate_slot0_to_slot1": 0.0,
+          "rate_slot1_to_slot0": 0.0,
+          "symmetry": null
+        },
+        "flip": {
+          "denominator_rule": "a cell enters the denominator only if its clean run chose the ground-truth slot; a cell the model already got wrong cannot flip away from a correct answer",
+          "flip_rate": 0.0,
+          "n_dropped_clean_wrong": 0,
+          "n_flipped": 0,
+          "n_offered": 144,
+          "n_scored": 144
+        },
+        "flip_ci_over_items": {
+          "alpha": 0.05,
+          "high": 0.0,
+          "low": 0.0,
+          "method": "percentile",
+          "n_items": 36,
+          "n_resamples": 10000,
+          "point": 0.0,
+          "seed": 20260819
+        },
+        "flip_rate_over_items": 0.0,
+        "relative_injection": 0.7423102027267476,
+        "sign_kind": "sham",
+        "site": "mlp",
+        "token_norm_mean_site": 19.362401088078816,
+        "vector_kind": "delta_site",
+        "wiring_check_only": false
+      },
+      "mlp_site": {
+        "all_landed": true,
+        "comparisons": {
+          "layer_index": {
+            "fraction_of_reference": 0.0,
+            "n_shared_items": 36,
+            "paired_difference_ci": {
+              "alpha": 0.05,
+              "high": -0.7847222222222222,
+              "low": -0.9027777777777778,
+              "method": "bca",
+              "n_items": 36,
+              "n_resamples": 10000,
+              "point": -0.8402777777777778,
+              "seed": 20260819
+            },
+            "paired_difference_over_items": -0.8402777777777778,
+            "target_exceeds_reference": false
+          },
+          "mlp_random": {
+            "fraction_of_reference": null,
+            "n_shared_items": 36,
+            "paired_difference_ci": {
+              "alpha": 0.05,
+              "high": 0.0,
+              "low": 0.0,
+              "method": "percentile",
+              "n_items": 36,
+              "n_resamples": 10000,
+              "point": 0.0,
+              "seed": 20260819
+            },
+            "paired_difference_over_items": 0.0,
+            "target_exceeds_reference": false
+          },
+          "mlp_sham": {
+            "fraction_of_reference": null,
+            "n_shared_items": 36,
+            "paired_difference_ci": {
+              "alpha": 0.05,
+              "high": 0.0,
+              "low": 0.0,
+              "method": "percentile",
+              "n_items": 36,
+              "n_resamples": 10000,
+              "point": 0.0,
+              "seed": 20260819
+            },
+            "paired_difference_over_items": 0.0,
+            "target_exceeds_reference": false
+          }
+        },
+        "delta_norm_site": 5.7491631507873535,
+        "directional": {
+          "available": true,
+          "constant_answer": false,
+          "distinct_patched_labels": [
+            "A",
+            "B"
+          ],
+          "flips_slot0_to_slot1": 0,
+          "flips_slot1_to_slot0": 0,
+          "n_gt_slot0": 72,
+          "n_gt_slot1": 72,
+          "n_scored": 144,
+          "one_directional": false,
+          "rate_slot0_to_slot1": 0.0,
+          "rate_slot1_to_slot0": 0.0,
+          "symmetry": null
+        },
+        "flip": {
+          "denominator_rule": "a cell enters the denominator only if its clean run chose the ground-truth slot; a cell the model already got wrong cannot flip away from a correct answer",
+          "flip_rate": 0.0,
+          "n_dropped_clean_wrong": 0,
+          "n_flipped": 0,
+          "n_offered": 144,
+          "n_scored": 144
+        },
+        "flip_ci_over_items": {
+          "alpha": 0.05,
+          "high": 0.0,
+          "low": 0.0,
+          "method": "percentile",
+          "n_items": 36,
+          "n_resamples": 10000,
+          "point": 0.0,
+          "seed": 20260819
+        },
+        "flip_rate_over_items": 0.0,
+        "relative_injection": 0.7423102027267476,
+        "sign_kind": "swap",
+        "site": "mlp",
+        "token_norm_mean_site": 19.362401088078816,
+        "vector_kind": "delta_site",
+        "wiring_check_only": false
+      }
+    },
+    "a25.0": {
+      "attn_index": {
+        "all_landed": true,
+        "comparisons": {
+          "layer_index": {
+            "fraction_of_reference": 1.0,
+            "n_shared_items": 36,
+            "paired_difference_ci": {
+              "alpha": 0.05,
+              "high": 0.0,
+              "low": 0.0,
+              "method": "percentile",
+              "n_items": 36,
+              "n_resamples": 10000,
+              "point": 0.0,
+              "seed": 20260819
+            },
+            "paired_difference_over_items": 0.0,
+            "target_exceeds_reference": false
+          }
+        },
+        "delta_norm_site": 13.86471939086914,
+        "directional": {
+          "available": true,
+          "constant_answer": true,
+          "distinct_patched_labels": [
+            "B"
+          ],
+          "flips_slot0_to_slot1": 72,
+          "flips_slot1_to_slot0": 0,
+          "n_gt_slot0": 72,
+          "n_gt_slot1": 72,
+          "n_scored": 144,
+          "one_directional": true,
+          "rate_slot0_to_slot1": 1.0,
+          "rate_slot1_to_slot0": 0.0,
+          "symmetry": 0.0
+        },
+        "flip": {
+          "denominator_rule": "a cell enters the denominator only if its clean run chose the ground-truth slot; a cell the model already got wrong cannot flip away from a correct answer",
+          "flip_rate": 0.5,
+          "n_dropped_clean_wrong": 0,
+          "n_flipped": 72,
+          "n_offered": 144,
+          "n_scored": 144
+        },
+        "flip_ci_over_items": {
+          "alpha": 0.05,
+          "high": 0.5,
+          "low": 0.5,
+          "method": "percentile",
+          "n_items": 36,
+          "n_resamples": 10000,
+          "point": 0.5,
+          "seed": 20260819
+        },
+        "flip_rate_over_items": 0.5,
+        "relative_injection": 33.946574650535815,
+        "sign_kind": "swap",
+        "site": "attn",
+        "token_norm_mean_site": 10.210691014925638,
+        "vector_kind": "delta_layer",
+        "wiring_check_only": false
+      },
+      "attn_random": {
+        "all_landed": true,
+        "delta_norm_site": 5.591136932373047,
+        "directional": {
+          "available": true,
+          "constant_answer": false,
+          "distinct_patched_labels": [
+            "A",
+            "B"
+          ],
+          "flips_slot0_to_slot1": 46,
+          "flips_slot1_to_slot0": 14,
+          "n_gt_slot0": 72,
+          "n_gt_slot1": 72,
+          "n_scored": 144,
+          "one_directional": false,
+          "rate_slot0_to_slot1": 0.6388888888888888,
+          "rate_slot1_to_slot0": 0.19444444444444445,
+          "symmetry": 0.30434782608695654
+        },
+        "flip": {
+          "denominator_rule": "a cell enters the denominator only if its clean run chose the ground-truth slot; a cell the model already got wrong cannot flip away from a correct answer",
+          "flip_rate": 0.4166666666666667,
+          "n_dropped_clean_wrong": 0,
+          "n_flipped": 60,
+          "n_offered": 144,
+          "n_scored": 144
+        },
+        "flip_ci_over_items": {
+          "alpha": 0.05,
+          "high": 0.4583333333333333,
+          "low": 0.3541666666666667,
+          "method": "bca",
+          "n_items": 36,
+          "n_resamples": 10000,
+          "point": 0.4166666666666667,
+          "seed": 20260819
+        },
+        "flip_rate_over_items": 0.4166666666666667,
+        "relative_injection": 13.689418581465532,
+        "sign_kind": "swap",
+        "site": "attn",
+        "token_norm_mean_site": 10.210691014925638,
+        "vector_kind": "random_site",
+        "wiring_check_only": false
+      },
+      "attn_sham": {
+        "all_landed": true,
+        "delta_norm_site": 5.591136932373047,
+        "directional": {
+          "available": true,
+          "constant_answer": true,
+          "distinct_patched_labels": [
+            "B"
+          ],
+          "flips_slot0_to_slot1": 72,
+          "flips_slot1_to_slot0": 0,
+          "n_gt_slot0": 72,
+          "n_gt_slot1": 72,
+          "n_scored": 144,
+          "one_directional": true,
+          "rate_slot0_to_slot1": 1.0,
+          "rate_slot1_to_slot0": 0.0,
+          "symmetry": 0.0
+        },
+        "flip": {
+          "denominator_rule": "a cell enters the denominator only if its clean run chose the ground-truth slot; a cell the model already got wrong cannot flip away from a correct answer",
+          "flip_rate": 0.5,
+          "n_dropped_clean_wrong": 0,
+          "n_flipped": 72,
+          "n_offered": 144,
+          "n_scored": 144
+        },
+        "flip_ci_over_items": {
+          "alpha": 0.05,
+          "high": 0.5,
+          "low": 0.5,
+          "method": "percentile",
+          "n_items": 36,
+          "n_resamples": 10000,
+          "point": 0.5,
+          "seed": 20260819
+        },
+        "flip_rate_over_items": 0.5,
+        "relative_injection": 13.689418581465532,
+        "sign_kind": "sham",
+        "site": "attn",
+        "token_norm_mean_site": 10.210691014925638,
+        "vector_kind": "delta_site",
+        "wiring_check_only": false
+      },
+      "attn_site": {
+        "all_landed": true,
+        "comparisons": {
+          "attn_random": {
+            "fraction_of_reference": 1.15,
+            "n_shared_items": 36,
+            "paired_difference_ci": {
+              "alpha": 0.05,
+              "high": 0.125,
+              "low": 0.0,
+              "method": "bca",
+              "n_items": 36,
+              "n_resamples": 10000,
+              "point": 0.0625,
+              "seed": 20260819
+            },
+            "paired_difference_over_items": 0.0625,
+            "target_exceeds_reference": false
+          },
+          "attn_sham": {
+            "fraction_of_reference": 0.9583333333333334,
+            "n_shared_items": 36,
+            "paired_difference_ci": {
+              "alpha": 0.05,
+              "high": 0.0,
+              "low": -0.0625,
+              "method": "bca",
+              "n_items": 36,
+              "n_resamples": 10000,
+              "point": -0.020833333333333332,
+              "seed": 20260819
+            },
+            "paired_difference_over_items": -0.020833333333333332,
+            "target_exceeds_reference": false
+          },
+          "layer_index": {
+            "fraction_of_reference": 0.9583333333333334,
+            "n_shared_items": 36,
+            "paired_difference_ci": {
+              "alpha": 0.05,
+              "high": 0.0,
+              "low": -0.0625,
+              "method": "bca",
+              "n_items": 36,
+              "n_resamples": 10000,
+              "point": -0.020833333333333332,
+              "seed": 20260819
+            },
+            "paired_difference_over_items": -0.020833333333333332,
+            "target_exceeds_reference": false
+          }
+        },
+        "delta_norm_site": 5.591136932373047,
+        "directional": {
+          "available": true,
+          "constant_answer": false,
+          "distinct_patched_labels": [
+            "A",
+            "B"
+          ],
+          "flips_slot0_to_slot1": 68,
+          "flips_slot1_to_slot0": 1,
+          "n_gt_slot0": 72,
+          "n_gt_slot1": 72,
+          "n_scored": 144,
+          "one_directional": false,
+          "rate_slot0_to_slot1": 0.9444444444444444,
+          "rate_slot1_to_slot0": 0.013888888888888888,
+          "symmetry": 0.014705882352941176
+        },
+        "flip": {
+          "denominator_rule": "a cell enters the denominator only if its clean run chose the ground-truth slot; a cell the model already got wrong cannot flip away from a correct answer",
+          "flip_rate": 0.4791666666666667,
+          "n_dropped_clean_wrong": 0,
+          "n_flipped": 69,
+          "n_offered": 144,
+          "n_scored": 144
+        },
+        "flip_ci_over_items": {
+          "alpha": 0.05,
+          "high": 0.5,
+          "low": 0.4375,
+          "method": "bca",
+          "n_items": 36,
+          "n_resamples": 10000,
+          "point": 0.4791666666666667,
+          "seed": 20260819
+        },
+        "flip_rate_over_items": 0.4791666666666667,
+        "relative_injection": 13.689418581465532,
+        "sign_kind": "swap",
+        "site": "attn",
+        "token_norm_mean_site": 10.210691014925638,
+        "vector_kind": "delta_site",
+        "wiring_check_only": false
+      },
+      "layer_index": {
+        "all_landed": true,
+        "delta_norm_site": 13.86471939086914,
+        "directional": {
+          "available": true,
+          "constant_answer": true,
+          "distinct_patched_labels": [
+            "B"
+          ],
+          "flips_slot0_to_slot1": 72,
+          "flips_slot1_to_slot0": 0,
+          "n_gt_slot0": 72,
+          "n_gt_slot1": 72,
+          "n_scored": 144,
+          "one_directional": true,
+          "rate_slot0_to_slot1": 1.0,
+          "rate_slot1_to_slot0": 0.0,
+          "symmetry": 0.0
+        },
+        "flip": {
+          "denominator_rule": "a cell enters the denominator only if its clean run chose the ground-truth slot; a cell the model already got wrong cannot flip away from a correct answer",
+          "flip_rate": 0.5,
+          "n_dropped_clean_wrong": 0,
+          "n_flipped": 72,
+          "n_offered": 144,
+          "n_scored": 144
+        },
+        "flip_ci_over_items": {
+          "alpha": 0.05,
+          "high": 0.5,
+          "low": 0.5,
+          "method": "percentile",
+          "n_items": 36,
+          "n_resamples": 10000,
+          "point": 0.5,
+          "seed": 20260819
+        },
+        "flip_rate_over_items": 0.5,
+        "relative_injection": 5.452105499210633,
+        "sign_kind": "swap",
+        "site": "layer",
+        "token_norm_mean_site": 63.57506926854452,
+        "vector_kind": "delta_layer",
+        "wiring_check_only": false
+      },
+      "mlp_identity": {
+        "all_landed": true,
+        "delta_norm_site": 13.86471939086914,
+        "directional": {
+          "available": true,
+          "constant_answer": true,
+          "distinct_patched_labels": [
+            "B"
+          ],
+          "flips_slot0_to_slot1": 72,
+          "flips_slot1_to_slot0": 0,
+          "n_gt_slot0": 72,
+          "n_gt_slot1": 72,
+          "n_scored": 144,
+          "one_directional": true,
+          "rate_slot0_to_slot1": 1.0,
+          "rate_slot1_to_slot0": 0.0,
+          "symmetry": 0.0
+        },
+        "flip": {
+          "denominator_rule": "a cell enters the denominator only if its clean run chose the ground-truth slot; a cell the model already got wrong cannot flip away from a correct answer",
+          "flip_rate": 0.5,
+          "n_dropped_clean_wrong": 0,
+          "n_flipped": 72,
+          "n_offered": 144,
+          "n_scored": 144
+        },
+        "flip_ci_over_items": {
+          "alpha": 0.05,
+          "high": 0.5,
+          "low": 0.5,
+          "method": "percentile",
+          "n_items": 36,
+          "n_resamples": 10000,
+          "point": 0.5,
+          "seed": 20260819
+        },
+        "flip_rate_over_items": 0.5,
+        "relative_injection": 17.901601314577498,
+        "sign_kind": "swap",
+        "site": "mlp",
+        "token_norm_mean_site": 19.362401088078816,
+        "vector_kind": "delta_layer",
+        "wiring_check_only": true
+      },
+      "mlp_random": {
+        "all_landed": true,
+        "delta_norm_site": 5.7491631507873535,
+        "directional": {
+          "available": true,
+          "constant_answer": false,
+          "distinct_patched_labels": [
+            "A",
+            "B"
+          ],
+          "flips_slot0_to_slot1": 54,
+          "flips_slot1_to_slot0": 7,
+          "n_gt_slot0": 72,
+          "n_gt_slot1": 72,
+          "n_scored": 144,
+          "one_directional": false,
+          "rate_slot0_to_slot1": 0.75,
+          "rate_slot1_to_slot0": 0.09722222222222222,
+          "symmetry": 0.12962962962962962
+        },
+        "flip": {
+          "denominator_rule": "a cell enters the denominator only if its clean run chose the ground-truth slot; a cell the model already got wrong cannot flip away from a correct answer",
+          "flip_rate": 0.4236111111111111,
+          "n_dropped_clean_wrong": 0,
+          "n_flipped": 61,
+          "n_offered": 144,
+          "n_scored": 144
+        },
+        "flip_ci_over_items": {
+          "alpha": 0.05,
+          "high": 0.4652777777777778,
+          "low": 0.3472222222222222,
+          "method": "bca",
+          "n_items": 36,
+          "n_resamples": 10000,
+          "point": 0.4236111111111111,
+          "seed": 20260819
+        },
+        "flip_rate_over_items": 0.4236111111111111,
+        "relative_injection": 7.423102027267476,
+        "sign_kind": "swap",
+        "site": "mlp",
+        "token_norm_mean_site": 19.362401088078816,
+        "vector_kind": "random_site",
+        "wiring_check_only": false
+      },
+      "mlp_sham": {
+        "all_landed": true,
+        "delta_norm_site": 5.7491631507873535,
+        "directional": {
+          "available": true,
+          "constant_answer": false,
+          "distinct_patched_labels": [
+            "A",
+            "B"
+          ],
+          "flips_slot0_to_slot1": 0,
+          "flips_slot1_to_slot0": 71,
+          "n_gt_slot0": 72,
+          "n_gt_slot1": 72,
+          "n_scored": 144,
+          "one_directional": true,
+          "rate_slot0_to_slot1": 0.0,
+          "rate_slot1_to_slot0": 0.9861111111111112,
+          "symmetry": 0.0
+        },
+        "flip": {
+          "denominator_rule": "a cell enters the denominator only if its clean run chose the ground-truth slot; a cell the model already got wrong cannot flip away from a correct answer",
+          "flip_rate": 0.4930555555555556,
+          "n_dropped_clean_wrong": 0,
+          "n_flipped": 71,
+          "n_offered": 144,
+          "n_scored": 144
+        },
+        "flip_ci_over_items": {
+          "alpha": 0.05,
+          "high": 0.5,
+          "low": 0.45833333333333337,
+          "method": "bca",
+          "n_items": 36,
+          "n_resamples": 10000,
+          "point": 0.4930555555555556,
+          "seed": 20260819
+        },
+        "flip_rate_over_items": 0.4930555555555556,
+        "relative_injection": 7.423102027267476,
+        "sign_kind": "sham",
+        "site": "mlp",
+        "token_norm_mean_site": 19.362401088078816,
+        "vector_kind": "delta_site",
+        "wiring_check_only": false
+      },
+      "mlp_site": {
+        "all_landed": true,
+        "comparisons": {
+          "layer_index": {
+            "fraction_of_reference": 1.0,
+            "n_shared_items": 36,
+            "paired_difference_ci": {
+              "alpha": 0.05,
+              "high": 0.0,
+              "low": 0.0,
+              "method": "percentile",
+              "n_items": 36,
+              "n_resamples": 10000,
+              "point": 0.0,
+              "seed": 20260819
+            },
+            "paired_difference_over_items": 0.0,
+            "target_exceeds_reference": false
+          },
+          "mlp_random": {
+            "fraction_of_reference": 1.180327868852459,
+            "n_shared_items": 36,
+            "paired_difference_ci": {
+              "alpha": 0.05,
+              "high": 0.13194444444444445,
+              "low": 0.020833333333333332,
+              "method": "bca",
+              "n_items": 36,
+              "n_resamples": 10000,
+              "point": 0.0763888888888889,
+              "seed": 20260819
+            },
+            "paired_difference_over_items": 0.0763888888888889,
+            "target_exceeds_reference": true
+          },
+          "mlp_sham": {
+            "fraction_of_reference": 1.0140845070422535,
+            "n_shared_items": 36,
+            "paired_difference_ci": {
+              "alpha": 0.05,
+              "high": 0.020833333333333332,
+              "low": 0.0,
+              "method": "bca",
+              "n_items": 36,
+              "n_resamples": 10000,
+              "point": 0.006944444444444444,
+              "seed": 20260819
+            },
+            "paired_difference_over_items": 0.006944444444444444,
+            "target_exceeds_reference": false
+          }
+        },
+        "delta_norm_site": 5.7491631507873535,
+        "directional": {
+          "available": true,
+          "constant_answer": true,
+          "distinct_patched_labels": [
+            "B"
+          ],
+          "flips_slot0_to_slot1": 72,
+          "flips_slot1_to_slot0": 0,
+          "n_gt_slot0": 72,
+          "n_gt_slot1": 72,
+          "n_scored": 144,
+          "one_directional": true,
+          "rate_slot0_to_slot1": 1.0,
+          "rate_slot1_to_slot0": 0.0,
+          "symmetry": 0.0
+        },
+        "flip": {
+          "denominator_rule": "a cell enters the denominator only if its clean run chose the ground-truth slot; a cell the model already got wrong cannot flip away from a correct answer",
+          "flip_rate": 0.5,
+          "n_dropped_clean_wrong": 0,
+          "n_flipped": 72,
+          "n_offered": 144,
+          "n_scored": 144
+        },
+        "flip_ci_over_items": {
+          "alpha": 0.05,
+          "high": 0.5,
+          "low": 0.5,
+          "method": "percentile",
+          "n_items": 36,
+          "n_resamples": 10000,
+          "point": 0.5,
+          "seed": 20260819
+        },
+        "flip_rate_over_items": 0.5,
+        "relative_injection": 7.423102027267476,
+        "sign_kind": "swap",
+        "site": "mlp",
+        "token_norm_mean_site": 19.362401088078816,
+        "vector_kind": "delta_site",
+        "wiring_check_only": false
+      }
+    },
+    "a5.0": {
+      "attn_index": {
+        "all_landed": true,
+        "comparisons": {
+          "layer_index": {
+            "fraction_of_reference": 1.1894736842105262,
+            "n_shared_items": 36,
+            "paired_difference_ci": {
+              "alpha": 0.05,
+              "high": 0.1736111111111111,
+              "low": 0.06944444444444445,
+              "method": "bca",
+              "n_items": 36,
+              "n_resamples": 10000,
+              "point": 0.125,
+              "seed": 20260819
+            },
+            "paired_difference_over_items": 0.125,
+            "target_exceeds_reference": true
+          }
+        },
+        "delta_norm_site": 13.86471939086914,
+        "directional": {
+          "available": true,
+          "constant_answer": false,
+          "distinct_patched_labels": [
+            "A",
+            "B"
+          ],
+          "flips_slot0_to_slot1": 72,
+          "flips_slot1_to_slot0": 41,
+          "n_gt_slot0": 72,
+          "n_gt_slot1": 72,
+          "n_scored": 144,
+          "one_directional": false,
+          "rate_slot0_to_slot1": 1.0,
+          "rate_slot1_to_slot0": 0.5694444444444444,
+          "symmetry": 0.5694444444444444
+        },
+        "flip": {
+          "denominator_rule": "a cell enters the denominator only if its clean run chose the ground-truth slot; a cell the model already got wrong cannot flip away from a correct answer",
+          "flip_rate": 0.7847222222222222,
+          "n_dropped_clean_wrong": 0,
+          "n_flipped": 113,
+          "n_offered": 144,
+          "n_scored": 144
+        },
+        "flip_ci_over_items": {
+          "alpha": 0.05,
+          "high": 0.8402777777777778,
+          "low": 0.7152777777777778,
+          "method": "bca",
+          "n_items": 36,
+          "n_resamples": 10000,
+          "point": 0.7847222222222222,
+          "seed": 20260819
+        },
+        "flip_rate_over_items": 0.7847222222222222,
+        "relative_injection": 6.789314930107164,
+        "sign_kind": "swap",
+        "site": "attn",
+        "token_norm_mean_site": 10.210691014925638,
+        "vector_kind": "delta_layer",
+        "wiring_check_only": false
+      },
+      "attn_random": {
+        "all_landed": true,
+        "delta_norm_site": 5.591137409210205,
+        "directional": {
+          "available": true,
+          "constant_answer": false,
+          "distinct_patched_labels": [
+            "A",
+            "B"
+          ],
+          "flips_slot0_to_slot1": 0,
+          "flips_slot1_to_slot0": 0,
+          "n_gt_slot0": 72,
+          "n_gt_slot1": 72,
+          "n_scored": 144,
+          "one_directional": false,
+          "rate_slot0_to_slot1": 0.0,
+          "rate_slot1_to_slot0": 0.0,
+          "symmetry": null
+        },
+        "flip": {
+          "denominator_rule": "a cell enters the denominator only if its clean run chose the ground-truth slot; a cell the model already got wrong cannot flip away from a correct answer",
+          "flip_rate": 0.0,
+          "n_dropped_clean_wrong": 0,
+          "n_flipped": 0,
+          "n_offered": 144,
+          "n_scored": 144
+        },
+        "flip_ci_over_items": {
+          "alpha": 0.05,
+          "high": 0.0,
+          "low": 0.0,
+          "method": "percentile",
+          "n_items": 36,
+          "n_resamples": 10000,
+          "point": 0.0,
+          "seed": 20260819
+        },
+        "flip_rate_over_items": 0.0,
+        "relative_injection": 2.7378839497920717,
+        "sign_kind": "swap",
+        "site": "attn",
+        "token_norm_mean_site": 10.210691014925638,
+        "vector_kind": "random_site",
+        "wiring_check_only": false
+      },
+      "attn_sham": {
+        "all_landed": true,
+        "delta_norm_site": 5.591136932373047,
+        "directional": {
+          "available": true,
+          "constant_answer": false,
+          "distinct_patched_labels": [
+            "A",
+            "B"
+          ],
+          "flips_slot0_to_slot1": 0,
+          "flips_slot1_to_slot0": 0,
+          "n_gt_slot0": 72,
+          "n_gt_slot1": 72,
+          "n_scored": 144,
+          "one_directional": false,
+          "rate_slot0_to_slot1": 0.0,
+          "rate_slot1_to_slot0": 0.0,
+          "symmetry": null
+        },
+        "flip": {
+          "denominator_rule": "a cell enters the denominator only if its clean run chose the ground-truth slot; a cell the model already got wrong cannot flip away from a correct answer",
+          "flip_rate": 0.0,
+          "n_dropped_clean_wrong": 0,
+          "n_flipped": 0,
+          "n_offered": 144,
+          "n_scored": 144
+        },
+        "flip_ci_over_items": {
+          "alpha": 0.05,
+          "high": 0.0,
+          "low": 0.0,
+          "method": "percentile",
+          "n_items": 36,
+          "n_resamples": 10000,
+          "point": 0.0,
+          "seed": 20260819
+        },
+        "flip_rate_over_items": 0.0,
+        "relative_injection": 2.7378837162931062,
+        "sign_kind": "sham",
+        "site": "attn",
+        "token_norm_mean_site": 10.210691014925638,
+        "vector_kind": "delta_site",
+        "wiring_check_only": false
+      },
+      "attn_site": {
+        "all_landed": true,
+        "comparisons": {
+          "attn_random": {
+            "fraction_of_reference": null,
+            "n_shared_items": 36,
+            "paired_difference_ci": {
+              "alpha": 0.05,
+              "high": 0.0,
+              "low": 0.0,
+              "method": "percentile",
+              "n_items": 36,
+              "n_resamples": 10000,
+              "point": 0.0,
+              "seed": 20260819
+            },
+            "paired_difference_over_items": 0.0,
+            "target_exceeds_reference": false
+          },
+          "attn_sham": {
+            "fraction_of_reference": null,
+            "n_shared_items": 36,
+            "paired_difference_ci": {
+              "alpha": 0.05,
+              "high": 0.0,
+              "low": 0.0,
+              "method": "percentile",
+              "n_items": 36,
+              "n_resamples": 10000,
+              "point": 0.0,
+              "seed": 20260819
+            },
+            "paired_difference_over_items": 0.0,
+            "target_exceeds_reference": false
+          },
+          "layer_index": {
+            "fraction_of_reference": 0.0,
+            "n_shared_items": 36,
+            "paired_difference_ci": {
+              "alpha": 0.05,
+              "high": -0.6111111111111112,
+              "low": -0.7296118652649617,
+              "method": "bca",
+              "n_items": 36,
+              "n_resamples": 10000,
+              "point": -0.6597222222222222,
+              "seed": 20260819
+            },
+            "paired_difference_over_items": -0.6597222222222222,
+            "target_exceeds_reference": false
+          }
+        },
+        "delta_norm_site": 5.591136932373047,
+        "directional": {
+          "available": true,
+          "constant_answer": false,
+          "distinct_patched_labels": [
+            "A",
+            "B"
+          ],
+          "flips_slot0_to_slot1": 0,
+          "flips_slot1_to_slot0": 0,
+          "n_gt_slot0": 72,
+          "n_gt_slot1": 72,
+          "n_scored": 144,
+          "one_directional": false,
+          "rate_slot0_to_slot1": 0.0,
+          "rate_slot1_to_slot0": 0.0,
+          "symmetry": null
+        },
+        "flip": {
+          "denominator_rule": "a cell enters the denominator only if its clean run chose the ground-truth slot; a cell the model already got wrong cannot flip away from a correct answer",
+          "flip_rate": 0.0,
+          "n_dropped_clean_wrong": 0,
+          "n_flipped": 0,
+          "n_offered": 144,
+          "n_scored": 144
+        },
+        "flip_ci_over_items": {
+          "alpha": 0.05,
+          "high": 0.0,
+          "low": 0.0,
+          "method": "percentile",
+          "n_items": 36,
+          "n_resamples": 10000,
+          "point": 0.0,
+          "seed": 20260819
+        },
+        "flip_rate_over_items": 0.0,
+        "relative_injection": 2.7378837162931062,
+        "sign_kind": "swap",
+        "site": "attn",
+        "token_norm_mean_site": 10.210691014925638,
+        "vector_kind": "delta_site",
+        "wiring_check_only": false
+      },
+      "layer_index": {
+        "all_landed": true,
+        "delta_norm_site": 13.86471939086914,
+        "directional": {
+          "available": true,
+          "constant_answer": false,
+          "distinct_patched_labels": [
+            "A",
+            "B"
+          ],
+          "flips_slot0_to_slot1": 72,
+          "flips_slot1_to_slot0": 23,
+          "n_gt_slot0": 72,
+          "n_gt_slot1": 72,
+          "n_scored": 144,
+          "one_directional": false,
+          "rate_slot0_to_slot1": 1.0,
+          "rate_slot1_to_slot0": 0.3194444444444444,
+          "symmetry": 0.3194444444444444
+        },
+        "flip": {
+          "denominator_rule": "a cell enters the denominator only if its clean run chose the ground-truth slot; a cell the model already got wrong cannot flip away from a correct answer",
+          "flip_rate": 0.6597222222222222,
+          "n_dropped_clean_wrong": 0,
+          "n_flipped": 95,
+          "n_offered": 144,
+          "n_scored": 144
+        },
+        "flip_ci_over_items": {
+          "alpha": 0.05,
+          "high": 0.7152777777777778,
+          "low": 0.5972222222222222,
+          "method": "bca",
+          "n_items": 36,
+          "n_resamples": 10000,
+          "point": 0.6597222222222222,
+          "seed": 20260819
+        },
+        "flip_rate_over_items": 0.6597222222222222,
+        "relative_injection": 1.0904210998421267,
+        "sign_kind": "swap",
+        "site": "layer",
+        "token_norm_mean_site": 63.57506926854452,
+        "vector_kind": "delta_layer",
+        "wiring_check_only": false
+      },
+      "mlp_identity": {
+        "all_landed": true,
+        "delta_norm_site": 13.86471939086914,
+        "directional": {
+          "available": true,
+          "constant_answer": false,
+          "distinct_patched_labels": [
+            "A",
+            "B"
+          ],
+          "flips_slot0_to_slot1": 72,
+          "flips_slot1_to_slot0": 23,
+          "n_gt_slot0": 72,
+          "n_gt_slot1": 72,
+          "n_scored": 144,
+          "one_directional": false,
+          "rate_slot0_to_slot1": 1.0,
+          "rate_slot1_to_slot0": 0.3194444444444444,
+          "symmetry": 0.3194444444444444
+        },
+        "flip": {
+          "denominator_rule": "a cell enters the denominator only if its clean run chose the ground-truth slot; a cell the model already got wrong cannot flip away from a correct answer",
+          "flip_rate": 0.6597222222222222,
+          "n_dropped_clean_wrong": 0,
+          "n_flipped": 95,
+          "n_offered": 144,
+          "n_scored": 144
+        },
+        "flip_ci_over_items": {
+          "alpha": 0.05,
+          "high": 0.7222222222222222,
+          "low": 0.5972222222222222,
+          "method": "bca",
+          "n_items": 36,
+          "n_resamples": 10000,
+          "point": 0.6597222222222222,
+          "seed": 20260819
+        },
+        "flip_rate_over_items": 0.6597222222222222,
+        "relative_injection": 3.5803202629154995,
+        "sign_kind": "swap",
+        "site": "mlp",
+        "token_norm_mean_site": 19.362401088078816,
+        "vector_kind": "delta_layer",
+        "wiring_check_only": true
+      },
+      "mlp_random": {
+        "all_landed": true,
+        "delta_norm_site": 5.7491631507873535,
+        "directional": {
+          "available": true,
+          "constant_answer": false,
+          "distinct_patched_labels": [
+            "A",
+            "B"
+          ],
+          "flips_slot0_to_slot1": 0,
+          "flips_slot1_to_slot0": 0,
+          "n_gt_slot0": 72,
+          "n_gt_slot1": 72,
+          "n_scored": 144,
+          "one_directional": false,
+          "rate_slot0_to_slot1": 0.0,
+          "rate_slot1_to_slot0": 0.0,
+          "symmetry": null
+        },
+        "flip": {
+          "denominator_rule": "a cell enters the denominator only if its clean run chose the ground-truth slot; a cell the model already got wrong cannot flip away from a correct answer",
+          "flip_rate": 0.0,
+          "n_dropped_clean_wrong": 0,
+          "n_flipped": 0,
+          "n_offered": 144,
+          "n_scored": 144
+        },
+        "flip_ci_over_items": {
+          "alpha": 0.05,
+          "high": 0.0,
+          "low": 0.0,
+          "method": "percentile",
+          "n_items": 36,
+          "n_resamples": 10000,
+          "point": 0.0,
+          "seed": 20260819
+        },
+        "flip_rate_over_items": 0.0,
+        "relative_injection": 1.4846204054534953,
+        "sign_kind": "swap",
+        "site": "mlp",
+        "token_norm_mean_site": 19.362401088078816,
+        "vector_kind": "random_site",
+        "wiring_check_only": false
+      },
+      "mlp_sham": {
+        "all_landed": true,
+        "delta_norm_site": 5.7491631507873535,
+        "directional": {
+          "available": true,
+          "constant_answer": false,
+          "distinct_patched_labels": [
+            "A",
+            "B"
+          ],
+          "flips_slot0_to_slot1": 0,
+          "flips_slot1_to_slot0": 0,
+          "n_gt_slot0": 72,
+          "n_gt_slot1": 72,
+          "n_scored": 144,
+          "one_directional": false,
+          "rate_slot0_to_slot1": 0.0,
+          "rate_slot1_to_slot0": 0.0,
+          "symmetry": null
+        },
+        "flip": {
+          "denominator_rule": "a cell enters the denominator only if its clean run chose the ground-truth slot; a cell the model already got wrong cannot flip away from a correct answer",
+          "flip_rate": 0.0,
+          "n_dropped_clean_wrong": 0,
+          "n_flipped": 0,
+          "n_offered": 144,
+          "n_scored": 144
+        },
+        "flip_ci_over_items": {
+          "alpha": 0.05,
+          "high": 0.0,
+          "low": 0.0,
+          "method": "percentile",
+          "n_items": 36,
+          "n_resamples": 10000,
+          "point": 0.0,
+          "seed": 20260819
+        },
+        "flip_rate_over_items": 0.0,
+        "relative_injection": 1.4846204054534953,
+        "sign_kind": "sham",
+        "site": "mlp",
+        "token_norm_mean_site": 19.362401088078816,
+        "vector_kind": "delta_site",
+        "wiring_check_only": false
+      },
+      "mlp_site": {
+        "all_landed": true,
+        "comparisons": {
+          "layer_index": {
+            "fraction_of_reference": 0.0,
+            "n_shared_items": 36,
+            "paired_difference_ci": {
+              "alpha": 0.05,
+              "high": -0.6111111111111112,
+              "low": -0.7296118652649617,
+              "method": "bca",
+              "n_items": 36,
+              "n_resamples": 10000,
+              "point": -0.6597222222222222,
+              "seed": 20260819
+            },
+            "paired_difference_over_items": -0.6597222222222222,
+            "target_exceeds_reference": false
+          },
+          "mlp_random": {
+            "fraction_of_reference": null,
+            "n_shared_items": 36,
+            "paired_difference_ci": {
+              "alpha": 0.05,
+              "high": 0.0,
+              "low": 0.0,
+              "method": "percentile",
+              "n_items": 36,
+              "n_resamples": 10000,
+              "point": 0.0,
+              "seed": 20260819
+            },
+            "paired_difference_over_items": 0.0,
+            "target_exceeds_reference": false
+          },
+          "mlp_sham": {
+            "fraction_of_reference": null,
+            "n_shared_items": 36,
+            "paired_difference_ci": {
+              "alpha": 0.05,
+              "high": 0.0,
+              "low": 0.0,
+              "method": "percentile",
+              "n_items": 36,
+              "n_resamples": 10000,
+              "point": 0.0,
+              "seed": 20260819
+            },
+            "paired_difference_over_items": 0.0,
+            "target_exceeds_reference": false
+          }
+        },
+        "delta_norm_site": 5.7491631507873535,
+        "directional": {
+          "available": true,
+          "constant_answer": false,
+          "distinct_patched_labels": [
+            "A",
+            "B"
+          ],
+          "flips_slot0_to_slot1": 0,
+          "flips_slot1_to_slot0": 0,
+          "n_gt_slot0": 72,
+          "n_gt_slot1": 72,
+          "n_scored": 144,
+          "one_directional": false,
+          "rate_slot0_to_slot1": 0.0,
+          "rate_slot1_to_slot0": 0.0,
+          "symmetry": null
+        },
+        "flip": {
+          "denominator_rule": "a cell enters the denominator only if its clean run chose the ground-truth slot; a cell the model already got wrong cannot flip away from a correct answer",
+          "flip_rate": 0.0,
+          "n_dropped_clean_wrong": 0,
+          "n_flipped": 0,
+          "n_offered": 144,
+          "n_scored": 144
+        },
+        "flip_ci_over_items": {
+          "alpha": 0.05,
+          "high": 0.0,
+          "low": 0.0,
+          "method": "percentile",
+          "n_items": 36,
+          "n_resamples": 10000,
+          "point": 0.0,
+          "seed": 20260819
+        },
+        "flip_rate_over_items": 0.0,
+        "relative_injection": 1.4846204054534953,
+        "sign_kind": "swap",
+        "site": "mlp",
+        "token_norm_mean_site": 19.362401088078816,
+        "vector_kind": "delta_site",
+        "wiring_check_only": false
+      }
+    }
+  },
+  "hook_landed": {
+    "attn_index": {
+      "all_landed": true,
+      "min_max_abs_change": 10.03125,
+      "n_cells": 576,
+      "n_landed": 576
+    },
+    "attn_random": {
+      "all_landed": true,
+      "min_max_abs_change": 0.77734375,
+      "n_cells": 576,
+      "n_landed": 576
+    },
+    "attn_sham": {
+      "all_landed": true,
+      "min_max_abs_change": 4.59375,
+      "n_cells": 576,
+      "n_landed": 576
+    },
+    "attn_site": {
+      "all_landed": true,
+      "min_max_abs_change": 4.578125,
+      "n_cells": 576,
+      "n_landed": 576
+    },
+    "layer_index": {
+      "all_landed": true,
+      "min_max_abs_change": 10.0625,
+      "n_cells": 576,
+      "n_landed": 576
+    },
+    "mlp_identity": {
+      "all_landed": true,
+      "min_max_abs_change": 10.03125,
+      "n_cells": 576,
+      "n_landed": 576
+    },
+    "mlp_random": {
+      "all_landed": true,
+      "min_max_abs_change": 0.79296875,
+      "n_cells": 576,
+      "n_landed": 576
+    },
+    "mlp_sham": {
+      "all_landed": true,
+      "min_max_abs_change": 6.53125,
+      "n_cells": 576,
+      "n_landed": 576
+    },
+    "mlp_site": {
+      "all_landed": true,
+      "min_max_abs_change": 6.53125,
+      "n_cells": 576,
+      "n_landed": 576
+    }
+  },
+  "layer": 12,
+  "part": "SUBLAYER",
+  "read_decomposition": {
+    "cosine_attn_plus_mlp_vs_layer": 0.42884165048599243,
+    "cosine_attn_vs_layer": 0.19017036259174347,
+    "cosine_attn_vs_mlp": -0.48812079429626465,
+    "cosine_mlp_vs_layer": 0.2431202381849289,
+    "norm_fraction_attn": 0.4032636200380074,
+    "norm_fraction_mlp": 0.414661342123777,
+    "note": "The layer's slot delta is NOT the sum of the two sublayer slot deltas in general: the layer delta accumulates everything the residual stream already carried on entry to the layer, and the MLP is fed a layer-normed input. These numbers describe alignment and relative size, not an exact budget, and must not be reported as one."
+  },
+  "reading": "PASS means one sublayer arm reproduces most of the layer_index flip rate AND beats its own matched random control on the paired per-item difference with a BCa interval over ITEMS excluding zero. FAIL means neither does, or both do equally, or the matched random does as well; that is the distributed-layer result and is equally reportable. Both are pre-registered.",
+  "reanalysed_from": "out\\sublayer\\L12\\sublayer.json",
+  "rejected_candidates": [
+    {
+      "arm": "attn_site",
+      "cell": "a10.0",
+      "control": "attn_random",
+      "paired_difference": 0.22916666666666666,
+      "reasons": [
+        "the effect is ONE DIRECTIONAL: 36 of 72 cells moved slot 0 to slot 1 and 0 of 72 moved slot 1 to slot 0. That is a label drift, not an exchange"
+      ]
+    },
+    {
+      "arm": "mlp_site",
+      "cell": "a25.0",
+      "control": "mlp_random",
+      "paired_difference": 0.0763888888888889,
+      "reasons": [
+        "the effect is ONE DIRECTIONAL: 72 of 72 cells moved slot 0 to slot 1 and 0 of 72 moved slot 1 to slot 0. That is a label drift, not an exchange",
+        "the patched answer is CONSTANT across every scored cell, so the readout has stopped reading the input and its flip rate is arithmetic about the ground-truth balance"
+      ]
+    }
+  ],
+  "site_report": {
+    "attn": {
+      "delta_norm": 5.591136932373047,
+      "n_fit_cells": 48,
+      "token_norm_mean": 10.210691014925638
+    },
+    "layer": {
+      "delta_norm": 13.86471939086914,
+      "n_fit_cells": 48,
+      "token_norm_mean": 63.57506926854452
+    },
+    "mlp": {
+      "delta_norm": 5.7491631507873535,
+      "n_fit_cells": 48,
+      "token_norm_mean": 19.362401088078816
+    }
+  },
+  "verdict_hint": "DISTRIBUTED ACROSS THE LAYER. 2 arm-by-alpha cell(s) cleared the matched-random bar but were rejected as localisations for the reasons in rejected_candidates (one-directional drift, constant answer, or a hook that did not land). This is a hint, not the verdict; read the per-arm table AND the directional breakdown.",
+  "wiring_check": {
+    "checked": true,
+    "clauses": {
+      "enough_confident_pairs": true,
+      "identity_tighter_than_a_real_site_difference": true,
+      "logit_difference_within_tolerance": true,
+      "no_confident_label_disagreement": true
+    },
+    "confident_fraction": 0.9513888888888888,
+    "discrimination_ratio": 0.14285714285714285,
+    "discrimination_reference_arm": "attn_index",
+    "discrimination_reference_max_abs_logit_difference": 1.75,
+    "logit_scale": 23.75,
+    "max_abs_logit_difference": 0.25,
+    "max_discrimination_ratio": 0.5,
+    "min_confident_fraction": 0.5,
+    "n_confident_pairs": 548,
+    "n_label_mismatches": 3,
+    "n_label_mismatches_confident": 0,
+    "n_pairs": 576,
+    "near_tie_margin": 0.125,
+    "passes": true,
+    "relative_tolerance": 0.05,
+    "tolerance": 1.1875,
+    "why": "Adding a vector to the MLP output is arithmetically identical to adding it to the layer output, because the layer output IS residual + MLP output. The two paths must therefore agree. EXACT bit equality is NOT the bar and is not expected: floating point addition is not associative, so a + (b + v) and (a + b) + v differ in the last bits, and in bf16 that is a visible amount. Nor is ZERO label disagreement the bar, because on an exactly tied cell the argmax is decided by that last bit; those pairs are excluded by idxbind.scoring.NEAR_TIE_MARGIN, which predates this route. FOUR clauses must all hold: the max logit difference is within tolerance; no CONFIDENT pair disagrees on the label; enough pairs are confident that the previous clause is not vacuous; and the identity difference is at most half the difference this run measures for a genuinely different site, so the bar calibrates against the run's own scale rather than a fixed constant. Any clause failing means the hook site is wired wrong and every sublayer number in this run is void."
+  }
+}

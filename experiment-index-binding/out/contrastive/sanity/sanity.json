@@ -1,0 +1,798 @@
+{
+  "payload": {
+    "S1_arm_a": {
+      "images_reversed": true,
+      "meta": {
+        "legend_id": "identity",
+        "neg_gt_label": "B",
+        "pos_gt_label": "A",
+        "query_desc": "red square",
+        "query_scene": 0
+      },
+      "neg_prompt": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\n<|vision_start|><|image_pad|><|vision_end|><|vision_start|><|image_pad|><|vision_end|>Here are two pictures. Each picture contains exactly one shape. Which picture contains the red square? Each option below is listed with a letter beside it. Answer with that letter alone.\nOptions: A. the first picture, B. the second picture<|im_end|>\n<|im_start|>assistant\n",
+      "pair_id": "idx-0000-e7af6df6abdf:A:identity",
+      "pos_prompt": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\n<|vision_start|><|image_pad|><|vision_end|><|vision_start|><|image_pad|><|vision_end|>Here are two pictures. Each picture contains exactly one shape. Which picture contains the red square? Each option below is listed with a letter beside it. Answer with that letter alone.\nOptions: A. the first picture, B. the second picture<|im_end|>\n<|im_start|>assistant\n",
+      "prompt_bytes_identical": true
+    },
+    "S1_arm_b1": {
+      "images_reversed": false,
+      "meta": {
+        "colour_neg": "purple",
+        "colour_pos": "red",
+        "legend_id": "identity",
+        "off_target": false,
+        "order": [
+          0,
+          1
+        ]
+      },
+      "neg_prompt": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\n<|vision_start|><|image_pad|><|vision_end|><|vision_start|><|image_pad|><|vision_end|>Here are two pictures. Each picture contains exactly one shape. Which picture contains the purple shape? Each option below is listed with a letter beside it. Answer with that letter alone.\nOptions: A. the first picture, B. the second picture<|im_end|>\n<|im_start|>assistant\n",
+      "pair_id": "idx-0000-e7af6df6abdf:B1:identity",
+      "pos_prompt": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\n<|vision_start|><|image_pad|><|vision_end|><|vision_start|><|image_pad|><|vision_end|>Here are two pictures. Each picture contains exactly one shape. Which picture contains the red shape? Each option below is listed with a letter beside it. Answer with that letter alone.\nOptions: A. the first picture, B. the second picture<|im_end|>\n<|im_start|>assistant\n",
+      "prompt_bytes_identical": false
+    },
+    "S1_arm_b2": {
+      "images_reversed": false,
+      "meta": {
+        "colour_neg": "orange",
+        "colour_pos": "green",
+        "legend_id": "identity",
+        "off_target": true,
+        "order": [
+          0,
+          1
+        ]
+      },
+      "neg_prompt": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\n<|vision_start|><|image_pad|><|vision_end|><|vision_start|><|image_pad|><|vision_end|>Here are two pictures. Each picture contains exactly one shape. Which picture contains the orange shape? Each option below is listed with a letter beside it. Answer with that letter alone.\nOptions: A. the first picture, B. the second picture<|im_end|>\n<|im_start|>assistant\n",
+      "pair_id": "idx-0000-e7af6df6abdf:B2:identity",
+      "pos_prompt": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\n<|vision_start|><|image_pad|><|vision_end|><|vision_start|><|image_pad|><|vision_end|>Here are two pictures. Each picture contains exactly one shape. Which picture contains the green shape? Each option below is listed with a letter beside it. Answer with that letter alone.\nOptions: A. the first picture, B. the second picture<|im_end|>\n<|im_start|>assistant\n",
+      "prompt_bytes_identical": false
+    },
+    "S2_arm_a": {
+      "answer_index": 583,
+      "image_spans": [
+        [
+          15,
+          271
+        ],
+        [
+          273,
+          529
+        ]
+      ],
+      "n_tokens": 584,
+      "tail_tokens": [
+        {
+          "id": 6802,
+          "index": 578,
+          "text": " picture"
+        },
+        {
+          "id": 151645,
+          "index": 579,
+          "text": "<|im_end|>"
+        },
+        {
+          "id": 198,
+          "index": 580,
+          "text": "\n"
+        },
+        {
+          "id": 151644,
+          "index": 581,
+          "text": "<|im_start|>"
+        },
+        {
+          "id": 77091,
+          "index": 582,
+          "text": "assistant"
+        },
+        {
+          "id": 198,
+          "index": 583,
+          "text": "\n"
+        }
+      ]
+    },
+    "S2_arm_b1": {
+      "answer_index": 583,
+      "image_spans": [
+        [
+          15,
+          271
+        ],
+        [
+          273,
+          529
+        ]
+      ],
+      "n_tokens": 584,
+      "tail_tokens": [
+        {
+          "id": 6802,
+          "index": 578,
+          "text": " picture"
+        },
+        {
+          "id": 151645,
+          "index": 579,
+          "text": "<|im_end|>"
+        },
+        {
+          "id": 198,
+          "index": 580,
+          "text": "\n"
+        },
+        {
+          "id": 151644,
+          "index": 581,
+          "text": "<|im_start|>"
+        },
+        {
+          "id": 77091,
+          "index": 582,
+          "text": "assistant"
+        },
+        {
+          "id": 198,
+          "index": 583,
+          "text": "\n"
+        }
+      ]
+    },
+    "S3_arm_a_correct": [
+      4,
+      4
+    ],
+    "S3_generations": [
+      {
+        "generation": "A<|im_end|>",
+        "generation_ids": [
+          32,
+          151645
+        ],
+        "gt_label": "A",
+        "item_id": "idx-0000-e7af6df6abdf",
+        "legend_id": "identity",
+        "order": [
+          0,
+          1
+        ],
+        "query_desc": "red square",
+        "scored": {
+          "alpha": 0.0,
+          "answer_index": 583,
+          "chosen": "A",
+          "chosen_slot": 0,
+          "gt_label": "A",
+          "item_id": "idx-0000-e7af6df6abdf",
+          "labels": [
+            "A",
+            "B"
+          ],
+          "layer": null,
+          "legend_id": "identity",
+          "logprobs": [
+            -0.009918334893882275,
+            -4.634918212890625
+          ],
+          "margin": 4.624999877996743,
+          "n_tokens": 584,
+          "on_label_mass": 0.9998375633731484,
+          "order": [
+            0,
+            1
+          ],
+          "prompt_sha256": "9014e6214af3a269f7b2c11ab7833ec9fec56d938677121a5f1f0257ef504540",
+          "query_desc": "red square",
+          "top_tokens": [
+            {
+              "id": 32,
+              "p": 0.9901306629180908,
+              "token": "A"
+            },
+            {
+              "id": 33,
+              "p": 0.009706900455057621,
+              "token": "B"
+            },
+            {
+              "id": 34,
+              "p": 3.08949347527232e-05,
+              "token": "C"
+            },
+            {
+              "id": 785,
+              "p": 2.26032170758117e-05,
+              "token": "The"
+            },
+            {
+              "id": 362,
+              "p": 1.6536865587113425e-05,
+              "token": " A"
+            }
+          ]
+        }
+      },
+      {
+        "generation": "B<|im_end|>",
+        "generation_ids": [
+          33,
+          151645
+        ],
+        "gt_label": "B",
+        "item_id": "idx-0000-e7af6df6abdf",
+        "legend_id": "identity",
+        "order": [
+          1,
+          0
+        ],
+        "query_desc": "red square",
+        "scored": {
+          "alpha": 0.0,
+          "answer_index": 583,
+          "chosen": "B",
+          "chosen_slot": 1,
+          "gt_label": "B",
+          "item_id": "idx-0000-e7af6df6abdf",
+          "labels": [
+            "A",
+            "B"
+          ],
+          "layer": null,
+          "legend_id": "identity",
+          "logprobs": [
+            -5.255542755126953,
+            -0.005542980972677469
+          ],
+          "margin": 5.249999774154276,
+          "n_tokens": 584,
+          "on_label_mass": 0.9996908367611468,
+          "order": [
+            1,
+            0
+          ],
+          "prompt_sha256": "9014e6214af3a269f7b2c11ab7833ec9fec56d938677121a5f1f0257ef504540",
+          "query_desc": "red square",
+          "top_tokens": [
+            {
+              "id": 33,
+              "p": 0.994472324848175,
+              "token": "B"
+            },
+            {
+              "id": 32,
+              "p": 0.005218511912971735,
+              "token": "A"
+            },
+            {
+              "id": 425,
+              "p": 5.797242920380086e-05,
+              "token": " B"
+            },
+            {
+              "id": 34,
+              "p": 5.44600588909816e-05,
+              "token": "C"
+            },
+            {
+              "id": 35,
+              "p": 3.103040580754168e-05,
+              "token": "D"
+            }
+          ]
+        }
+      },
+      {
+        "generation": "A<|im_end|>",
+        "generation_ids": [
+          32,
+          151645
+        ],
+        "gt_label": "A",
+        "item_id": "idx-0001-0e038435c5d7",
+        "legend_id": "identity",
+        "order": [
+          0,
+          1
+        ],
+        "query_desc": "yellow square",
+        "scored": {
+          "alpha": 0.0,
+          "answer_index": 583,
+          "chosen": "A",
+          "chosen_slot": 0,
+          "gt_label": "A",
+          "item_id": "idx-0001-0e038435c5d7",
+          "labels": [
+            "A",
+            "B"
+          ],
+          "layer": null,
+          "legend_id": "identity",
+          "logprobs": [
+            -0.0020492523908615112,
+            -6.252049446105957
+          ],
+          "margin": 6.2500001937150955,
+          "n_tokens": 584,
+          "on_label_mass": 0.9998793210834265,
+          "order": [
+            0,
+            1
+          ],
+          "prompt_sha256": "d8d5de80e717583d6dcc216018a0ae649d65cac90d1dd102597226c94fd039e3",
+          "query_desc": "yellow square",
+          "top_tokens": [
+            {
+              "id": 32,
+              "p": 0.9979528188705444,
+              "token": "A"
+            },
+            {
+              "id": 33,
+              "p": 0.001926502212882042,
+              "token": "B"
+            },
+            {
+              "id": 34,
+              "p": 2.4251083232229576e-05,
+              "token": "C"
+            },
+            {
+              "id": 785,
+              "p": 2.140150718332734e-05,
+              "token": "The"
+            },
+            {
+              "id": 362,
+              "p": 1.07613532236428e-05,
+              "token": " A"
+            }
+          ]
+        }
+      },
+      {
+        "generation": "B<|im_end|>",
+        "generation_ids": [
+          33,
+          151645
+        ],
+        "gt_label": "B",
+        "item_id": "idx-0001-0e038435c5d7",
+        "legend_id": "identity",
+        "order": [
+          1,
+          0
+        ],
+        "query_desc": "yellow square",
+        "scored": {
+          "alpha": 0.0,
+          "answer_index": 583,
+          "chosen": "B",
+          "chosen_slot": 1,
+          "gt_label": "B",
+          "item_id": "idx-0001-0e038435c5d7",
+          "labels": [
+            "A",
+            "B"
+          ],
+          "layer": null,
+          "legend_id": "identity",
+          "logprobs": [
+            -6.626628875732422,
+            -0.001629097736440599
+          ],
+          "margin": 6.624999777995981,
+          "n_tokens": 584,
+          "on_label_mass": 0.9996968774357811,
+          "order": [
+            1,
+            0
+          ],
+          "prompt_sha256": "d8d5de80e717583d6dcc216018a0ae649d65cac90d1dd102597226c94fd039e3",
+          "query_desc": "yellow square",
+          "top_tokens": [
+            {
+              "id": 33,
+              "p": 0.9983722567558289,
+              "token": "B"
+            },
+            {
+              "id": 32,
+              "p": 0.0013246206799522042,
+              "token": "A"
+            },
+            {
+              "id": 425,
+              "p": 6.195333116920665e-05,
+              "token": " B"
+            },
+            {
+              "id": 34,
+              "p": 4.2579860746627674e-05,
+              "token": "C"
+            },
+            {
+              "id": 65,
+              "p": 4.0000075387069955e-05,
+              "token": "b"
+            }
+          ]
+        }
+      },
+      {
+        "generation": "A<|im_end|>",
+        "generation_ids": [
+          32,
+          151645
+        ],
+        "gt_label": null,
+        "item_id": "idx-0000-e7af6df6abdf",
+        "legend_id": "identity",
+        "order": [
+          0,
+          1
+        ],
+        "query_desc": "red shape",
+        "scored": {
+          "alpha": 0.0,
+          "answer_index": 583,
+          "chosen": "A",
+          "chosen_slot": 0,
+          "gt_label": null,
+          "item_id": "idx-0000-e7af6df6abdf",
+          "labels": [
+            "A",
+            "B"
+          ],
+          "layer": null,
+          "legend_id": "identity",
+          "logprobs": [
+            -0.006828307174146175,
+            -5.006828308105469
+          ],
+          "margin": 5.000000000931323,
+          "n_tokens": 584,
+          "on_label_mass": 0.9998870324343443,
+          "order": [
+            0,
+            1
+          ],
+          "prompt_sha256": "16b7a28576bbae46413d65ab934e994849bfcff04884eed767048d1e67c74aed",
+          "query_desc": "red shape",
+          "top_tokens": [
+            {
+              "id": 32,
+              "p": 0.9931949377059937,
+              "token": "A"
+            },
+            {
+              "id": 33,
+              "p": 0.006692094728350639,
+              "token": "B"
+            },
+            {
+              "id": 785,
+              "p": 2.1299470972735435e-05,
+              "token": "The"
+            },
+            {
+              "id": 34,
+              "p": 1.7657883290667087e-05,
+              "token": "C"
+            },
+            {
+              "id": 362,
+              "p": 1.0710046808526386e-05,
+              "token": " A"
+            }
+          ]
+        }
+      },
+      {
+        "generation": "B<|im_end|>",
+        "generation_ids": [
+          33,
+          151645
+        ],
+        "gt_label": null,
+        "item_id": "idx-0000-e7af6df6abdf",
+        "legend_id": "identity",
+        "order": [
+          0,
+          1
+        ],
+        "query_desc": "purple shape",
+        "scored": {
+          "alpha": 0.0,
+          "answer_index": 583,
+          "chosen": "B",
+          "chosen_slot": 1,
+          "gt_label": null,
+          "item_id": "idx-0000-e7af6df6abdf",
+          "labels": [
+            "A",
+            "B"
+          ],
+          "layer": null,
+          "legend_id": "identity",
+          "logprobs": [
+            -6.252194881439209,
+            -0.0021948551293462515
+          ],
+          "margin": 6.250000026309863,
+          "n_tokens": 584,
+          "on_label_mass": 0.9997337841195986,
+          "order": [
+            0,
+            1
+          ],
+          "prompt_sha256": "6a7c56ee979815ddf0d0ef519104de1d112d22542dbc19af7b330ed14ee244b8",
+          "query_desc": "purple shape",
+          "top_tokens": [
+            {
+              "id": 33,
+              "p": 0.9978075623512268,
+              "token": "B"
+            },
+            {
+              "id": 32,
+              "p": 0.0019262217683717608,
+              "token": "A"
+            },
+            {
+              "id": 425,
+              "p": 4.8222020268440247e-05,
+              "token": " B"
+            },
+            {
+              "id": 34,
+              "p": 4.5300392230274156e-05,
+              "token": "C"
+            },
+            {
+              "id": 35,
+              "p": 3.113447382929735e-05,
+              "token": "D"
+            }
+          ]
+        }
+      },
+      {
+        "generation": "A<|im_end|>",
+        "generation_ids": [
+          32,
+          151645
+        ],
+        "gt_label": null,
+        "item_id": "idx-0000-e7af6df6abdf",
+        "legend_id": "identity",
+        "order": [
+          0,
+          1
+        ],
+        "query_desc": "green shape",
+        "scored": {
+          "alpha": 0.0,
+          "answer_index": 583,
+          "chosen": "A",
+          "chosen_slot": 0,
+          "gt_label": null,
+          "item_id": "idx-0000-e7af6df6abdf",
+          "labels": [
+            "A",
+            "B"
+          ],
+          "layer": null,
+          "legend_id": "identity",
+          "logprobs": [
+            -0.6489906311035156,
+            -0.7739906311035156
+          ],
+          "margin": 0.125,
+          "n_tokens": 584,
+          "on_label_mass": 0.9837420284748077,
+          "order": [
+            0,
+            1
+          ],
+          "prompt_sha256": "0900f0fb15a1ecd7c2a8a79f9e41f22c5b0b1f92940efc7dc497feedd8796bb8",
+          "query_desc": "green shape",
+          "top_tokens": [
+            {
+              "id": 32,
+              "p": 0.5225729942321777,
+              "token": "A"
+            },
+            {
+              "id": 33,
+              "p": 0.46116903424263,
+              "token": "B"
+            },
+            {
+              "id": 4064,
+              "p": 0.00512312538921833,
+              "token": "None"
+            },
+            {
+              "id": 62195,
+              "p": 0.004521142225712538,
+              "token": "Neither"
+            },
+            {
+              "id": 34,
+              "p": 0.0007856566808186471,
+              "token": "C"
+            }
+          ]
+        }
+      }
+    ],
+    "S4_cosines": {
+      "C1 legend  A_identity vs A_swapped": {
+        "12": 0.9423971176147461,
+        "16": 0.945456326007843,
+        "20": 0.4486026465892792,
+        "8": 0.8740264177322388
+      },
+      "C2 no-image A_identity vs noimg": {
+        "12": 0.03833802789449692,
+        "16": -0.11915881931781769,
+        "20": -0.2636146545410156,
+        "8": 0.07196944952011108
+      },
+      "C5 shuffle A_identity vs shuffled": {
+        "12": -0.14225172996520996,
+        "16": 0.11925528198480606,
+        "20": 0.010533049702644348,
+        "8": -0.463428258895874
+      },
+      "armA vs armB1": {
+        "12": 0.48363420367240906,
+        "16": 0.7832560539245605,
+        "20": 0.9607614278793335,
+        "8": 0.09672128409147263
+      },
+      "armB1 vs armB2 offtarget": {
+        "12": 0.1513940691947937,
+        "16": 0.08448304235935211,
+        "20": -0.005790304858237505,
+        "8": 0.10158488899469376
+      }
+    },
+    "S4_n_pairs": {
+      "A_identity": 4,
+      "A_identity_noimg": 4,
+      "A_identity_shuffled": 4,
+      "A_swapped": 4,
+      "B1": 4,
+      "B2_offtarget": 4
+    },
+    "S4_norm_ratios": {
+      "A_identity_noimg": {
+        "12": 0.2820820940465466,
+        "16": 0.18284760941558625,
+        "20": 0.05179535936053706,
+        "8": 0.3124415410488807
+      },
+      "A_identity_shuffled": {
+        "12": 0.7461272541170875,
+        "16": 0.41776672069522564,
+        "20": 0.13856457969433353,
+        "8": 0.9781082400854195
+      }
+    },
+    "S4_norms": {
+      "A_identity": {
+        "12": 0.8335424661636353,
+        "16": 2.4597086906433105,
+        "20": 40.14045715332031,
+        "8": 0.5168088674545288
+      },
+      "A_identity_noimg": {
+        "12": 0.23512740433216095,
+        "16": 0.4497518539428711,
+        "20": 2.079089403152466,
+        "8": 0.16147255897521973
+      },
+      "A_identity_shuffled": {
+        "12": 0.6219287514686584,
+        "16": 1.027584433555603,
+        "20": 5.562045574188232,
+        "8": 0.505495011806488
+      },
+      "A_swapped": {
+        "12": 0.8132837414741516,
+        "16": 2.2736971378326416,
+        "20": 37.49027633666992,
+        "8": 0.5185268521308899
+      },
+      "B1": {
+        "12": 0.49264851212501526,
+        "16": 2.3230223655700684,
+        "20": 40.99398422241211,
+        "8": 0.2939170002937317
+      },
+      "B2_offtarget": {
+        "12": 0.3802027702331543,
+        "16": 0.9248765110969543,
+        "20": 9.778934478759766,
+        "8": 0.24139979481697083
+      }
+    },
+    "fit_ids": [
+      "idx-0000-e7af6df6abdf",
+      "idx-0001-0e038435c5d7",
+      "idx-0002-27d0108460e9",
+      "idx-0003-ba80800cdf9d"
+    ],
+    "human_signed": false,
+    "layers": [
+      8,
+      12,
+      16,
+      20
+    ],
+    "preflight": {
+      "cuda_available": true,
+      "device_name": "[redacted for release]",
+      "executable": "[redacted for release]",
+      "torch": "2.11.0",
+      "transformers": "4.57.6",
+      "warnings": [
+        "HF_HUB_OFFLINE is not 1. Set it if this host's HuggingFace cache needs offline reads or cannot create symlinks."
+      ]
+    },
+    "stamp": {
+      "device": "cuda:0",
+      "dtype": "bfloat16",
+      "is_anchor_model": true,
+      "model_id": "Qwen/Qwen2-VL-7B-Instruct",
+      "scope_note": "Qwen2-VL-7B-Instruct. The intake method description this reimplements ran Qwen2.5-VL-3B-Instruct on MPS. Different model and different size; numbers from the two must never be merged into one table."
+    }
+  },
+  "payload_hash": "23608519c2b70ea6224249319a107f77fddd904bd25b46dcc253d5a5570dfd4a",
+  "provenance": {
+    "argv": [
+      "sanity_contrastive.py",
+      "--set",
+      "out/sets/distinct-60",
+      "--outdir",
+      "out/contrastive/sanity",
+      "--n-items",
+      "4"
+    ],
+    "config": {
+      "canvas": 448,
+      "layers": "8,12,16,20",
+      "model": null,
+      "n_items": 4,
+      "outdir": "out/contrastive/sanity",
+      "seed": 20260819,
+      "setdir": "out/sets/distinct-60"
+    },
+    "git": {
+      "commit": "[redacted for release]",
+      "dirty": "[redacted for release]"
+    },
+    "hardware": {
+      "cuda_available": true,
+      "device_name": "[redacted for release]",
+      "executable": "[redacted for release]",
+      "platform": "[redacted for release]"
+    },
+    "libraries": {
+      "PIL": "12.3.0",
+      "numpy": "2.4.6",
+      "python": "3.11.9",
+      "torch": "2.11.0",
+      "transformers": "4.57.6"
+    },
+    "schema_version": "idxbind-artifact-1",
+    "seeds": {
+      "seed": 20260819
+    },
+    "written_utc": "[redacted for release]"
+  }
+}

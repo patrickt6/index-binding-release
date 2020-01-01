@@ -1,0 +1,1634 @@
+{
+  "payload": {
+    "auto_verdict_hint": {
+      "best_cell": "L10|a3.0",
+      "blocked_by": [
+        "the flip and margin bars are cleared but the content ceiling is NOT MEASURED AT THIS LAYER. A layer whose content patch did not flip, or at which it was never run, cannot support a PASS: the image spans are not shown to be causally load bearing there."
+      ],
+      "ceiling_status": "NOT MEASURED AT THIS LAYER",
+      "estimation_half_flip_ci_over_items": {
+        "alpha": 0.05,
+        "high": 0.9305555555555556,
+        "low": 0.7638888888888888,
+        "method": "bca",
+        "n_items": 18,
+        "n_resamples": 10000,
+        "point": 0.875,
+        "seed": 20260816
+      },
+      "estimation_half_flip_rate": 0.875,
+      "estimation_half_margins_over_controls": {
+        "random": {
+          "ci_over_items": {
+            "alpha": 0.05,
+            "high": 0.9305555555555556,
+            "low": 0.7638888888888888,
+            "method": "bca",
+            "n_items": 18,
+            "n_resamples": 10000,
+            "point": 0.875,
+            "seed": 20260816
+          },
+          "n_items": 18,
+          "point": 0.875
+        },
+        "sham": {
+          "ci_over_items": {
+            "alpha": 0.05,
+            "high": 0.9305555555555556,
+            "low": 0.7083333333333334,
+            "method": "bca",
+            "n_items": 18,
+            "n_resamples": 10000,
+            "point": 0.8611111111111112,
+            "seed": 20260816
+          },
+          "n_items": 18,
+          "point": 0.8611111111111112
+        }
+      },
+      "fraction_of_content_ceiling": null,
+      "hint": "UNINFORMATIVE",
+      "n_cells_searched": 18,
+      "n_estimation_items": 18,
+      "n_selection_items": 18,
+      "rule": "thresholds are applied to the LOWER BOUND of a BCa bootstrap over items on the estimation half, at the cell chosen by the selection half",
+      "selected_on": "selection half",
+      "selection_half_flip_rate_at_best_cell": 0.9444444444444444,
+      "selection_half_rates_all_cells": {
+        "L10|a-2.0": 0.0,
+        "L10|a-2.5": 0.0,
+        "L10|a-3.0": 0.0,
+        "L10|a2.0": 0.6666666666666666,
+        "L10|a2.5": 0.9305555555555556,
+        "L10|a3.0": 0.9444444444444444,
+        "L12|a-2.0": 0.0,
+        "L12|a-2.5": 0.0,
+        "L12|a-3.0": 0.027777777777777776,
+        "L12|a2.0": 0.8611111111111112,
+        "L12|a2.5": 0.8888888888888888,
+        "L12|a3.0": 0.9166666666666666,
+        "L14|a-2.0": 0.041666666666666664,
+        "L14|a-2.5": 0.041666666666666664,
+        "L14|a-3.0": 0.06944444444444445,
+        "L14|a2.0": 0.7916666666666666,
+        "L14|a2.5": 0.8194444444444444,
+        "L14|a3.0": 0.7638888888888888
+      },
+      "thresholds": {
+        "CEILING_FRACTION_FLOOR": 0.5,
+        "PASS_FLIP": 0.5,
+        "PASS_MARGIN_OVER_CONTROL": 0.35,
+        "QUALIFIED_FLIP": 0.25,
+        "QUALIFIED_MARGIN_OVER_CONTROL": 0.15
+      },
+      "worst_control_margin_ci_low": 0.7083333333333334
+    },
+    "comparisons": {
+      "L10|a-2.0": {
+        "ceiling_note": "no content condition exists at this layer, which is the normal state of a stage-1 artifact. The ceiling requirement is NOT satisfied by its absence and no PASS may be awarded here. Merge the stage-2 artifact, or read this cell as unverdicted.",
+        "ceiling_status": "NOT MEASURED AT THIS LAYER",
+        "content_ceiling_flip_rate": null,
+        "fisher_note": "the Fisher p values above are computed over CELLS, not items. Cells within an item are dependent, so they are anticonservative and are a secondary line only. The item-level intervals are the evidence.",
+        "fisher_p_vs_random": 1.0,
+        "fisher_p_vs_sham": 0.0034341073523430675,
+        "fraction_of_content_ceiling": null,
+        "index_flip_ci_over_items": {
+          "alpha": 0.05,
+          "high": 0.0,
+          "low": 0.0,
+          "method": "percentile",
+          "n_items": 36,
+          "n_resamples": 10000,
+          "point": 0.0,
+          "seed": 20260816
+        },
+        "index_flip_rate": 0.0,
+        "index_flip_rate_over_items": 0.0,
+        "index_minus_random": 0.0,
+        "index_minus_random_ci_over_items": {
+          "alpha": 0.05,
+          "high": 0.0,
+          "low": 0.0,
+          "method": "percentile",
+          "n_items": 36,
+          "n_resamples": 10000,
+          "point": 0.0,
+          "seed": 20260816
+        },
+        "index_minus_random_n_items": 36,
+        "index_minus_sham": -0.0625,
+        "index_minus_sham_ci_over_items": {
+          "alpha": 0.05,
+          "high": -0.041666666666666664,
+          "low": -0.1111111111111111,
+          "method": "bca",
+          "n_items": 36,
+          "n_resamples": 10000,
+          "point": -0.0625,
+          "seed": 20260816
+        },
+        "index_minus_sham_n_items": 36,
+        "index_n": 144,
+        "index_n_items": 36,
+        "random_flip_rate": 0.0,
+        "sham_flip_rate": 0.0625
+      },
+      "L10|a-2.5": {
+        "ceiling_note": "no content condition exists at this layer, which is the normal state of a stage-1 artifact. The ceiling requirement is NOT satisfied by its absence and no PASS may be awarded here. Merge the stage-2 artifact, or read this cell as unverdicted.",
+        "ceiling_status": "NOT MEASURED AT THIS LAYER",
+        "content_ceiling_flip_rate": null,
+        "fisher_note": "the Fisher p values above are computed over CELLS, not items. Cells within an item are dependent, so they are anticonservative and are a secondary line only. The item-level intervals are the evidence.",
+        "fisher_p_vs_random": 1.0,
+        "fisher_p_vs_sham": 4.331856947570127e-06,
+        "fraction_of_content_ceiling": null,
+        "index_flip_ci_over_items": {
+          "alpha": 0.05,
+          "high": 0.0,
+          "low": 0.0,
+          "method": "percentile",
+          "n_items": 36,
+          "n_resamples": 10000,
+          "point": 0.0,
+          "seed": 20260816
+        },
+        "index_flip_rate": 0.0,
+        "index_flip_rate_over_items": 0.0,
+        "index_minus_random": 0.0,
+        "index_minus_random_ci_over_items": {
+          "alpha": 0.05,
+          "high": 0.0,
+          "low": 0.0,
+          "method": "percentile",
+          "n_items": 36,
+          "n_resamples": 10000,
+          "point": 0.0,
+          "seed": 20260816
+        },
+        "index_minus_random_n_items": 36,
+        "index_minus_sham": -0.125,
+        "index_minus_sham_ci_over_items": {
+          "alpha": 0.05,
+          "high": -0.09027777777777778,
+          "low": -0.18055555555555558,
+          "method": "bca",
+          "n_items": 36,
+          "n_resamples": 10000,
+          "point": -0.125,
+          "seed": 20260816
+        },
+        "index_minus_sham_n_items": 36,
+        "index_n": 144,
+        "index_n_items": 36,
+        "random_flip_rate": 0.0,
+        "sham_flip_rate": 0.125
+      },
+      "L10|a-3.0": {
+        "ceiling_note": "no content condition exists at this layer, which is the normal state of a stage-1 artifact. The ceiling requirement is NOT satisfied by its absence and no PASS may be awarded here. Merge the stage-2 artifact, or read this cell as unverdicted.",
+        "ceiling_status": "NOT MEASURED AT THIS LAYER",
+        "content_ceiling_flip_rate": null,
+        "fisher_note": "the Fisher p values above are computed over CELLS, not items. Cells within an item are dependent, so they are anticonservative and are a secondary line only. The item-level intervals are the evidence.",
+        "fisher_p_vs_random": 1.0,
+        "fisher_p_vs_sham": 4.3463581609735595e-07,
+        "fraction_of_content_ceiling": null,
+        "index_flip_ci_over_items": {
+          "alpha": 0.05,
+          "high": 0.0,
+          "low": 0.0,
+          "method": "percentile",
+          "n_items": 36,
+          "n_resamples": 10000,
+          "point": 0.0,
+          "seed": 20260816
+        },
+        "index_flip_rate": 0.0,
+        "index_flip_rate_over_items": 0.0,
+        "index_minus_random": -0.006944444444444444,
+        "index_minus_random_ci_over_items": {
+          "alpha": 0.05,
+          "high": 0.0,
+          "low": -0.04859446206108579,
+          "method": "bca",
+          "n_items": 36,
+          "n_resamples": 10000,
+          "point": -0.006944444444444444,
+          "seed": 20260816
+        },
+        "index_minus_random_n_items": 36,
+        "index_minus_sham": -0.14583333333333334,
+        "index_minus_sham_ci_over_items": {
+          "alpha": 0.05,
+          "high": -0.10416666666666667,
+          "low": -0.20833333333333334,
+          "method": "bca",
+          "n_items": 36,
+          "n_resamples": 10000,
+          "point": -0.14583333333333334,
+          "seed": 20260816
+        },
+        "index_minus_sham_n_items": 36,
+        "index_n": 144,
+        "index_n_items": 36,
+        "random_flip_rate": 0.006944444444444444,
+        "sham_flip_rate": 0.14583333333333334
+      },
+      "L10|a2.0": {
+        "ceiling_note": "no content condition exists at this layer, which is the normal state of a stage-1 artifact. The ceiling requirement is NOT satisfied by its absence and no PASS may be awarded here. Merge the stage-2 artifact, or read this cell as unverdicted.",
+        "ceiling_status": "NOT MEASURED AT THIS LAYER",
+        "content_ceiling_flip_rate": null,
+        "fisher_note": "the Fisher p values above are computed over CELLS, not items. Cells within an item are dependent, so they are anticonservative and are a secondary line only. The item-level intervals are the evidence.",
+        "fisher_p_vs_random": 4.410868234159837e-40,
+        "fisher_p_vs_sham": 4.410868234159837e-40,
+        "fraction_of_content_ceiling": null,
+        "index_flip_ci_over_items": {
+          "alpha": 0.05,
+          "high": 0.7291666666666666,
+          "low": 0.5972222222222222,
+          "method": "bca",
+          "n_items": 36,
+          "n_resamples": 10000,
+          "point": 0.6666666666666666,
+          "seed": 20260816
+        },
+        "index_flip_rate": 0.6666666666666666,
+        "index_flip_rate_over_items": 0.6666666666666666,
+        "index_minus_random": 0.6666666666666666,
+        "index_minus_random_ci_over_items": {
+          "alpha": 0.05,
+          "high": 0.7291666666666666,
+          "low": 0.5972222222222222,
+          "method": "bca",
+          "n_items": 36,
+          "n_resamples": 10000,
+          "point": 0.6666666666666666,
+          "seed": 20260816
+        },
+        "index_minus_random_n_items": 36,
+        "index_minus_sham": 0.6666666666666666,
+        "index_minus_sham_ci_over_items": {
+          "alpha": 0.05,
+          "high": 0.7291666666666666,
+          "low": 0.5972222222222222,
+          "method": "bca",
+          "n_items": 36,
+          "n_resamples": 10000,
+          "point": 0.6666666666666666,
+          "seed": 20260816
+        },
+        "index_minus_sham_n_items": 36,
+        "index_n": 144,
+        "index_n_items": 36,
+        "random_flip_rate": 0.0,
+        "sham_flip_rate": 0.0
+      },
+      "L10|a2.5": {
+        "ceiling_note": "no content condition exists at this layer, which is the normal state of a stage-1 artifact. The ceiling requirement is NOT satisfied by its absence and no PASS may be awarded here. Merge the stage-2 artifact, or read this cell as unverdicted.",
+        "ceiling_status": "NOT MEASURED AT THIS LAYER",
+        "content_ceiling_flip_rate": null,
+        "fisher_note": "the Fisher p values above are computed over CELLS, not items. Cells within an item are dependent, so they are anticonservative and are a secondary line only. The item-level intervals are the evidence.",
+        "fisher_p_vs_random": 2.905428370028793e-67,
+        "fisher_p_vs_sham": 3.5200097468992142e-65,
+        "fraction_of_content_ceiling": null,
+        "index_flip_ci_over_items": {
+          "alpha": 0.05,
+          "high": 0.9444444444444444,
+          "low": 0.8402777777777778,
+          "method": "bca",
+          "n_items": 36,
+          "n_resamples": 10000,
+          "point": 0.9097222222222222,
+          "seed": 20260816
+        },
+        "index_flip_rate": 0.9097222222222222,
+        "index_flip_rate_over_items": 0.9097222222222222,
+        "index_minus_random": 0.9097222222222222,
+        "index_minus_random_ci_over_items": {
+          "alpha": 0.05,
+          "high": 0.9444444444444444,
+          "low": 0.8402777777777778,
+          "method": "bca",
+          "n_items": 36,
+          "n_resamples": 10000,
+          "point": 0.9097222222222222,
+          "seed": 20260816
+        },
+        "index_minus_random_n_items": 36,
+        "index_minus_sham": 0.9027777777777778,
+        "index_minus_sham_ci_over_items": {
+          "alpha": 0.05,
+          "high": 0.9375,
+          "low": 0.8333333333333334,
+          "method": "bca",
+          "n_items": 36,
+          "n_resamples": 10000,
+          "point": 0.9027777777777778,
+          "seed": 20260816
+        },
+        "index_minus_sham_n_items": 36,
+        "index_n": 144,
+        "index_n_items": 36,
+        "random_flip_rate": 0.0,
+        "sham_flip_rate": 0.006944444444444444
+      },
+      "L10|a3.0": {
+        "ceiling_note": "no content condition exists at this layer, which is the normal state of a stage-1 artifact. The ceiling requirement is NOT satisfied by its absence and no PASS may be awarded here. Merge the stage-2 artifact, or read this cell as unverdicted.",
+        "ceiling_status": "NOT MEASURED AT THIS LAYER",
+        "content_ceiling_flip_rate": null,
+        "fisher_note": "the Fisher p values above are computed over CELLS, not items. Cells within an item are dependent, so they are anticonservative and are a secondary line only. The item-level intervals are the evidence.",
+        "fisher_p_vs_random": 2.905428370028793e-67,
+        "fisher_p_vs_sham": 2.1472281527043426e-63,
+        "fraction_of_content_ceiling": null,
+        "index_flip_ci_over_items": {
+          "alpha": 0.05,
+          "high": 0.9444444444444444,
+          "low": 0.8472222222222222,
+          "method": "bca",
+          "n_items": 36,
+          "n_resamples": 10000,
+          "point": 0.9097222222222222,
+          "seed": 20260816
+        },
+        "index_flip_rate": 0.9097222222222222,
+        "index_flip_rate_over_items": 0.9097222222222222,
+        "index_minus_random": 0.9097222222222222,
+        "index_minus_random_ci_over_items": {
+          "alpha": 0.05,
+          "high": 0.9444444444444444,
+          "low": 0.8472222222222222,
+          "method": "bca",
+          "n_items": 36,
+          "n_resamples": 10000,
+          "point": 0.9097222222222222,
+          "seed": 20260816
+        },
+        "index_minus_random_n_items": 36,
+        "index_minus_sham": 0.8958333333333334,
+        "index_minus_sham_ci_over_items": {
+          "alpha": 0.05,
+          "high": 0.9375,
+          "low": 0.8125,
+          "method": "bca",
+          "n_items": 36,
+          "n_resamples": 10000,
+          "point": 0.8958333333333334,
+          "seed": 20260816
+        },
+        "index_minus_sham_n_items": 36,
+        "index_n": 144,
+        "index_n_items": 36,
+        "random_flip_rate": 0.0,
+        "sham_flip_rate": 0.013888888888888888
+      },
+      "L12|a-2.0": {
+        "ceiling_note": "no content condition exists at this layer, which is the normal state of a stage-1 artifact. The ceiling requirement is NOT satisfied by its absence and no PASS may be awarded here. Merge the stage-2 artifact, or read this cell as unverdicted.",
+        "ceiling_status": "NOT MEASURED AT THIS LAYER",
+        "content_ceiling_flip_rate": null,
+        "fisher_note": "the Fisher p values above are computed over CELLS, not items. Cells within an item are dependent, so they are anticonservative and are a secondary line only. The item-level intervals are the evidence.",
+        "fisher_p_vs_random": 1.0,
+        "fisher_p_vs_sham": 0.12239134421419402,
+        "fraction_of_content_ceiling": null,
+        "index_flip_ci_over_items": {
+          "alpha": 0.05,
+          "high": 0.0,
+          "low": 0.0,
+          "method": "percentile",
+          "n_items": 36,
+          "n_resamples": 10000,
+          "point": 0.0,
+          "seed": 20260816
+        },
+        "index_flip_rate": 0.0,
+        "index_flip_rate_over_items": 0.0,
+        "index_minus_random": 0.0,
+        "index_minus_random_ci_over_items": {
+          "alpha": 0.05,
+          "high": 0.0,
+          "low": 0.0,
+          "method": "percentile",
+          "n_items": 36,
+          "n_resamples": 10000,
+          "point": 0.0,
+          "seed": 20260816
+        },
+        "index_minus_random_n_items": 36,
+        "index_minus_sham": -0.027777777777777776,
+        "index_minus_sham_ci_over_items": {
+          "alpha": 0.05,
+          "high": -0.013888888888888888,
+          "low": -0.0763888888888889,
+          "method": "bca",
+          "n_items": 36,
+          "n_resamples": 10000,
+          "point": -0.027777777777777776,
+          "seed": 20260816
+        },
+        "index_minus_sham_n_items": 36,
+        "index_n": 144,
+        "index_n_items": 36,
+        "random_flip_rate": 0.0,
+        "sham_flip_rate": 0.027777777777777776
+      },
+      "L12|a-2.5": {
+        "ceiling_note": "no content condition exists at this layer, which is the normal state of a stage-1 artifact. The ceiling requirement is NOT satisfied by its absence and no PASS may be awarded here. Merge the stage-2 artifact, or read this cell as unverdicted.",
+        "ceiling_status": "NOT MEASURED AT THIS LAYER",
+        "content_ceiling_flip_rate": null,
+        "fisher_note": "the Fisher p values above are computed over CELLS, not items. Cells within an item are dependent, so they are anticonservative and are a secondary line only. The item-level intervals are the evidence.",
+        "fisher_p_vs_random": 0.49825783972125437,
+        "fisher_p_vs_sham": 0.10325129221608331,
+        "fraction_of_content_ceiling": null,
+        "index_flip_ci_over_items": {
+          "alpha": 0.05,
+          "high": 0.034722222222222224,
+          "low": 0.0,
+          "method": "bca",
+          "n_items": 36,
+          "n_resamples": 10000,
+          "point": 0.013888888888888888,
+          "seed": 20260816
+        },
+        "index_flip_rate": 0.013888888888888888,
+        "index_flip_rate_over_items": 0.013888888888888888,
+        "index_minus_random": 0.013888888888888888,
+        "index_minus_random_ci_over_items": {
+          "alpha": 0.05,
+          "high": 0.034722222222222224,
+          "low": 0.0,
+          "method": "bca",
+          "n_items": 36,
+          "n_resamples": 10000,
+          "point": 0.013888888888888888,
+          "seed": 20260816
+        },
+        "index_minus_random_n_items": 36,
+        "index_minus_sham": -0.041666666666666664,
+        "index_minus_sham_ci_over_items": {
+          "alpha": 0.05,
+          "high": -0.013888888888888888,
+          "low": -0.09027777777777778,
+          "method": "bca",
+          "n_items": 36,
+          "n_resamples": 10000,
+          "point": -0.041666666666666664,
+          "seed": 20260816
+        },
+        "index_minus_sham_n_items": 36,
+        "index_n": 144,
+        "index_n_items": 36,
+        "random_flip_rate": 0.0,
+        "sham_flip_rate": 0.05555555555555555
+      },
+      "L12|a-3.0": {
+        "ceiling_note": "no content condition exists at this layer, which is the normal state of a stage-1 artifact. The ceiling requirement is NOT satisfied by its absence and no PASS may be awarded here. Merge the stage-2 artifact, or read this cell as unverdicted.",
+        "ceiling_status": "NOT MEASURED AT THIS LAYER",
+        "content_ceiling_flip_rate": null,
+        "fisher_note": "the Fisher p values above are computed over CELLS, not items. Cells within an item are dependent, so they are anticonservative and are a secondary line only. The item-level intervals are the evidence.",
+        "fisher_p_vs_random": 0.12239134421419402,
+        "fisher_p_vs_sham": 0.00532182180420021,
+        "fraction_of_content_ceiling": null,
+        "index_flip_ci_over_items": {
+          "alpha": 0.05,
+          "high": 0.05555555555555555,
+          "low": 0.006944444444444444,
+          "method": "bca",
+          "n_items": 36,
+          "n_resamples": 10000,
+          "point": 0.027777777777777776,
+          "seed": 20260816
+        },
+        "index_flip_rate": 0.027777777777777776,
+        "index_flip_rate_over_items": 0.027777777777777776,
+        "index_minus_random": 0.027777777777777776,
+        "index_minus_random_ci_over_items": {
+          "alpha": 0.05,
+          "high": 0.05555555555555555,
+          "low": 0.006944444444444444,
+          "method": "bca",
+          "n_items": 36,
+          "n_resamples": 10000,
+          "point": 0.027777777777777776,
+          "seed": 20260816
+        },
+        "index_minus_random_n_items": 36,
+        "index_minus_sham": -0.09027777777777778,
+        "index_minus_sham_ci_over_items": {
+          "alpha": 0.05,
+          "high": -0.04861111111111111,
+          "low": -0.1388888888888889,
+          "method": "bca",
+          "n_items": 36,
+          "n_resamples": 10000,
+          "point": -0.09027777777777778,
+          "seed": 20260816
+        },
+        "index_minus_sham_n_items": 36,
+        "index_n": 144,
+        "index_n_items": 36,
+        "random_flip_rate": 0.0,
+        "sham_flip_rate": 0.11805555555555555
+      },
+      "L12|a2.0": {
+        "ceiling_note": "no content condition exists at this layer, which is the normal state of a stage-1 artifact. The ceiling requirement is NOT satisfied by its absence and no PASS may be awarded here. Merge the stage-2 artifact, or read this cell as unverdicted.",
+        "ceiling_status": "NOT MEASURED AT THIS LAYER",
+        "content_ceiling_flip_rate": null,
+        "fisher_note": "the Fisher p values above are computed over CELLS, not items. Cells within an item are dependent, so they are anticonservative and are a secondary line only. The item-level intervals are the evidence.",
+        "fisher_p_vs_random": 2.0840705150929415e-60,
+        "fisher_p_vs_sham": 2.2899360171935856e-58,
+        "fraction_of_content_ceiling": null,
+        "index_flip_ci_over_items": {
+          "alpha": 0.05,
+          "high": 0.9027777777777779,
+          "low": 0.7986111111111112,
+          "method": "bca",
+          "n_items": 36,
+          "n_resamples": 10000,
+          "point": 0.8611111111111112,
+          "seed": 20260816
+        },
+        "index_flip_rate": 0.8611111111111112,
+        "index_flip_rate_over_items": 0.8611111111111112,
+        "index_minus_random": 0.8611111111111112,
+        "index_minus_random_ci_over_items": {
+          "alpha": 0.05,
+          "high": 0.9027777777777779,
+          "low": 0.7986111111111112,
+          "method": "bca",
+          "n_items": 36,
+          "n_resamples": 10000,
+          "point": 0.8611111111111112,
+          "seed": 20260816
+        },
+        "index_minus_random_n_items": 36,
+        "index_minus_sham": 0.8541666666666667,
+        "index_minus_sham_ci_over_items": {
+          "alpha": 0.05,
+          "high": 0.8958333333333334,
+          "low": 0.7916666666666666,
+          "method": "bca",
+          "n_items": 36,
+          "n_resamples": 10000,
+          "point": 0.8541666666666666,
+          "seed": 20260816
+        },
+        "index_minus_sham_n_items": 36,
+        "index_n": 144,
+        "index_n_items": 36,
+        "random_flip_rate": 0.0,
+        "sham_flip_rate": 0.006944444444444444
+      },
+      "L12|a2.5": {
+        "ceiling_note": "no content condition exists at this layer, which is the normal state of a stage-1 artifact. The ceiling requirement is NOT satisfied by its absence and no PASS may be awarded here. Merge the stage-2 artifact, or read this cell as unverdicted.",
+        "ceiling_status": "NOT MEASURED AT THIS LAYER",
+        "content_ceiling_flip_rate": null,
+        "fisher_note": "the Fisher p values above are computed over CELLS, not items. Cells within an item are dependent, so they are anticonservative and are a secondary line only. The item-level intervals are the evidence.",
+        "fisher_p_vs_random": 3.29171361720168e-63,
+        "fisher_p_vs_sham": 3.771976678494025e-61,
+        "fraction_of_content_ceiling": null,
+        "index_flip_ci_over_items": {
+          "alpha": 0.05,
+          "high": 0.9236111111111112,
+          "low": 0.8194444444444444,
+          "method": "bca",
+          "n_items": 36,
+          "n_resamples": 10000,
+          "point": 0.8819444444444444,
+          "seed": 20260816
+        },
+        "index_flip_rate": 0.8819444444444444,
+        "index_flip_rate_over_items": 0.8819444444444444,
+        "index_minus_random": 0.8819444444444444,
+        "index_minus_random_ci_over_items": {
+          "alpha": 0.05,
+          "high": 0.9236111111111112,
+          "low": 0.8194444444444444,
+          "method": "bca",
+          "n_items": 36,
+          "n_resamples": 10000,
+          "point": 0.8819444444444444,
+          "seed": 20260816
+        },
+        "index_minus_random_n_items": 36,
+        "index_minus_sham": 0.875,
+        "index_minus_sham_ci_over_items": {
+          "alpha": 0.05,
+          "high": 0.9166666666666666,
+          "low": 0.8125,
+          "method": "bca",
+          "n_items": 36,
+          "n_resamples": 10000,
+          "point": 0.875,
+          "seed": 20260816
+        },
+        "index_minus_sham_n_items": 36,
+        "index_n": 144,
+        "index_n_items": 36,
+        "random_flip_rate": 0.0,
+        "sham_flip_rate": 0.006944444444444444
+      },
+      "L12|a3.0": {
+        "ceiling_note": "no content condition exists at this layer, which is the normal state of a stage-1 artifact. The ceiling requirement is NOT satisfied by its absence and no PASS may be awarded here. Merge the stage-2 artifact, or read this cell as unverdicted.",
+        "ceiling_status": "NOT MEASURED AT THIS LAYER",
+        "content_ceiling_flip_rate": null,
+        "fisher_note": "the Fisher p values above are computed over CELLS, not items. Cells within an item are dependent, so they are anticonservative and are a secondary line only. The item-level intervals are the evidence.",
+        "fisher_p_vs_random": 3.278983446175352e-66,
+        "fisher_p_vs_sham": 9.51855843656867e-61,
+        "fraction_of_content_ceiling": null,
+        "index_flip_ci_over_items": {
+          "alpha": 0.05,
+          "high": 0.9305555555555556,
+          "low": 0.8541666666666666,
+          "method": "bca",
+          "n_items": 36,
+          "n_resamples": 10000,
+          "point": 0.9027777777777778,
+          "seed": 20260816
+        },
+        "index_flip_rate": 0.9027777777777778,
+        "index_flip_rate_over_items": 0.9027777777777778,
+        "index_minus_random": 0.9027777777777778,
+        "index_minus_random_ci_over_items": {
+          "alpha": 0.05,
+          "high": 0.9305555555555556,
+          "low": 0.8541666666666666,
+          "method": "bca",
+          "n_items": 36,
+          "n_resamples": 10000,
+          "point": 0.9027777777777778,
+          "seed": 20260816
+        },
+        "index_minus_random_n_items": 36,
+        "index_minus_sham": 0.8819444444444444,
+        "index_minus_sham_ci_over_items": {
+          "alpha": 0.05,
+          "high": 0.9236111111111112,
+          "low": 0.8125,
+          "method": "bca",
+          "n_items": 36,
+          "n_resamples": 10000,
+          "point": 0.8819444444444444,
+          "seed": 20260816
+        },
+        "index_minus_sham_n_items": 36,
+        "index_n": 144,
+        "index_n_items": 36,
+        "random_flip_rate": 0.0,
+        "sham_flip_rate": 0.020833333333333332
+      },
+      "L14|a-2.0": {
+        "ceiling_note": "no content condition exists at this layer, which is the normal state of a stage-1 artifact. The ceiling requirement is NOT satisfied by its absence and no PASS may be awarded here. Merge the stage-2 artifact, or read this cell as unverdicted.",
+        "ceiling_status": "NOT MEASURED AT THIS LAYER",
+        "content_ceiling_flip_rate": null,
+        "fisher_note": "the Fisher p values above are computed over CELLS, not items. Cells within an item are dependent, so they are anticonservative and are a secondary line only. The item-level intervals are the evidence.",
+        "fisher_p_vs_random": 0.014501694207940778,
+        "fisher_p_vs_sham": 0.06652200652681729,
+        "fraction_of_content_ceiling": null,
+        "index_flip_ci_over_items": {
+          "alpha": 0.05,
+          "high": 0.09722222222222222,
+          "low": 0.013888888888888888,
+          "method": "bca",
+          "n_items": 36,
+          "n_resamples": 10000,
+          "point": 0.04861111111111111,
+          "seed": 20260816
+        },
+        "index_flip_rate": 0.04861111111111111,
+        "index_flip_rate_over_items": 0.04861111111111111,
+        "index_minus_random": 0.04861111111111111,
+        "index_minus_random_ci_over_items": {
+          "alpha": 0.05,
+          "high": 0.09722222222222222,
+          "low": 0.013888888888888888,
+          "method": "bca",
+          "n_items": 36,
+          "n_resamples": 10000,
+          "point": 0.04861111111111111,
+          "seed": 20260816
+        },
+        "index_minus_random_n_items": 36,
+        "index_minus_sham": 0.04166666666666667,
+        "index_minus_sham_ci_over_items": {
+          "alpha": 0.05,
+          "high": 0.08333333333333333,
+          "low": 0.013888888888888888,
+          "method": "bca",
+          "n_items": 36,
+          "n_resamples": 10000,
+          "point": 0.041666666666666664,
+          "seed": 20260816
+        },
+        "index_minus_sham_n_items": 36,
+        "index_n": 144,
+        "index_n_items": 36,
+        "random_flip_rate": 0.0,
+        "sham_flip_rate": 0.006944444444444444
+      },
+      "L14|a-2.5": {
+        "ceiling_note": "no content condition exists at this layer, which is the normal state of a stage-1 artifact. The ceiling requirement is NOT satisfied by its absence and no PASS may be awarded here. Merge the stage-2 artifact, or read this cell as unverdicted.",
+        "ceiling_status": "NOT MEASURED AT THIS LAYER",
+        "content_ceiling_flip_rate": null,
+        "fisher_note": "the Fisher p values above are computed over CELLS, not items. Cells within an item are dependent, so they are anticonservative and are a secondary line only. The item-level intervals are the evidence.",
+        "fisher_p_vs_random": 0.014501694207940778,
+        "fisher_p_vs_sham": 0.4662172149217532,
+        "fraction_of_content_ceiling": null,
+        "index_flip_ci_over_items": {
+          "alpha": 0.05,
+          "high": 0.09722222222222222,
+          "low": 0.013888888888888888,
+          "method": "bca",
+          "n_items": 36,
+          "n_resamples": 10000,
+          "point": 0.04861111111111111,
+          "seed": 20260816
+        },
+        "index_flip_rate": 0.04861111111111111,
+        "index_flip_rate_over_items": 0.04861111111111111,
+        "index_minus_random": 0.04861111111111111,
+        "index_minus_random_ci_over_items": {
+          "alpha": 0.05,
+          "high": 0.09722222222222222,
+          "low": 0.013888888888888888,
+          "method": "bca",
+          "n_items": 36,
+          "n_resamples": 10000,
+          "point": 0.04861111111111111,
+          "seed": 20260816
+        },
+        "index_minus_random_n_items": 36,
+        "index_minus_sham": -0.027777777777777783,
+        "index_minus_sham_ci_over_items": {
+          "alpha": 0.05,
+          "high": -0.006944444444444444,
+          "low": -0.0763888888888889,
+          "method": "bca",
+          "n_items": 36,
+          "n_resamples": 10000,
+          "point": -0.027777777777777776,
+          "seed": 20260816
+        },
+        "index_minus_sham_n_items": 36,
+        "index_n": 144,
+        "index_n_items": 36,
+        "random_flip_rate": 0.0,
+        "sham_flip_rate": 0.0763888888888889
+      },
+      "L14|a-3.0": {
+        "ceiling_note": "no content condition exists at this layer, which is the normal state of a stage-1 artifact. The ceiling requirement is NOT satisfied by its absence and no PASS may be awarded here. Merge the stage-2 artifact, or read this cell as unverdicted.",
+        "ceiling_status": "NOT MEASURED AT THIS LAYER",
+        "content_ceiling_flip_rate": null,
+        "fisher_note": "the Fisher p values above are computed over CELLS, not items. Cells within an item are dependent, so they are anticonservative and are a secondary line only. The item-level intervals are the evidence.",
+        "fisher_p_vs_random": 0.0008009463655383576,
+        "fisher_p_vs_sham": 0.12719333154800844,
+        "fraction_of_content_ceiling": null,
+        "index_flip_ci_over_items": {
+          "alpha": 0.05,
+          "high": 0.125,
+          "low": 0.034722222222222224,
+          "method": "bca",
+          "n_items": 36,
+          "n_resamples": 10000,
+          "point": 0.0763888888888889,
+          "seed": 20260816
+        },
+        "index_flip_rate": 0.0763888888888889,
+        "index_flip_rate_over_items": 0.0763888888888889,
+        "index_minus_random": 0.0763888888888889,
+        "index_minus_random_ci_over_items": {
+          "alpha": 0.05,
+          "high": 0.125,
+          "low": 0.034722222222222224,
+          "method": "bca",
+          "n_items": 36,
+          "n_resamples": 10000,
+          "point": 0.0763888888888889,
+          "seed": 20260816
+        },
+        "index_minus_random_n_items": 36,
+        "index_minus_sham": -0.0625,
+        "index_minus_sham_ci_over_items": {
+          "alpha": 0.05,
+          "high": -0.020833333333333332,
+          "low": -0.13194444444444445,
+          "method": "bca",
+          "n_items": 36,
+          "n_resamples": 10000,
+          "point": -0.0625,
+          "seed": 20260816
+        },
+        "index_minus_sham_n_items": 36,
+        "index_n": 144,
+        "index_n_items": 36,
+        "random_flip_rate": 0.0,
+        "sham_flip_rate": 0.1388888888888889
+      },
+      "L14|a2.0": {
+        "ceiling_note": "no content condition exists at this layer, which is the normal state of a stage-1 artifact. The ceiling requirement is NOT satisfied by its absence and no PASS may be awarded here. Merge the stage-2 artifact, or read this cell as unverdicted.",
+        "ceiling_status": "NOT MEASURED AT THIS LAYER",
+        "content_ceiling_flip_rate": null,
+        "fisher_note": "the Fisher p values above are computed over CELLS, not items. Cells within an item are dependent, so they are anticonservative and are a secondary line only. The item-level intervals are the evidence.",
+        "fisher_p_vs_random": 2.1092430461647966e-51,
+        "fisher_p_vs_sham": 1.9823268788727093e-49,
+        "fraction_of_content_ceiling": null,
+        "index_flip_ci_over_items": {
+          "alpha": 0.05,
+          "high": 0.8263888888888888,
+          "low": 0.7291666666666666,
+          "method": "bca",
+          "n_items": 36,
+          "n_resamples": 10000,
+          "point": 0.7847222222222222,
+          "seed": 20260816
+        },
+        "index_flip_rate": 0.7847222222222222,
+        "index_flip_rate_over_items": 0.7847222222222222,
+        "index_minus_random": 0.7847222222222222,
+        "index_minus_random_ci_over_items": {
+          "alpha": 0.05,
+          "high": 0.8263888888888888,
+          "low": 0.7291666666666666,
+          "method": "bca",
+          "n_items": 36,
+          "n_resamples": 10000,
+          "point": 0.7847222222222222,
+          "seed": 20260816
+        },
+        "index_minus_random_n_items": 36,
+        "index_minus_sham": 0.7777777777777778,
+        "index_minus_sham_ci_over_items": {
+          "alpha": 0.05,
+          "high": 0.8194444444444444,
+          "low": 0.7152777777777778,
+          "method": "bca",
+          "n_items": 36,
+          "n_resamples": 10000,
+          "point": 0.7777777777777778,
+          "seed": 20260816
+        },
+        "index_minus_sham_n_items": 36,
+        "index_n": 144,
+        "index_n_items": 36,
+        "random_flip_rate": 0.0,
+        "sham_flip_rate": 0.006944444444444444
+      },
+      "L14|a2.5": {
+        "ceiling_note": "no content condition exists at this layer, which is the normal state of a stage-1 artifact. The ceiling requirement is NOT satisfied by its absence and no PASS may be awarded here. Merge the stage-2 artifact, or read this cell as unverdicted.",
+        "ceiling_status": "NOT MEASURED AT THIS LAYER",
+        "content_ceiling_flip_rate": null,
+        "fisher_note": "the Fisher p values above are computed over CELLS, not items. Cells within an item are dependent, so they are anticonservative and are a secondary line only. The item-level intervals are the evidence.",
+        "fisher_p_vs_random": 6.279848132544188e-57,
+        "fisher_p_vs_sham": 6.5220708462280355e-55,
+        "fraction_of_content_ceiling": null,
+        "index_flip_ci_over_items": {
+          "alpha": 0.05,
+          "high": 0.8680555555555556,
+          "low": 0.7847222222222222,
+          "method": "bca",
+          "n_items": 36,
+          "n_resamples": 10000,
+          "point": 0.8333333333333334,
+          "seed": 20260816
+        },
+        "index_flip_rate": 0.8333333333333334,
+        "index_flip_rate_over_items": 0.8333333333333334,
+        "index_minus_random": 0.8333333333333334,
+        "index_minus_random_ci_over_items": {
+          "alpha": 0.05,
+          "high": 0.8680555555555556,
+          "low": 0.7847222222222222,
+          "method": "bca",
+          "n_items": 36,
+          "n_resamples": 10000,
+          "point": 0.8333333333333334,
+          "seed": 20260816
+        },
+        "index_minus_random_n_items": 36,
+        "index_minus_sham": 0.826388888888889,
+        "index_minus_sham_ci_over_items": {
+          "alpha": 0.05,
+          "high": 0.8680555555555556,
+          "low": 0.7708333333333334,
+          "method": "bca",
+          "n_items": 36,
+          "n_resamples": 10000,
+          "point": 0.8263888888888888,
+          "seed": 20260816
+        },
+        "index_minus_sham_n_items": 36,
+        "index_n": 144,
+        "index_n_items": 36,
+        "random_flip_rate": 0.0,
+        "sham_flip_rate": 0.006944444444444444
+      },
+      "L14|a3.0": {
+        "ceiling_note": "no content condition exists at this layer, which is the normal state of a stage-1 artifact. The ceiling requirement is NOT satisfied by its absence and no PASS may be awarded here. Merge the stage-2 artifact, or read this cell as unverdicted.",
+        "ceiling_status": "NOT MEASURED AT THIS LAYER",
+        "content_ceiling_flip_rate": null,
+        "fisher_note": "the Fisher p values above are computed over CELLS, not items. Cells within an item are dependent, so they are anticonservative and are a secondary line only. The item-level intervals are the evidence.",
+        "fisher_p_vs_random": 3.736373396063354e-52,
+        "fisher_p_vs_sham": 7.765034131182753e-41,
+        "fraction_of_content_ceiling": null,
+        "index_flip_ci_over_items": {
+          "alpha": 0.05,
+          "high": 0.8333333333333334,
+          "low": 0.7361111111111112,
+          "method": "bca",
+          "n_items": 36,
+          "n_resamples": 10000,
+          "point": 0.7916666666666666,
+          "seed": 20260816
+        },
+        "index_flip_rate": 0.7916666666666666,
+        "index_flip_rate_over_items": 0.7916666666666666,
+        "index_minus_random": 0.7916666666666666,
+        "index_minus_random_ci_over_items": {
+          "alpha": 0.05,
+          "high": 0.8333333333333334,
+          "low": 0.7361111111111112,
+          "method": "bca",
+          "n_items": 36,
+          "n_resamples": 10000,
+          "point": 0.7916666666666666,
+          "seed": 20260816
+        },
+        "index_minus_random_n_items": 36,
+        "index_minus_sham": 0.736111111111111,
+        "index_minus_sham_ci_over_items": {
+          "alpha": 0.05,
+          "high": 0.7847222222222222,
+          "low": 0.6597222222222222,
+          "method": "bca",
+          "n_items": 36,
+          "n_resamples": 10000,
+          "point": 0.7361111111111112,
+          "seed": 20260816
+        },
+        "index_minus_sham_n_items": 36,
+        "index_n": 144,
+        "index_n_items": 36,
+        "random_flip_rate": 0.0,
+        "sham_flip_rate": 0.05555555555555555
+      }
+    },
+    "delta_norms_by_layer": {
+      "10": 12.090934753417969,
+      "12": 13.86471939086914,
+      "14": 15.193161010742188
+    },
+    "delta_provenance": {
+      "fit_ids": [
+        "idx-0000-e7af6df6abdf",
+        "idx-0001-0e038435c5d7",
+        "idx-0002-27d0108460e9",
+        "idx-0003-ba80800cdf9d",
+        "idx-0004-f2f705ce7952",
+        "idx-0005-4d63b9311d7c",
+        "idx-0006-dffc66cbf0d2",
+        "idx-0007-42575a897bd5",
+        "idx-0008-f9938eaf0d42",
+        "idx-0009-6e40291f0f32",
+        "idx-0010-4850fba8924d",
+        "idx-0011-86a0dcb6018a",
+        "idx-0012-a699aafa9975",
+        "idx-0013-c2921033eef9",
+        "idx-0014-d3dd15dd001b",
+        "idx-0015-1975f65bfe98",
+        "idx-0016-c06d14d50bc3",
+        "idx-0017-4590737823e0",
+        "idx-0018-c49a6aa8add3",
+        "idx-0019-05ea19b088ca",
+        "idx-0020-aa610e67743c",
+        "idx-0021-d6120907fe3a",
+        "idx-0022-dbe0ed830c0b",
+        "idx-0023-92791e78101d"
+      ],
+      "layers": [
+        10,
+        12,
+        14
+      ],
+      "legend": "swapped",
+      "n_fit_cells": 48,
+      "question": "index",
+      "setdir": "out\\sets\\distinct-60",
+      "transferred_from": null
+    },
+    "human_signed": false,
+    "item_split": {
+      "estimation_items": [
+        "idx-0025-94237f125c2f",
+        "idx-0027-a9a51fb1186b",
+        "idx-0029-1417ab9576b4",
+        "idx-0031-0bba9ab4b3c6",
+        "idx-0033-149338d78de8",
+        "idx-0035-c81bf311efb8",
+        "idx-0037-6432feb2f0ff",
+        "idx-0039-238aab200d5b",
+        "idx-0041-e829ea0f7058",
+        "idx-0043-8bef0483f751",
+        "idx-0045-c24ef9743441",
+        "idx-0047-d245329d3154",
+        "idx-0049-dd4899721af6",
+        "idx-0051-47b93abe2458",
+        "idx-0053-7d831920f629",
+        "idx-0055-703b16aa6298",
+        "idx-0057-be13a5751250",
+        "idx-0059-19fa4c8ecc58"
+      ],
+      "rule": "sorted unique index-condition item ids, even positions select the cell and odd positions estimate the effect at it",
+      "selection_items": [
+        "idx-0024-e8a0e1b3dd90",
+        "idx-0026-c4c35867baff",
+        "idx-0028-249b775c2d43",
+        "idx-0030-12487fdd55c4",
+        "idx-0032-d76e426af7e7",
+        "idx-0034-5715464a7cc0",
+        "idx-0036-f9bf5c89a8ba",
+        "idx-0038-7aaf560b0c5a",
+        "idx-0040-e61507d14ec1",
+        "idx-0042-cf6c2ce397c9",
+        "idx-0044-bab012031a6a",
+        "idx-0046-8f694c828c34",
+        "idx-0048-9d021ffc1837",
+        "idx-0050-78dd4e712b96",
+        "idx-0052-ecc72a43570b",
+        "idx-0054-01f91c012e25",
+        "idx-0056-432f073464a1",
+        "idx-0058-376743ec070c"
+      ]
+    },
+    "merged_sources": [
+      "out/partB/sham-default-swapped/part_b.json"
+    ],
+    "model": {
+      "device": "cuda:0",
+      "dtype": "bfloat16",
+      "is_anchor_model": true,
+      "model_id": "Qwen/Qwen2-VL-7B-Instruct",
+      "preflight": {
+        "cuda_available": true,
+        "device_name": "[redacted for release]",
+        "executable": "[redacted for release]",
+        "torch": "2.11.0",
+        "transformers": "4.57.6",
+        "warnings": []
+      },
+      "scope_note": "Qwen2-VL-7B-Instruct. The intake method description this reimplements ran Qwen2.5-VL-3B-Instruct on MPS. Different model and different size; numbers from the two must never be merged into one table."
+    },
+    "mrope_gate": null,
+    "mrope_gate_verdict": {
+      "reason": "no mrope condition ran in these rows and no gate record exists",
+      "state": "NOT RUN"
+    },
+    "near_tie_fraction": {
+      "exact_tie_fraction": 0.0,
+      "gate": "the pre-registered 0.10 threshold is judged against near_tie_fraction, never against exact_tie_fraction",
+      "n": 7776,
+      "near_tie_fraction": 0.0,
+      "near_tie_margin": 0.125
+    },
+    "note": "Every rate here is re-derived from payload.rows by verify_numbers.py. No number in any prose may be reported unless it appears in this file.",
+    "part": "B",
+    "question": "index",
+    "split": {
+      "fit_ids": [
+        "idx-0000-e7af6df6abdf",
+        "idx-0001-0e038435c5d7",
+        "idx-0002-27d0108460e9",
+        "idx-0003-ba80800cdf9d",
+        "idx-0004-f2f705ce7952",
+        "idx-0005-4d63b9311d7c",
+        "idx-0006-dffc66cbf0d2",
+        "idx-0007-42575a897bd5",
+        "idx-0008-f9938eaf0d42",
+        "idx-0009-6e40291f0f32",
+        "idx-0010-4850fba8924d",
+        "idx-0011-86a0dcb6018a",
+        "idx-0012-a699aafa9975",
+        "idx-0013-c2921033eef9",
+        "idx-0014-d3dd15dd001b",
+        "idx-0015-1975f65bfe98",
+        "idx-0016-c06d14d50bc3",
+        "idx-0017-4590737823e0",
+        "idx-0018-c49a6aa8add3",
+        "idx-0019-05ea19b088ca",
+        "idx-0020-aa610e67743c",
+        "idx-0021-d6120907fe3a",
+        "idx-0022-dbe0ed830c0b",
+        "idx-0023-92791e78101d"
+      ],
+      "mode": "distinct",
+      "test_ids": [
+        "idx-0024-e8a0e1b3dd90",
+        "idx-0025-94237f125c2f",
+        "idx-0026-c4c35867baff",
+        "idx-0027-a9a51fb1186b",
+        "idx-0028-249b775c2d43",
+        "idx-0029-1417ab9576b4",
+        "idx-0030-12487fdd55c4",
+        "idx-0031-0bba9ab4b3c6",
+        "idx-0032-d76e426af7e7",
+        "idx-0033-149338d78de8",
+        "idx-0034-5715464a7cc0",
+        "idx-0035-c81bf311efb8",
+        "idx-0036-f9bf5c89a8ba",
+        "idx-0037-6432feb2f0ff",
+        "idx-0038-7aaf560b0c5a",
+        "idx-0039-238aab200d5b",
+        "idx-0040-e61507d14ec1",
+        "idx-0041-e829ea0f7058",
+        "idx-0042-cf6c2ce397c9",
+        "idx-0043-8bef0483f751",
+        "idx-0044-bab012031a6a",
+        "idx-0045-c24ef9743441",
+        "idx-0046-8f694c828c34",
+        "idx-0047-d245329d3154",
+        "idx-0048-9d021ffc1837",
+        "idx-0049-dd4899721af6",
+        "idx-0050-78dd4e712b96",
+        "idx-0051-47b93abe2458",
+        "idx-0052-ecc72a43570b",
+        "idx-0053-7d831920f629",
+        "idx-0054-01f91c012e25",
+        "idx-0055-703b16aa6298",
+        "idx-0056-432f073464a1",
+        "idx-0057-be13a5751250",
+        "idx-0058-376743ec070c",
+        "idx-0059-19fa4c8ecc58"
+      ]
+    },
+    "stage": 1,
+    "tables": {
+      "index": {
+        "L10|a-2.0": {
+          "denominator_rule": "a cell enters the denominator only if its clean run chose the ground-truth slot; a cell the model already got wrong cannot flip away from a correct answer",
+          "flip_rate": 0.0,
+          "n_dropped_clean_wrong": 0,
+          "n_flipped": 0,
+          "n_offered": 144,
+          "n_scored": 144
+        },
+        "L10|a-2.5": {
+          "denominator_rule": "a cell enters the denominator only if its clean run chose the ground-truth slot; a cell the model already got wrong cannot flip away from a correct answer",
+          "flip_rate": 0.0,
+          "n_dropped_clean_wrong": 0,
+          "n_flipped": 0,
+          "n_offered": 144,
+          "n_scored": 144
+        },
+        "L10|a-3.0": {
+          "denominator_rule": "a cell enters the denominator only if its clean run chose the ground-truth slot; a cell the model already got wrong cannot flip away from a correct answer",
+          "flip_rate": 0.0,
+          "n_dropped_clean_wrong": 0,
+          "n_flipped": 0,
+          "n_offered": 144,
+          "n_scored": 144
+        },
+        "L10|a2.0": {
+          "denominator_rule": "a cell enters the denominator only if its clean run chose the ground-truth slot; a cell the model already got wrong cannot flip away from a correct answer",
+          "flip_rate": 0.6666666666666666,
+          "n_dropped_clean_wrong": 0,
+          "n_flipped": 96,
+          "n_offered": 144,
+          "n_scored": 144
+        },
+        "L10|a2.5": {
+          "denominator_rule": "a cell enters the denominator only if its clean run chose the ground-truth slot; a cell the model already got wrong cannot flip away from a correct answer",
+          "flip_rate": 0.9097222222222222,
+          "n_dropped_clean_wrong": 0,
+          "n_flipped": 131,
+          "n_offered": 144,
+          "n_scored": 144
+        },
+        "L10|a3.0": {
+          "denominator_rule": "a cell enters the denominator only if its clean run chose the ground-truth slot; a cell the model already got wrong cannot flip away from a correct answer",
+          "flip_rate": 0.9097222222222222,
+          "n_dropped_clean_wrong": 0,
+          "n_flipped": 131,
+          "n_offered": 144,
+          "n_scored": 144
+        },
+        "L12|a-2.0": {
+          "denominator_rule": "a cell enters the denominator only if its clean run chose the ground-truth slot; a cell the model already got wrong cannot flip away from a correct answer",
+          "flip_rate": 0.0,
+          "n_dropped_clean_wrong": 0,
+          "n_flipped": 0,
+          "n_offered": 144,
+          "n_scored": 144
+        },
+        "L12|a-2.5": {
+          "denominator_rule": "a cell enters the denominator only if its clean run chose the ground-truth slot; a cell the model already got wrong cannot flip away from a correct answer",
+          "flip_rate": 0.013888888888888888,
+          "n_dropped_clean_wrong": 0,
+          "n_flipped": 2,
+          "n_offered": 144,
+          "n_scored": 144
+        },
+        "L12|a-3.0": {
+          "denominator_rule": "a cell enters the denominator only if its clean run chose the ground-truth slot; a cell the model already got wrong cannot flip away from a correct answer",
+          "flip_rate": 0.027777777777777776,
+          "n_dropped_clean_wrong": 0,
+          "n_flipped": 4,
+          "n_offered": 144,
+          "n_scored": 144
+        },
+        "L12|a2.0": {
+          "denominator_rule": "a cell enters the denominator only if its clean run chose the ground-truth slot; a cell the model already got wrong cannot flip away from a correct answer",
+          "flip_rate": 0.8611111111111112,
+          "n_dropped_clean_wrong": 0,
+          "n_flipped": 124,
+          "n_offered": 144,
+          "n_scored": 144
+        },
+        "L12|a2.5": {
+          "denominator_rule": "a cell enters the denominator only if its clean run chose the ground-truth slot; a cell the model already got wrong cannot flip away from a correct answer",
+          "flip_rate": 0.8819444444444444,
+          "n_dropped_clean_wrong": 0,
+          "n_flipped": 127,
+          "n_offered": 144,
+          "n_scored": 144
+        },
+        "L12|a3.0": {
+          "denominator_rule": "a cell enters the denominator only if its clean run chose the ground-truth slot; a cell the model already got wrong cannot flip away from a correct answer",
+          "flip_rate": 0.9027777777777778,
+          "n_dropped_clean_wrong": 0,
+          "n_flipped": 130,
+          "n_offered": 144,
+          "n_scored": 144
+        },
+        "L14|a-2.0": {
+          "denominator_rule": "a cell enters the denominator only if its clean run chose the ground-truth slot; a cell the model already got wrong cannot flip away from a correct answer",
+          "flip_rate": 0.04861111111111111,
+          "n_dropped_clean_wrong": 0,
+          "n_flipped": 7,
+          "n_offered": 144,
+          "n_scored": 144
+        },
+        "L14|a-2.5": {
+          "denominator_rule": "a cell enters the denominator only if its clean run chose the ground-truth slot; a cell the model already got wrong cannot flip away from a correct answer",
+          "flip_rate": 0.04861111111111111,
+          "n_dropped_clean_wrong": 0,
+          "n_flipped": 7,
+          "n_offered": 144,
+          "n_scored": 144
+        },
+        "L14|a-3.0": {
+          "denominator_rule": "a cell enters the denominator only if its clean run chose the ground-truth slot; a cell the model already got wrong cannot flip away from a correct answer",
+          "flip_rate": 0.0763888888888889,
+          "n_dropped_clean_wrong": 0,
+          "n_flipped": 11,
+          "n_offered": 144,
+          "n_scored": 144
+        },
+        "L14|a2.0": {
+          "denominator_rule": "a cell enters the denominator only if its clean run chose the ground-truth slot; a cell the model already got wrong cannot flip away from a correct answer",
+          "flip_rate": 0.7847222222222222,
+          "n_dropped_clean_wrong": 0,
+          "n_flipped": 113,
+          "n_offered": 144,
+          "n_scored": 144
+        },
+        "L14|a2.5": {
+          "denominator_rule": "a cell enters the denominator only if its clean run chose the ground-truth slot; a cell the model already got wrong cannot flip away from a correct answer",
+          "flip_rate": 0.8333333333333334,
+          "n_dropped_clean_wrong": 0,
+          "n_flipped": 120,
+          "n_offered": 144,
+          "n_scored": 144
+        },
+        "L14|a3.0": {
+          "denominator_rule": "a cell enters the denominator only if its clean run chose the ground-truth slot; a cell the model already got wrong cannot flip away from a correct answer",
+          "flip_rate": 0.7916666666666666,
+          "n_dropped_clean_wrong": 0,
+          "n_flipped": 114,
+          "n_offered": 144,
+          "n_scored": 144
+        }
+      },
+      "random": {
+        "L10|a-2.0": {
+          "denominator_rule": "a cell enters the denominator only if its clean run chose the ground-truth slot; a cell the model already got wrong cannot flip away from a correct answer",
+          "flip_rate": 0.0,
+          "n_dropped_clean_wrong": 0,
+          "n_flipped": 0,
+          "n_offered": 144,
+          "n_scored": 144
+        },
+        "L10|a-2.5": {
+          "denominator_rule": "a cell enters the denominator only if its clean run chose the ground-truth slot; a cell the model already got wrong cannot flip away from a correct answer",
+          "flip_rate": 0.0,
+          "n_dropped_clean_wrong": 0,
+          "n_flipped": 0,
+          "n_offered": 144,
+          "n_scored": 144
+        },
+        "L10|a-3.0": {
+          "denominator_rule": "a cell enters the denominator only if its clean run chose the ground-truth slot; a cell the model already got wrong cannot flip away from a correct answer",
+          "flip_rate": 0.006944444444444444,
+          "n_dropped_clean_wrong": 0,
+          "n_flipped": 1,
+          "n_offered": 144,
+          "n_scored": 144
+        },
+        "L10|a2.0": {
+          "denominator_rule": "a cell enters the denominator only if its clean run chose the ground-truth slot; a cell the model already got wrong cannot flip away from a correct answer",
+          "flip_rate": 0.0,
+          "n_dropped_clean_wrong": 0,
+          "n_flipped": 0,
+          "n_offered": 144,
+          "n_scored": 144
+        },
+        "L10|a2.5": {
+          "denominator_rule": "a cell enters the denominator only if its clean run chose the ground-truth slot; a cell the model already got wrong cannot flip away from a correct answer",
+          "flip_rate": 0.0,
+          "n_dropped_clean_wrong": 0,
+          "n_flipped": 0,
+          "n_offered": 144,
+          "n_scored": 144
+        },
+        "L10|a3.0": {
+          "denominator_rule": "a cell enters the denominator only if its clean run chose the ground-truth slot; a cell the model already got wrong cannot flip away from a correct answer",
+          "flip_rate": 0.0,
+          "n_dropped_clean_wrong": 0,
+          "n_flipped": 0,
+          "n_offered": 144,
+          "n_scored": 144
+        },
+        "L12|a-2.0": {
+          "denominator_rule": "a cell enters the denominator only if its clean run chose the ground-truth slot; a cell the model already got wrong cannot flip away from a correct answer",
+          "flip_rate": 0.0,
+          "n_dropped_clean_wrong": 0,
+          "n_flipped": 0,
+          "n_offered": 144,
+          "n_scored": 144
+        },
+        "L12|a-2.5": {
+          "denominator_rule": "a cell enters the denominator only if its clean run chose the ground-truth slot; a cell the model already got wrong cannot flip away from a correct answer",
+          "flip_rate": 0.0,
+          "n_dropped_clean_wrong": 0,
+          "n_flipped": 0,
+          "n_offered": 144,
+          "n_scored": 144
+        },
+        "L12|a-3.0": {
+          "denominator_rule": "a cell enters the denominator only if its clean run chose the ground-truth slot; a cell the model already got wrong cannot flip away from a correct answer",
+          "flip_rate": 0.0,
+          "n_dropped_clean_wrong": 0,
+          "n_flipped": 0,
+          "n_offered": 144,
+          "n_scored": 144
+        },
+        "L12|a2.0": {
+          "denominator_rule": "a cell enters the denominator only if its clean run chose the ground-truth slot; a cell the model already got wrong cannot flip away from a correct answer",
+          "flip_rate": 0.0,
+          "n_dropped_clean_wrong": 0,
+          "n_flipped": 0,
+          "n_offered": 144,
+          "n_scored": 144
+        },
+        "L12|a2.5": {
+          "denominator_rule": "a cell enters the denominator only if its clean run chose the ground-truth slot; a cell the model already got wrong cannot flip away from a correct answer",
+          "flip_rate": 0.0,
+          "n_dropped_clean_wrong": 0,
+          "n_flipped": 0,
+          "n_offered": 144,
+          "n_scored": 144
+        },
+        "L12|a3.0": {
+          "denominator_rule": "a cell enters the denominator only if its clean run chose the ground-truth slot; a cell the model already got wrong cannot flip away from a correct answer",
+          "flip_rate": 0.0,
+          "n_dropped_clean_wrong": 0,
+          "n_flipped": 0,
+          "n_offered": 144,
+          "n_scored": 144
+        },
+        "L14|a-2.0": {
+          "denominator_rule": "a cell enters the denominator only if its clean run chose the ground-truth slot; a cell the model already got wrong cannot flip away from a correct answer",
+          "flip_rate": 0.0,
+          "n_dropped_clean_wrong": 0,
+          "n_flipped": 0,
+          "n_offered": 144,
+          "n_scored": 144
+        },
+        "L14|a-2.5": {
+          "denominator_rule": "a cell enters the denominator only if its clean run chose the ground-truth slot; a cell the model already got wrong cannot flip away from a correct answer",
+          "flip_rate": 0.0,
+          "n_dropped_clean_wrong": 0,
+          "n_flipped": 0,
+          "n_offered": 144,
+          "n_scored": 144
+        },
+        "L14|a-3.0": {
+          "denominator_rule": "a cell enters the denominator only if its clean run chose the ground-truth slot; a cell the model already got wrong cannot flip away from a correct answer",
+          "flip_rate": 0.0,
+          "n_dropped_clean_wrong": 0,
+          "n_flipped": 0,
+          "n_offered": 144,
+          "n_scored": 144
+        },
+        "L14|a2.0": {
+          "denominator_rule": "a cell enters the denominator only if its clean run chose the ground-truth slot; a cell the model already got wrong cannot flip away from a correct answer",
+          "flip_rate": 0.0,
+          "n_dropped_clean_wrong": 0,
+          "n_flipped": 0,
+          "n_offered": 144,
+          "n_scored": 144
+        },
+        "L14|a2.5": {
+          "denominator_rule": "a cell enters the denominator only if its clean run chose the ground-truth slot; a cell the model already got wrong cannot flip away from a correct answer",
+          "flip_rate": 0.0,
+          "n_dropped_clean_wrong": 0,
+          "n_flipped": 0,
+          "n_offered": 144,
+          "n_scored": 144
+        },
+        "L14|a3.0": {
+          "denominator_rule": "a cell enters the denominator only if its clean run chose the ground-truth slot; a cell the model already got wrong cannot flip away from a correct answer",
+          "flip_rate": 0.0,
+          "n_dropped_clean_wrong": 0,
+          "n_flipped": 0,
+          "n_offered": 144,
+          "n_scored": 144
+        }
+      },
+      "sham": {
+        "L10|a-2.0": {
+          "denominator_rule": "a cell enters the denominator only if its clean run chose the ground-truth slot; a cell the model already got wrong cannot flip away from a correct answer",
+          "flip_rate": 0.0625,
+          "n_dropped_clean_wrong": 0,
+          "n_flipped": 9,
+          "n_offered": 144,
+          "n_scored": 144
+        },
+        "L10|a-2.5": {
+          "denominator_rule": "a cell enters the denominator only if its clean run chose the ground-truth slot; a cell the model already got wrong cannot flip away from a correct answer",
+          "flip_rate": 0.125,
+          "n_dropped_clean_wrong": 0,
+          "n_flipped": 18,
+          "n_offered": 144,
+          "n_scored": 144
+        },
+        "L10|a-3.0": {
+          "denominator_rule": "a cell enters the denominator only if its clean run chose the ground-truth slot; a cell the model already got wrong cannot flip away from a correct answer",
+          "flip_rate": 0.14583333333333334,
+          "n_dropped_clean_wrong": 0,
+          "n_flipped": 21,
+          "n_offered": 144,
+          "n_scored": 144
+        },
+        "L10|a2.0": {
+          "denominator_rule": "a cell enters the denominator only if its clean run chose the ground-truth slot; a cell the model already got wrong cannot flip away from a correct answer",
+          "flip_rate": 0.0,
+          "n_dropped_clean_wrong": 0,
+          "n_flipped": 0,
+          "n_offered": 144,
+          "n_scored": 144
+        },
+        "L10|a2.5": {
+          "denominator_rule": "a cell enters the denominator only if its clean run chose the ground-truth slot; a cell the model already got wrong cannot flip away from a correct answer",
+          "flip_rate": 0.006944444444444444,
+          "n_dropped_clean_wrong": 0,
+          "n_flipped": 1,
+          "n_offered": 144,
+          "n_scored": 144
+        },
+        "L10|a3.0": {
+          "denominator_rule": "a cell enters the denominator only if its clean run chose the ground-truth slot; a cell the model already got wrong cannot flip away from a correct answer",
+          "flip_rate": 0.013888888888888888,
+          "n_dropped_clean_wrong": 0,
+          "n_flipped": 2,
+          "n_offered": 144,
+          "n_scored": 144
+        },
+        "L12|a-2.0": {
+          "denominator_rule": "a cell enters the denominator only if its clean run chose the ground-truth slot; a cell the model already got wrong cannot flip away from a correct answer",
+          "flip_rate": 0.027777777777777776,
+          "n_dropped_clean_wrong": 0,
+          "n_flipped": 4,
+          "n_offered": 144,
+          "n_scored": 144
+        },
+        "L12|a-2.5": {
+          "denominator_rule": "a cell enters the denominator only if its clean run chose the ground-truth slot; a cell the model already got wrong cannot flip away from a correct answer",
+          "flip_rate": 0.05555555555555555,
+          "n_dropped_clean_wrong": 0,
+          "n_flipped": 8,
+          "n_offered": 144,
+          "n_scored": 144
+        },
+        "L12|a-3.0": {
+          "denominator_rule": "a cell enters the denominator only if its clean run chose the ground-truth slot; a cell the model already got wrong cannot flip away from a correct answer",
+          "flip_rate": 0.11805555555555555,
+          "n_dropped_clean_wrong": 0,
+          "n_flipped": 17,
+          "n_offered": 144,
+          "n_scored": 144
+        },
+        "L12|a2.0": {
+          "denominator_rule": "a cell enters the denominator only if its clean run chose the ground-truth slot; a cell the model already got wrong cannot flip away from a correct answer",
+          "flip_rate": 0.006944444444444444,
+          "n_dropped_clean_wrong": 0,
+          "n_flipped": 1,
+          "n_offered": 144,
+          "n_scored": 144
+        },
+        "L12|a2.5": {
+          "denominator_rule": "a cell enters the denominator only if its clean run chose the ground-truth slot; a cell the model already got wrong cannot flip away from a correct answer",
+          "flip_rate": 0.006944444444444444,
+          "n_dropped_clean_wrong": 0,
+          "n_flipped": 1,
+          "n_offered": 144,
+          "n_scored": 144
+        },
+        "L12|a3.0": {
+          "denominator_rule": "a cell enters the denominator only if its clean run chose the ground-truth slot; a cell the model already got wrong cannot flip away from a correct answer",
+          "flip_rate": 0.020833333333333332,
+          "n_dropped_clean_wrong": 0,
+          "n_flipped": 3,
+          "n_offered": 144,
+          "n_scored": 144
+        },
+        "L14|a-2.0": {
+          "denominator_rule": "a cell enters the denominator only if its clean run chose the ground-truth slot; a cell the model already got wrong cannot flip away from a correct answer",
+          "flip_rate": 0.006944444444444444,
+          "n_dropped_clean_wrong": 0,
+          "n_flipped": 1,
+          "n_offered": 144,
+          "n_scored": 144
+        },
+        "L14|a-2.5": {
+          "denominator_rule": "a cell enters the denominator only if its clean run chose the ground-truth slot; a cell the model already got wrong cannot flip away from a correct answer",
+          "flip_rate": 0.0763888888888889,
+          "n_dropped_clean_wrong": 0,
+          "n_flipped": 11,
+          "n_offered": 144,
+          "n_scored": 144
+        },
+        "L14|a-3.0": {
+          "denominator_rule": "a cell enters the denominator only if its clean run chose the ground-truth slot; a cell the model already got wrong cannot flip away from a correct answer",
+          "flip_rate": 0.1388888888888889,
+          "n_dropped_clean_wrong": 0,
+          "n_flipped": 20,
+          "n_offered": 144,
+          "n_scored": 144
+        },
+        "L14|a2.0": {
+          "denominator_rule": "a cell enters the denominator only if its clean run chose the ground-truth slot; a cell the model already got wrong cannot flip away from a correct answer",
+          "flip_rate": 0.006944444444444444,
+          "n_dropped_clean_wrong": 0,
+          "n_flipped": 1,
+          "n_offered": 144,
+          "n_scored": 144
+        },
+        "L14|a2.5": {
+          "denominator_rule": "a cell enters the denominator only if its clean run chose the ground-truth slot; a cell the model already got wrong cannot flip away from a correct answer",
+          "flip_rate": 0.006944444444444444,
+          "n_dropped_clean_wrong": 0,
+          "n_flipped": 1,
+          "n_offered": 144,
+          "n_scored": 144
+        },
+        "L14|a3.0": {
+          "denominator_rule": "a cell enters the denominator only if its clean run chose the ground-truth slot; a cell the model already got wrong cannot flip away from a correct answer",
+          "flip_rate": 0.05555555555555555,
+          "n_dropped_clean_wrong": 0,
+          "n_flipped": 8,
+          "n_offered": 144,
+          "n_scored": 144
+        }
+      }
+    },
+    "verdict_warning": "auto_verdict_hint is a HINT. Read the per-condition table by hand before writing anything. This project's script verdicts have been wrong or misleading at least once in every round."
+  },
+  "payload_hash": "fe59962ab7692f995873bed02cf3e2413baf6b295d4f01588a5e4309854fb1c0",
+  "provenance": {
+    "argv": [
+      "analyse.py",
+      "out/partB/sham-default-swapped/part_b.json",
+      "--out",
+      "out/partB/sham-default-swapped/analysis.json"
+    ],
+    "config": {
+      "source": "out/partB/sham-default-swapped/part_b.json",
+      "step": "analyse"
+    },
+    "git": {
+      "commit": "[redacted for release]",
+      "dirty": "[redacted for release]"
+    },
+    "hardware": {
+      "cuda_available": true,
+      "device_name": "[redacted for release]",
+      "executable": "[redacted for release]",
+      "platform": "[redacted for release]"
+    },
+    "libraries": {
+      "PIL": "12.3.0",
+      "numpy": "2.4.6",
+      "python": "3.11.9",
+      "torch": "2.11.0",
+      "transformers": "4.57.6"
+    },
+    "schema_version": "idxbind-artifact-1",
+    "seeds": {},
+    "written_utc": "[redacted for release]"
+  }
+}

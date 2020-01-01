@@ -1,0 +1,2903 @@
+{
+  "payload": {
+    "alphas": [
+      -3.0,
+      -2.0,
+      -1.0,
+      1.0,
+      2.0,
+      3.0
+    ],
+    "causal": null,
+    "directions_l2": {
+      "A_identity": {
+        "12": 0.8335424661636353
+      },
+      "A_identity_noimg": {
+        "12": 0.23512740433216095
+      },
+      "A_identity_shuffled": {
+        "12": 0.6219287514686584
+      },
+      "A_letter": {
+        "12": 0.14009752869606018
+      },
+      "A_slot": {
+        "12": 0.8114703893661499
+      },
+      "A_swapped": {
+        "12": 0.8132837414741516
+      },
+      "B1": {
+        "12": 0.49264851212501526
+      },
+      "B1_grey": {
+        "12": 0.2948019206523895
+      },
+      "B1_shuffled": {
+        "12": 0.37074628472328186
+      },
+      "B1_textonly": {
+        "12": 0.26996102929115295
+      },
+      "B2": {
+        "12": 0.3802027702331543
+      },
+      "C1_object": {
+        "12": 0.7441744804382324
+      },
+      "C1_object_shuffled": {
+        "12": 0.6272605061531067
+      },
+      "C2_object": {
+        "12": 0.7480478882789612
+      }
+    },
+    "elapsed_s": 13.287438869476318,
+    "eyeball": "\n========================================================================\nEYEBALL BLOCK. Read this by hand. No verdict below.\n========================================================================\n\n--- A_identity pair 0 (idx-0000-e7af6df6abdf:A:identity) ---\nprompt bytes identical between members: True\nmeta: {\"legend_id\": \"identity\", \"neg_gt_label\": \"B\", \"pos_gt_label\": \"A\", \"query_desc\": \"red square\", \"query_scene\": 0}\n\n--- B1 pair 0 (idx-0000-e7af6df6abdf:B1:identity) ---\nprompt bytes identical between members: False\nmeta: {\"colour_neg\": \"purple\", \"colour_pos\": \"red\", \"legend_id\": \"identity\", \"off_target\": false, \"order\": [0, 1]}\n\n--- B2 pair 0 (idx-0000-e7af6df6abdf:B2:identity) ---\nprompt bytes identical between members: False\nmeta: {\"colour_neg\": \"orange\", \"colour_pos\": \"green\", \"legend_id\": \"identity\", \"off_target\": true, \"order\": [0, 1]}\n\n--- C1_object pair 0 (idx-0000-e7af6df6abdf:C1:identity) ---\nprompt bytes identical between members: False\nmeta: {\"legend_id\": \"identity\", \"off_target\": false, \"order\": [0, 1], \"shape_neg\": \"diamond\", \"shape_pos\": \"square\"}\n\n--- C2_object pair 0 (idx-0000-e7af6df6abdf:C2:identity) ---\nprompt bytes identical between members: False\nmeta: {\"legend_id\": \"identity\", \"off_target\": true, \"order\": [0, 1], \"shape_neg\": \"star\", \"shape_pos\": \"hexagon\"}\n\n--- direction L2 norms by layer ---\nA_identity               L12=0.8335\nA_identity_noimg         L12=0.2351\nA_identity_shuffled      L12=0.6219\nA_letter                 L12=0.1401\nA_slot                   L12=0.8115\nA_swapped                L12=0.8133\nB1                       L12=0.4926\nB1_grey                  L12=0.2948\nB1_shuffled              L12=0.3707\nB1_textonly              L12=0.2700\nB2                       L12=0.3802\nC1_object                L12=0.7442\nC1_object_shuffled       L12=0.6273\nC2_object                L12=0.7480\n\n--- pre-registered cosines by layer ---\nC1_legend                        L12=+0.9424\nC2_grey_B1                       L12=+0.3185\nC2_noimg_A                       L12=+0.0383\nC3_textonly_B1                   L12=+0.1158\nC5_shuffle_A                     L12=-0.1423\nC5_shuffle_B1                    L12=+0.2350\nC5_shuffle_C1                    L12=-0.4401\narmA_slot_vs_letter              L12=+0.0734\narmA_vs_armB1                    L12=+0.4836\narmA_vs_armC1                    L12=+0.1569\narmB1_vs_armB2                   L12=+0.1514\narmB1_vs_armC1                   L12=+0.1294\narmC1_vs_armC2                   L12=+0.5442\n\n--- norm ratio (control direction norm / real direction norm) ---\nC1_legend                        L12=0.9757\nC2_grey_B1                       L12=0.5984\nC2_noimg_A                       L12=0.2821\nC3_textonly_B1                   L12=0.5480\nC5_shuffle_A                     L12=0.7461\nC5_shuffle_B1                    L12=0.7526\nC5_shuffle_C1                    L12=0.8429\narmA_slot_vs_letter              L12=0.1726\narmA_vs_armB1                    L12=0.5910\narmA_vs_armC1                    L12=0.8928\narmB1_vs_armB2                   L12=0.7718\narmB1_vs_armC1                   L12=1.5106\narmC1_vs_armC2                   L12=1.0052\n========================================================================",
+    "geometry": {
+      "cosines": {
+        "C1_legend": {
+          "12": 0.9423971176147461
+        },
+        "C2_grey_B1": {
+          "12": 0.31848880648612976
+        },
+        "C2_noimg_A": {
+          "12": 0.03833802789449692
+        },
+        "C3_textonly_B1": {
+          "12": 0.1158195361495018
+        },
+        "C5_shuffle_A": {
+          "12": -0.14225172996520996
+        },
+        "C5_shuffle_B1": {
+          "12": 0.23501043021678925
+        },
+        "C5_shuffle_C1": {
+          "12": -0.4401092231273651
+        },
+        "armA_slot_vs_letter": {
+          "12": 0.07336635142564774
+        },
+        "armA_vs_armB1": {
+          "12": 0.48363420367240906
+        },
+        "armA_vs_armC1": {
+          "12": 0.1569068282842636
+        },
+        "armB1_vs_armB2": {
+          "12": 0.1513940691947937
+        },
+        "armB1_vs_armC1": {
+          "12": 0.12944969534873962
+        },
+        "armC1_vs_armC2": {
+          "12": 0.5442026257514954
+        }
+      },
+      "norm_ratios": {
+        "C1_legend": {
+          "12": 0.9756956297826983
+        },
+        "C2_grey_B1": {
+          "12": 0.5984021333603057
+        },
+        "C2_noimg_A": {
+          "12": 0.2820820940465466
+        },
+        "C3_textonly_B1": {
+          "12": 0.5479789802402716
+        },
+        "C5_shuffle_A": {
+          "12": 0.7461272541170875
+        },
+        "C5_shuffle_B1": {
+          "12": 0.7525574026887565
+        },
+        "C5_shuffle_C1": {
+          "12": 0.8428944053331727
+        },
+        "armA_slot_vs_letter": {
+          "12": 0.17264650753984034
+        },
+        "armA_vs_armB1": {
+          "12": 0.5910298900455804
+        },
+        "armA_vs_armC1": {
+          "12": 0.8927853236599721
+        },
+        "armB1_vs_armB2": {
+          "12": 0.771752600232503
+        },
+        "armB1_vs_armC1": {
+          "12": 1.5105586683460632
+        },
+        "armC1_vs_armC2": {
+          "12": 1.005204972681202
+        }
+      },
+      "norms": {
+        "A_identity": {
+          "12": 0.8335424661636353
+        },
+        "A_identity_noimg": {
+          "12": 0.23512740433216095
+        },
+        "A_identity_shuffled": {
+          "12": 0.6219287514686584
+        },
+        "A_letter": {
+          "12": 0.14009752869606018
+        },
+        "A_slot": {
+          "12": 0.8114703893661499
+        },
+        "A_swapped": {
+          "12": 0.8132837414741516
+        },
+        "B1": {
+          "12": 0.49264851212501526
+        },
+        "B1_grey": {
+          "12": 0.2948019206523895
+        },
+        "B1_shuffled": {
+          "12": 0.37074628472328186
+        },
+        "B1_textonly": {
+          "12": 0.26996102929115295
+        },
+        "B2": {
+          "12": 0.3802027702331543
+        },
+        "C1_object": {
+          "12": 0.7441744804382324
+        },
+        "C1_object_shuffled": {
+          "12": 0.6272605061531067
+        },
+        "C2_object": {
+          "12": 0.7480478882789612
+        }
+      }
+    },
+    "human_signed": false,
+    "is_stub": false,
+    "layers": [
+      12
+    ],
+    "n_pairs": {
+      "A_identity": 4,
+      "A_identity_noimg": 4,
+      "A_identity_shuffled": 4,
+      "A_letter": 4,
+      "A_slot": 4,
+      "A_swapped": 4,
+      "B1": 4,
+      "B1_grey": 4,
+      "B1_shuffled": 4,
+      "B1_textonly": 4,
+      "B2": 4,
+      "C1_object": 4,
+      "C1_object_shuffled": 4,
+      "C2_object": 4
+    },
+    "pairs": {
+      "A_identity": [
+        {
+          "arm": "A",
+          "meta": {
+            "legend_id": "identity",
+            "neg_gt_label": "B",
+            "pos_gt_label": "A",
+            "query_desc": "red square",
+            "query_scene": 0
+          },
+          "neg": {
+            "gt_label": "B",
+            "labels": [
+              "A",
+              "B"
+            ],
+            "query_desc": "red square",
+            "spec": {
+              "filler_placement": "mid",
+              "filler_tokens": 0,
+              "item_id": "idx-0000-e7af6df6abdf",
+              "legend_id": "identity",
+              "order": [
+                1,
+                0
+              ],
+              "probe_absent": false,
+              "query_scene": 0,
+              "question_kind": "index"
+            }
+          },
+          "neg_prompt_sha256": "9014e6214af3a269f7b2c11ab7833ec9fec56d938677121a5f1f0257ef504540",
+          "pair_id": "idx-0000-e7af6df6abdf:A:identity",
+          "pos": {
+            "gt_label": "A",
+            "labels": [
+              "A",
+              "B"
+            ],
+            "query_desc": "red square",
+            "spec": {
+              "filler_placement": "mid",
+              "filler_tokens": 0,
+              "item_id": "idx-0000-e7af6df6abdf",
+              "legend_id": "identity",
+              "order": [
+                0,
+                1
+              ],
+              "probe_absent": false,
+              "query_scene": 0,
+              "question_kind": "index"
+            }
+          },
+          "pos_prompt_sha256": "9014e6214af3a269f7b2c11ab7833ec9fec56d938677121a5f1f0257ef504540",
+          "prompt_bytes_identical": true
+        },
+        {
+          "arm": "A",
+          "meta": {
+            "legend_id": "identity",
+            "neg_gt_label": "B",
+            "pos_gt_label": "A",
+            "query_desc": "yellow square",
+            "query_scene": 0
+          },
+          "neg": {
+            "gt_label": "B",
+            "labels": [
+              "A",
+              "B"
+            ],
+            "query_desc": "yellow square",
+            "spec": {
+              "filler_placement": "mid",
+              "filler_tokens": 0,
+              "item_id": "idx-0001-0e038435c5d7",
+              "legend_id": "identity",
+              "order": [
+                1,
+                0
+              ],
+              "probe_absent": false,
+              "query_scene": 0,
+              "question_kind": "index"
+            }
+          },
+          "neg_prompt_sha256": "d8d5de80e717583d6dcc216018a0ae649d65cac90d1dd102597226c94fd039e3",
+          "pair_id": "idx-0001-0e038435c5d7:A:identity",
+          "pos": {
+            "gt_label": "A",
+            "labels": [
+              "A",
+              "B"
+            ],
+            "query_desc": "yellow square",
+            "spec": {
+              "filler_placement": "mid",
+              "filler_tokens": 0,
+              "item_id": "idx-0001-0e038435c5d7",
+              "legend_id": "identity",
+              "order": [
+                0,
+                1
+              ],
+              "probe_absent": false,
+              "query_scene": 0,
+              "question_kind": "index"
+            }
+          },
+          "pos_prompt_sha256": "d8d5de80e717583d6dcc216018a0ae649d65cac90d1dd102597226c94fd039e3",
+          "prompt_bytes_identical": true
+        },
+        {
+          "arm": "A",
+          "meta": {
+            "legend_id": "identity",
+            "neg_gt_label": "B",
+            "pos_gt_label": "A",
+            "query_desc": "orange hexagon",
+            "query_scene": 0
+          },
+          "neg": {
+            "gt_label": "B",
+            "labels": [
+              "A",
+              "B"
+            ],
+            "query_desc": "orange hexagon",
+            "spec": {
+              "filler_placement": "mid",
+              "filler_tokens": 0,
+              "item_id": "idx-0002-27d0108460e9",
+              "legend_id": "identity",
+              "order": [
+                1,
+                0
+              ],
+              "probe_absent": false,
+              "query_scene": 0,
+              "question_kind": "index"
+            }
+          },
+          "neg_prompt_sha256": "31f115d0230fbad1c0daee548057e141d76629c6fafb96fdd87d6301abddca46",
+          "pair_id": "idx-0002-27d0108460e9:A:identity",
+          "pos": {
+            "gt_label": "A",
+            "labels": [
+              "A",
+              "B"
+            ],
+            "query_desc": "orange hexagon",
+            "spec": {
+              "filler_placement": "mid",
+              "filler_tokens": 0,
+              "item_id": "idx-0002-27d0108460e9",
+              "legend_id": "identity",
+              "order": [
+                0,
+                1
+              ],
+              "probe_absent": false,
+              "query_scene": 0,
+              "question_kind": "index"
+            }
+          },
+          "pos_prompt_sha256": "31f115d0230fbad1c0daee548057e141d76629c6fafb96fdd87d6301abddca46",
+          "prompt_bytes_identical": true
+        },
+        {
+          "arm": "A",
+          "meta": {
+            "legend_id": "identity",
+            "neg_gt_label": "B",
+            "pos_gt_label": "A",
+            "query_desc": "purple hexagon",
+            "query_scene": 0
+          },
+          "neg": {
+            "gt_label": "B",
+            "labels": [
+              "A",
+              "B"
+            ],
+            "query_desc": "purple hexagon",
+            "spec": {
+              "filler_placement": "mid",
+              "filler_tokens": 0,
+              "item_id": "idx-0003-ba80800cdf9d",
+              "legend_id": "identity",
+              "order": [
+                1,
+                0
+              ],
+              "probe_absent": false,
+              "query_scene": 0,
+              "question_kind": "index"
+            }
+          },
+          "neg_prompt_sha256": "bbdbe46eef10c0199969eb6c87371bf9688047af28cd6118c0725fab472f07f1",
+          "pair_id": "idx-0003-ba80800cdf9d:A:identity",
+          "pos": {
+            "gt_label": "A",
+            "labels": [
+              "A",
+              "B"
+            ],
+            "query_desc": "purple hexagon",
+            "spec": {
+              "filler_placement": "mid",
+              "filler_tokens": 0,
+              "item_id": "idx-0003-ba80800cdf9d",
+              "legend_id": "identity",
+              "order": [
+                0,
+                1
+              ],
+              "probe_absent": false,
+              "query_scene": 0,
+              "question_kind": "index"
+            }
+          },
+          "pos_prompt_sha256": "bbdbe46eef10c0199969eb6c87371bf9688047af28cd6118c0725fab472f07f1",
+          "prompt_bytes_identical": true
+        }
+      ],
+      "A_identity_noimg": [
+        {
+          "arm": "A",
+          "meta": {
+            "image_transform": "noise_like(seed=20260819)",
+            "legend_id": "identity",
+            "neg_gt_label": "B",
+            "pos_gt_label": "A",
+            "query_desc": "red square",
+            "query_scene": 0
+          },
+          "neg": {
+            "gt_label": "B",
+            "labels": [
+              "A",
+              "B"
+            ],
+            "query_desc": "red square",
+            "spec": {
+              "filler_placement": "mid",
+              "filler_tokens": 0,
+              "item_id": "idx-0000-e7af6df6abdf",
+              "legend_id": "identity",
+              "order": [
+                1,
+                0
+              ],
+              "probe_absent": false,
+              "query_scene": 0,
+              "question_kind": "index"
+            }
+          },
+          "neg_prompt_sha256": "9014e6214af3a269f7b2c11ab7833ec9fec56d938677121a5f1f0257ef504540",
+          "pair_id": "idx-0000-e7af6df6abdf:A:identity:imgtransform",
+          "pos": {
+            "gt_label": "A",
+            "labels": [
+              "A",
+              "B"
+            ],
+            "query_desc": "red square",
+            "spec": {
+              "filler_placement": "mid",
+              "filler_tokens": 0,
+              "item_id": "idx-0000-e7af6df6abdf",
+              "legend_id": "identity",
+              "order": [
+                0,
+                1
+              ],
+              "probe_absent": false,
+              "query_scene": 0,
+              "question_kind": "index"
+            }
+          },
+          "pos_prompt_sha256": "9014e6214af3a269f7b2c11ab7833ec9fec56d938677121a5f1f0257ef504540",
+          "prompt_bytes_identical": true
+        },
+        {
+          "arm": "A",
+          "meta": {
+            "image_transform": "noise_like(seed=20260819)",
+            "legend_id": "identity",
+            "neg_gt_label": "B",
+            "pos_gt_label": "A",
+            "query_desc": "yellow square",
+            "query_scene": 0
+          },
+          "neg": {
+            "gt_label": "B",
+            "labels": [
+              "A",
+              "B"
+            ],
+            "query_desc": "yellow square",
+            "spec": {
+              "filler_placement": "mid",
+              "filler_tokens": 0,
+              "item_id": "idx-0001-0e038435c5d7",
+              "legend_id": "identity",
+              "order": [
+                1,
+                0
+              ],
+              "probe_absent": false,
+              "query_scene": 0,
+              "question_kind": "index"
+            }
+          },
+          "neg_prompt_sha256": "d8d5de80e717583d6dcc216018a0ae649d65cac90d1dd102597226c94fd039e3",
+          "pair_id": "idx-0001-0e038435c5d7:A:identity:imgtransform",
+          "pos": {
+            "gt_label": "A",
+            "labels": [
+              "A",
+              "B"
+            ],
+            "query_desc": "yellow square",
+            "spec": {
+              "filler_placement": "mid",
+              "filler_tokens": 0,
+              "item_id": "idx-0001-0e038435c5d7",
+              "legend_id": "identity",
+              "order": [
+                0,
+                1
+              ],
+              "probe_absent": false,
+              "query_scene": 0,
+              "question_kind": "index"
+            }
+          },
+          "pos_prompt_sha256": "d8d5de80e717583d6dcc216018a0ae649d65cac90d1dd102597226c94fd039e3",
+          "prompt_bytes_identical": true
+        },
+        {
+          "arm": "A",
+          "meta": {
+            "image_transform": "noise_like(seed=20260819)",
+            "legend_id": "identity",
+            "neg_gt_label": "B",
+            "pos_gt_label": "A",
+            "query_desc": "orange hexagon",
+            "query_scene": 0
+          },
+          "neg": {
+            "gt_label": "B",
+            "labels": [
+              "A",
+              "B"
+            ],
+            "query_desc": "orange hexagon",
+            "spec": {
+              "filler_placement": "mid",
+              "filler_tokens": 0,
+              "item_id": "idx-0002-27d0108460e9",
+              "legend_id": "identity",
+              "order": [
+                1,
+                0
+              ],
+              "probe_absent": false,
+              "query_scene": 0,
+              "question_kind": "index"
+            }
+          },
+          "neg_prompt_sha256": "31f115d0230fbad1c0daee548057e141d76629c6fafb96fdd87d6301abddca46",
+          "pair_id": "idx-0002-27d0108460e9:A:identity:imgtransform",
+          "pos": {
+            "gt_label": "A",
+            "labels": [
+              "A",
+              "B"
+            ],
+            "query_desc": "orange hexagon",
+            "spec": {
+              "filler_placement": "mid",
+              "filler_tokens": 0,
+              "item_id": "idx-0002-27d0108460e9",
+              "legend_id": "identity",
+              "order": [
+                0,
+                1
+              ],
+              "probe_absent": false,
+              "query_scene": 0,
+              "question_kind": "index"
+            }
+          },
+          "pos_prompt_sha256": "31f115d0230fbad1c0daee548057e141d76629c6fafb96fdd87d6301abddca46",
+          "prompt_bytes_identical": true
+        },
+        {
+          "arm": "A",
+          "meta": {
+            "image_transform": "noise_like(seed=20260819)",
+            "legend_id": "identity",
+            "neg_gt_label": "B",
+            "pos_gt_label": "A",
+            "query_desc": "purple hexagon",
+            "query_scene": 0
+          },
+          "neg": {
+            "gt_label": "B",
+            "labels": [
+              "A",
+              "B"
+            ],
+            "query_desc": "purple hexagon",
+            "spec": {
+              "filler_placement": "mid",
+              "filler_tokens": 0,
+              "item_id": "idx-0003-ba80800cdf9d",
+              "legend_id": "identity",
+              "order": [
+                1,
+                0
+              ],
+              "probe_absent": false,
+              "query_scene": 0,
+              "question_kind": "index"
+            }
+          },
+          "neg_prompt_sha256": "bbdbe46eef10c0199969eb6c87371bf9688047af28cd6118c0725fab472f07f1",
+          "pair_id": "idx-0003-ba80800cdf9d:A:identity:imgtransform",
+          "pos": {
+            "gt_label": "A",
+            "labels": [
+              "A",
+              "B"
+            ],
+            "query_desc": "purple hexagon",
+            "spec": {
+              "filler_placement": "mid",
+              "filler_tokens": 0,
+              "item_id": "idx-0003-ba80800cdf9d",
+              "legend_id": "identity",
+              "order": [
+                0,
+                1
+              ],
+              "probe_absent": false,
+              "query_scene": 0,
+              "question_kind": "index"
+            }
+          },
+          "pos_prompt_sha256": "bbdbe46eef10c0199969eb6c87371bf9688047af28cd6118c0725fab472f07f1",
+          "prompt_bytes_identical": true
+        }
+      ],
+      "A_identity_shuffled": [
+        {
+          "arm": "A",
+          "meta": {
+            "legend_id": "identity",
+            "neg_gt_label": "B",
+            "pos_gt_label": "A",
+            "query_desc": "red square",
+            "query_scene": 0,
+            "shuffled": true,
+            "swapped": true
+          },
+          "neg": {
+            "gt_label": "A",
+            "labels": [
+              "A",
+              "B"
+            ],
+            "query_desc": "red square",
+            "spec": {
+              "filler_placement": "mid",
+              "filler_tokens": 0,
+              "item_id": "idx-0000-e7af6df6abdf",
+              "legend_id": "identity",
+              "order": [
+                0,
+                1
+              ],
+              "probe_absent": false,
+              "query_scene": 0,
+              "question_kind": "index"
+            }
+          },
+          "neg_prompt_sha256": "9014e6214af3a269f7b2c11ab7833ec9fec56d938677121a5f1f0257ef504540",
+          "pair_id": "idx-0000-e7af6df6abdf:A:identity:shuffled",
+          "pos": {
+            "gt_label": "B",
+            "labels": [
+              "A",
+              "B"
+            ],
+            "query_desc": "red square",
+            "spec": {
+              "filler_placement": "mid",
+              "filler_tokens": 0,
+              "item_id": "idx-0000-e7af6df6abdf",
+              "legend_id": "identity",
+              "order": [
+                1,
+                0
+              ],
+              "probe_absent": false,
+              "query_scene": 0,
+              "question_kind": "index"
+            }
+          },
+          "pos_prompt_sha256": "9014e6214af3a269f7b2c11ab7833ec9fec56d938677121a5f1f0257ef504540",
+          "prompt_bytes_identical": true
+        },
+        {
+          "arm": "A",
+          "meta": {
+            "legend_id": "identity",
+            "neg_gt_label": "B",
+            "pos_gt_label": "A",
+            "query_desc": "yellow square",
+            "query_scene": 0,
+            "shuffled": true,
+            "swapped": false
+          },
+          "neg": {
+            "gt_label": "B",
+            "labels": [
+              "A",
+              "B"
+            ],
+            "query_desc": "yellow square",
+            "spec": {
+              "filler_placement": "mid",
+              "filler_tokens": 0,
+              "item_id": "idx-0001-0e038435c5d7",
+              "legend_id": "identity",
+              "order": [
+                1,
+                0
+              ],
+              "probe_absent": false,
+              "query_scene": 0,
+              "question_kind": "index"
+            }
+          },
+          "neg_prompt_sha256": "d8d5de80e717583d6dcc216018a0ae649d65cac90d1dd102597226c94fd039e3",
+          "pair_id": "idx-0001-0e038435c5d7:A:identity:shuffled",
+          "pos": {
+            "gt_label": "A",
+            "labels": [
+              "A",
+              "B"
+            ],
+            "query_desc": "yellow square",
+            "spec": {
+              "filler_placement": "mid",
+              "filler_tokens": 0,
+              "item_id": "idx-0001-0e038435c5d7",
+              "legend_id": "identity",
+              "order": [
+                0,
+                1
+              ],
+              "probe_absent": false,
+              "query_scene": 0,
+              "question_kind": "index"
+            }
+          },
+          "pos_prompt_sha256": "d8d5de80e717583d6dcc216018a0ae649d65cac90d1dd102597226c94fd039e3",
+          "prompt_bytes_identical": true
+        },
+        {
+          "arm": "A",
+          "meta": {
+            "legend_id": "identity",
+            "neg_gt_label": "B",
+            "pos_gt_label": "A",
+            "query_desc": "orange hexagon",
+            "query_scene": 0,
+            "shuffled": true,
+            "swapped": true
+          },
+          "neg": {
+            "gt_label": "A",
+            "labels": [
+              "A",
+              "B"
+            ],
+            "query_desc": "orange hexagon",
+            "spec": {
+              "filler_placement": "mid",
+              "filler_tokens": 0,
+              "item_id": "idx-0002-27d0108460e9",
+              "legend_id": "identity",
+              "order": [
+                0,
+                1
+              ],
+              "probe_absent": false,
+              "query_scene": 0,
+              "question_kind": "index"
+            }
+          },
+          "neg_prompt_sha256": "31f115d0230fbad1c0daee548057e141d76629c6fafb96fdd87d6301abddca46",
+          "pair_id": "idx-0002-27d0108460e9:A:identity:shuffled",
+          "pos": {
+            "gt_label": "B",
+            "labels": [
+              "A",
+              "B"
+            ],
+            "query_desc": "orange hexagon",
+            "spec": {
+              "filler_placement": "mid",
+              "filler_tokens": 0,
+              "item_id": "idx-0002-27d0108460e9",
+              "legend_id": "identity",
+              "order": [
+                1,
+                0
+              ],
+              "probe_absent": false,
+              "query_scene": 0,
+              "question_kind": "index"
+            }
+          },
+          "pos_prompt_sha256": "31f115d0230fbad1c0daee548057e141d76629c6fafb96fdd87d6301abddca46",
+          "prompt_bytes_identical": true
+        },
+        {
+          "arm": "A",
+          "meta": {
+            "legend_id": "identity",
+            "neg_gt_label": "B",
+            "pos_gt_label": "A",
+            "query_desc": "purple hexagon",
+            "query_scene": 0,
+            "shuffled": true,
+            "swapped": false
+          },
+          "neg": {
+            "gt_label": "B",
+            "labels": [
+              "A",
+              "B"
+            ],
+            "query_desc": "purple hexagon",
+            "spec": {
+              "filler_placement": "mid",
+              "filler_tokens": 0,
+              "item_id": "idx-0003-ba80800cdf9d",
+              "legend_id": "identity",
+              "order": [
+                1,
+                0
+              ],
+              "probe_absent": false,
+              "query_scene": 0,
+              "question_kind": "index"
+            }
+          },
+          "neg_prompt_sha256": "bbdbe46eef10c0199969eb6c87371bf9688047af28cd6118c0725fab472f07f1",
+          "pair_id": "idx-0003-ba80800cdf9d:A:identity:shuffled",
+          "pos": {
+            "gt_label": "A",
+            "labels": [
+              "A",
+              "B"
+            ],
+            "query_desc": "purple hexagon",
+            "spec": {
+              "filler_placement": "mid",
+              "filler_tokens": 0,
+              "item_id": "idx-0003-ba80800cdf9d",
+              "legend_id": "identity",
+              "order": [
+                0,
+                1
+              ],
+              "probe_absent": false,
+              "query_scene": 0,
+              "question_kind": "index"
+            }
+          },
+          "pos_prompt_sha256": "bbdbe46eef10c0199969eb6c87371bf9688047af28cd6118c0725fab472f07f1",
+          "prompt_bytes_identical": true
+        }
+      ],
+      "A_swapped": [
+        {
+          "arm": "A",
+          "meta": {
+            "legend_id": "swapped",
+            "neg_gt_label": "A",
+            "pos_gt_label": "B",
+            "query_desc": "red square",
+            "query_scene": 0
+          },
+          "neg": {
+            "gt_label": "A",
+            "labels": [
+              "A",
+              "B"
+            ],
+            "query_desc": "red square",
+            "spec": {
+              "filler_placement": "mid",
+              "filler_tokens": 0,
+              "item_id": "idx-0000-e7af6df6abdf",
+              "legend_id": "swapped",
+              "order": [
+                1,
+                0
+              ],
+              "probe_absent": false,
+              "query_scene": 0,
+              "question_kind": "index"
+            }
+          },
+          "neg_prompt_sha256": "c9f8a88e52ccc243101e9e2f7b69a7a2eaaab2efacd805f1d34ee805df4a4409",
+          "pair_id": "idx-0000-e7af6df6abdf:A:swapped",
+          "pos": {
+            "gt_label": "B",
+            "labels": [
+              "A",
+              "B"
+            ],
+            "query_desc": "red square",
+            "spec": {
+              "filler_placement": "mid",
+              "filler_tokens": 0,
+              "item_id": "idx-0000-e7af6df6abdf",
+              "legend_id": "swapped",
+              "order": [
+                0,
+                1
+              ],
+              "probe_absent": false,
+              "query_scene": 0,
+              "question_kind": "index"
+            }
+          },
+          "pos_prompt_sha256": "c9f8a88e52ccc243101e9e2f7b69a7a2eaaab2efacd805f1d34ee805df4a4409",
+          "prompt_bytes_identical": true
+        },
+        {
+          "arm": "A",
+          "meta": {
+            "legend_id": "swapped",
+            "neg_gt_label": "A",
+            "pos_gt_label": "B",
+            "query_desc": "yellow square",
+            "query_scene": 0
+          },
+          "neg": {
+            "gt_label": "A",
+            "labels": [
+              "A",
+              "B"
+            ],
+            "query_desc": "yellow square",
+            "spec": {
+              "filler_placement": "mid",
+              "filler_tokens": 0,
+              "item_id": "idx-0001-0e038435c5d7",
+              "legend_id": "swapped",
+              "order": [
+                1,
+                0
+              ],
+              "probe_absent": false,
+              "query_scene": 0,
+              "question_kind": "index"
+            }
+          },
+          "neg_prompt_sha256": "c2b6057942ad59c1159bf783671c2acf4f7b6e7dec3daeba433849b16f898ff4",
+          "pair_id": "idx-0001-0e038435c5d7:A:swapped",
+          "pos": {
+            "gt_label": "B",
+            "labels": [
+              "A",
+              "B"
+            ],
+            "query_desc": "yellow square",
+            "spec": {
+              "filler_placement": "mid",
+              "filler_tokens": 0,
+              "item_id": "idx-0001-0e038435c5d7",
+              "legend_id": "swapped",
+              "order": [
+                0,
+                1
+              ],
+              "probe_absent": false,
+              "query_scene": 0,
+              "question_kind": "index"
+            }
+          },
+          "pos_prompt_sha256": "c2b6057942ad59c1159bf783671c2acf4f7b6e7dec3daeba433849b16f898ff4",
+          "prompt_bytes_identical": true
+        },
+        {
+          "arm": "A",
+          "meta": {
+            "legend_id": "swapped",
+            "neg_gt_label": "A",
+            "pos_gt_label": "B",
+            "query_desc": "orange hexagon",
+            "query_scene": 0
+          },
+          "neg": {
+            "gt_label": "A",
+            "labels": [
+              "A",
+              "B"
+            ],
+            "query_desc": "orange hexagon",
+            "spec": {
+              "filler_placement": "mid",
+              "filler_tokens": 0,
+              "item_id": "idx-0002-27d0108460e9",
+              "legend_id": "swapped",
+              "order": [
+                1,
+                0
+              ],
+              "probe_absent": false,
+              "query_scene": 0,
+              "question_kind": "index"
+            }
+          },
+          "neg_prompt_sha256": "9e0c81547e1ad1b8627cf9065f6efa883d8c631253f2a3469bf8cd08e13d092a",
+          "pair_id": "idx-0002-27d0108460e9:A:swapped",
+          "pos": {
+            "gt_label": "B",
+            "labels": [
+              "A",
+              "B"
+            ],
+            "query_desc": "orange hexagon",
+            "spec": {
+              "filler_placement": "mid",
+              "filler_tokens": 0,
+              "item_id": "idx-0002-27d0108460e9",
+              "legend_id": "swapped",
+              "order": [
+                0,
+                1
+              ],
+              "probe_absent": false,
+              "query_scene": 0,
+              "question_kind": "index"
+            }
+          },
+          "pos_prompt_sha256": "9e0c81547e1ad1b8627cf9065f6efa883d8c631253f2a3469bf8cd08e13d092a",
+          "prompt_bytes_identical": true
+        },
+        {
+          "arm": "A",
+          "meta": {
+            "legend_id": "swapped",
+            "neg_gt_label": "A",
+            "pos_gt_label": "B",
+            "query_desc": "purple hexagon",
+            "query_scene": 0
+          },
+          "neg": {
+            "gt_label": "A",
+            "labels": [
+              "A",
+              "B"
+            ],
+            "query_desc": "purple hexagon",
+            "spec": {
+              "filler_placement": "mid",
+              "filler_tokens": 0,
+              "item_id": "idx-0003-ba80800cdf9d",
+              "legend_id": "swapped",
+              "order": [
+                1,
+                0
+              ],
+              "probe_absent": false,
+              "query_scene": 0,
+              "question_kind": "index"
+            }
+          },
+          "neg_prompt_sha256": "d504a449f82afa334cba7efc0ed2cc11fe5b18dd7da7272a08fb37a47c946239",
+          "pair_id": "idx-0003-ba80800cdf9d:A:swapped",
+          "pos": {
+            "gt_label": "B",
+            "labels": [
+              "A",
+              "B"
+            ],
+            "query_desc": "purple hexagon",
+            "spec": {
+              "filler_placement": "mid",
+              "filler_tokens": 0,
+              "item_id": "idx-0003-ba80800cdf9d",
+              "legend_id": "swapped",
+              "order": [
+                0,
+                1
+              ],
+              "probe_absent": false,
+              "query_scene": 0,
+              "question_kind": "index"
+            }
+          },
+          "pos_prompt_sha256": "d504a449f82afa334cba7efc0ed2cc11fe5b18dd7da7272a08fb37a47c946239",
+          "prompt_bytes_identical": true
+        }
+      ],
+      "B1": [
+        {
+          "arm": "B1",
+          "meta": {
+            "colour_neg": "purple",
+            "colour_pos": "red",
+            "legend_id": "identity",
+            "off_target": false,
+            "order": [
+              0,
+              1
+            ]
+          },
+          "neg": {
+            "gt_label": null,
+            "labels": [
+              "A",
+              "B"
+            ],
+            "query_desc": "purple shape",
+            "spec": {
+              "filler_placement": "mid",
+              "filler_tokens": 0,
+              "item_id": "idx-0000-e7af6df6abdf",
+              "legend_id": "identity",
+              "order": [
+                0,
+                1
+              ],
+              "probe_absent": false,
+              "query_scene": 0,
+              "question_kind": "index"
+            }
+          },
+          "neg_prompt_sha256": "6a7c56ee979815ddf0d0ef519104de1d112d22542dbc19af7b330ed14ee244b8",
+          "pair_id": "idx-0000-e7af6df6abdf:B1:identity",
+          "pos": {
+            "gt_label": null,
+            "labels": [
+              "A",
+              "B"
+            ],
+            "query_desc": "red shape",
+            "spec": {
+              "filler_placement": "mid",
+              "filler_tokens": 0,
+              "item_id": "idx-0000-e7af6df6abdf",
+              "legend_id": "identity",
+              "order": [
+                0,
+                1
+              ],
+              "probe_absent": false,
+              "query_scene": 0,
+              "question_kind": "index"
+            }
+          },
+          "pos_prompt_sha256": "16b7a28576bbae46413d65ab934e994849bfcff04884eed767048d1e67c74aed",
+          "prompt_bytes_identical": false
+        },
+        {
+          "arm": "B1",
+          "meta": {
+            "colour_neg": "blue",
+            "colour_pos": "yellow",
+            "legend_id": "identity",
+            "off_target": false,
+            "order": [
+              0,
+              1
+            ]
+          },
+          "neg": {
+            "gt_label": null,
+            "labels": [
+              "A",
+              "B"
+            ],
+            "query_desc": "blue shape",
+            "spec": {
+              "filler_placement": "mid",
+              "filler_tokens": 0,
+              "item_id": "idx-0001-0e038435c5d7",
+              "legend_id": "identity",
+              "order": [
+                0,
+                1
+              ],
+              "probe_absent": false,
+              "query_scene": 0,
+              "question_kind": "index"
+            }
+          },
+          "neg_prompt_sha256": "9f860d35653c2773b58479e5274c88164228b3d7d13b1dc9e7494768a690b0b2",
+          "pair_id": "idx-0001-0e038435c5d7:B1:identity",
+          "pos": {
+            "gt_label": null,
+            "labels": [
+              "A",
+              "B"
+            ],
+            "query_desc": "yellow shape",
+            "spec": {
+              "filler_placement": "mid",
+              "filler_tokens": 0,
+              "item_id": "idx-0001-0e038435c5d7",
+              "legend_id": "identity",
+              "order": [
+                0,
+                1
+              ],
+              "probe_absent": false,
+              "query_scene": 0,
+              "question_kind": "index"
+            }
+          },
+          "pos_prompt_sha256": "ebc441a52f010df215fa399235f33229ff8780d024decae2b1f5dd45186f0aa5",
+          "prompt_bytes_identical": false
+        },
+        {
+          "arm": "B1",
+          "meta": {
+            "colour_neg": "blue",
+            "colour_pos": "orange",
+            "legend_id": "identity",
+            "off_target": false,
+            "order": [
+              0,
+              1
+            ]
+          },
+          "neg": {
+            "gt_label": null,
+            "labels": [
+              "A",
+              "B"
+            ],
+            "query_desc": "blue shape",
+            "spec": {
+              "filler_placement": "mid",
+              "filler_tokens": 0,
+              "item_id": "idx-0002-27d0108460e9",
+              "legend_id": "identity",
+              "order": [
+                0,
+                1
+              ],
+              "probe_absent": false,
+              "query_scene": 0,
+              "question_kind": "index"
+            }
+          },
+          "neg_prompt_sha256": "9f860d35653c2773b58479e5274c88164228b3d7d13b1dc9e7494768a690b0b2",
+          "pair_id": "idx-0002-27d0108460e9:B1:identity",
+          "pos": {
+            "gt_label": null,
+            "labels": [
+              "A",
+              "B"
+            ],
+            "query_desc": "orange shape",
+            "spec": {
+              "filler_placement": "mid",
+              "filler_tokens": 0,
+              "item_id": "idx-0002-27d0108460e9",
+              "legend_id": "identity",
+              "order": [
+                0,
+                1
+              ],
+              "probe_absent": false,
+              "query_scene": 0,
+              "question_kind": "index"
+            }
+          },
+          "pos_prompt_sha256": "7772e7f2dc4676c1fda57e55a1b131b288fa3efa97274064f46b2dcac7608a7e",
+          "prompt_bytes_identical": false
+        },
+        {
+          "arm": "B1",
+          "meta": {
+            "colour_neg": "yellow",
+            "colour_pos": "purple",
+            "legend_id": "identity",
+            "off_target": false,
+            "order": [
+              0,
+              1
+            ]
+          },
+          "neg": {
+            "gt_label": null,
+            "labels": [
+              "A",
+              "B"
+            ],
+            "query_desc": "yellow shape",
+            "spec": {
+              "filler_placement": "mid",
+              "filler_tokens": 0,
+              "item_id": "idx-0003-ba80800cdf9d",
+              "legend_id": "identity",
+              "order": [
+                0,
+                1
+              ],
+              "probe_absent": false,
+              "query_scene": 0,
+              "question_kind": "index"
+            }
+          },
+          "neg_prompt_sha256": "ebc441a52f010df215fa399235f33229ff8780d024decae2b1f5dd45186f0aa5",
+          "pair_id": "idx-0003-ba80800cdf9d:B1:identity",
+          "pos": {
+            "gt_label": null,
+            "labels": [
+              "A",
+              "B"
+            ],
+            "query_desc": "purple shape",
+            "spec": {
+              "filler_placement": "mid",
+              "filler_tokens": 0,
+              "item_id": "idx-0003-ba80800cdf9d",
+              "legend_id": "identity",
+              "order": [
+                0,
+                1
+              ],
+              "probe_absent": false,
+              "query_scene": 0,
+              "question_kind": "index"
+            }
+          },
+          "pos_prompt_sha256": "6a7c56ee979815ddf0d0ef519104de1d112d22542dbc19af7b330ed14ee244b8",
+          "prompt_bytes_identical": false
+        }
+      ],
+      "B1_grey": [
+        {
+          "arm": "B1",
+          "meta": {
+            "colour_neg": "purple",
+            "colour_pos": "red",
+            "image_transform": "grey_like",
+            "legend_id": "identity",
+            "off_target": false,
+            "order": [
+              0,
+              1
+            ]
+          },
+          "neg": {
+            "gt_label": null,
+            "labels": [
+              "A",
+              "B"
+            ],
+            "query_desc": "purple shape",
+            "spec": {
+              "filler_placement": "mid",
+              "filler_tokens": 0,
+              "item_id": "idx-0000-e7af6df6abdf",
+              "legend_id": "identity",
+              "order": [
+                0,
+                1
+              ],
+              "probe_absent": false,
+              "query_scene": 0,
+              "question_kind": "index"
+            }
+          },
+          "neg_prompt_sha256": "6a7c56ee979815ddf0d0ef519104de1d112d22542dbc19af7b330ed14ee244b8",
+          "pair_id": "idx-0000-e7af6df6abdf:B1:identity:imgtransform",
+          "pos": {
+            "gt_label": null,
+            "labels": [
+              "A",
+              "B"
+            ],
+            "query_desc": "red shape",
+            "spec": {
+              "filler_placement": "mid",
+              "filler_tokens": 0,
+              "item_id": "idx-0000-e7af6df6abdf",
+              "legend_id": "identity",
+              "order": [
+                0,
+                1
+              ],
+              "probe_absent": false,
+              "query_scene": 0,
+              "question_kind": "index"
+            }
+          },
+          "pos_prompt_sha256": "16b7a28576bbae46413d65ab934e994849bfcff04884eed767048d1e67c74aed",
+          "prompt_bytes_identical": false
+        },
+        {
+          "arm": "B1",
+          "meta": {
+            "colour_neg": "blue",
+            "colour_pos": "yellow",
+            "image_transform": "grey_like",
+            "legend_id": "identity",
+            "off_target": false,
+            "order": [
+              0,
+              1
+            ]
+          },
+          "neg": {
+            "gt_label": null,
+            "labels": [
+              "A",
+              "B"
+            ],
+            "query_desc": "blue shape",
+            "spec": {
+              "filler_placement": "mid",
+              "filler_tokens": 0,
+              "item_id": "idx-0001-0e038435c5d7",
+              "legend_id": "identity",
+              "order": [
+                0,
+                1
+              ],
+              "probe_absent": false,
+              "query_scene": 0,
+              "question_kind": "index"
+            }
+          },
+          "neg_prompt_sha256": "9f860d35653c2773b58479e5274c88164228b3d7d13b1dc9e7494768a690b0b2",
+          "pair_id": "idx-0001-0e038435c5d7:B1:identity:imgtransform",
+          "pos": {
+            "gt_label": null,
+            "labels": [
+              "A",
+              "B"
+            ],
+            "query_desc": "yellow shape",
+            "spec": {
+              "filler_placement": "mid",
+              "filler_tokens": 0,
+              "item_id": "idx-0001-0e038435c5d7",
+              "legend_id": "identity",
+              "order": [
+                0,
+                1
+              ],
+              "probe_absent": false,
+              "query_scene": 0,
+              "question_kind": "index"
+            }
+          },
+          "pos_prompt_sha256": "ebc441a52f010df215fa399235f33229ff8780d024decae2b1f5dd45186f0aa5",
+          "prompt_bytes_identical": false
+        },
+        {
+          "arm": "B1",
+          "meta": {
+            "colour_neg": "blue",
+            "colour_pos": "orange",
+            "image_transform": "grey_like",
+            "legend_id": "identity",
+            "off_target": false,
+            "order": [
+              0,
+              1
+            ]
+          },
+          "neg": {
+            "gt_label": null,
+            "labels": [
+              "A",
+              "B"
+            ],
+            "query_desc": "blue shape",
+            "spec": {
+              "filler_placement": "mid",
+              "filler_tokens": 0,
+              "item_id": "idx-0002-27d0108460e9",
+              "legend_id": "identity",
+              "order": [
+                0,
+                1
+              ],
+              "probe_absent": false,
+              "query_scene": 0,
+              "question_kind": "index"
+            }
+          },
+          "neg_prompt_sha256": "9f860d35653c2773b58479e5274c88164228b3d7d13b1dc9e7494768a690b0b2",
+          "pair_id": "idx-0002-27d0108460e9:B1:identity:imgtransform",
+          "pos": {
+            "gt_label": null,
+            "labels": [
+              "A",
+              "B"
+            ],
+            "query_desc": "orange shape",
+            "spec": {
+              "filler_placement": "mid",
+              "filler_tokens": 0,
+              "item_id": "idx-0002-27d0108460e9",
+              "legend_id": "identity",
+              "order": [
+                0,
+                1
+              ],
+              "probe_absent": false,
+              "query_scene": 0,
+              "question_kind": "index"
+            }
+          },
+          "pos_prompt_sha256": "7772e7f2dc4676c1fda57e55a1b131b288fa3efa97274064f46b2dcac7608a7e",
+          "prompt_bytes_identical": false
+        },
+        {
+          "arm": "B1",
+          "meta": {
+            "colour_neg": "yellow",
+            "colour_pos": "purple",
+            "image_transform": "grey_like",
+            "legend_id": "identity",
+            "off_target": false,
+            "order": [
+              0,
+              1
+            ]
+          },
+          "neg": {
+            "gt_label": null,
+            "labels": [
+              "A",
+              "B"
+            ],
+            "query_desc": "yellow shape",
+            "spec": {
+              "filler_placement": "mid",
+              "filler_tokens": 0,
+              "item_id": "idx-0003-ba80800cdf9d",
+              "legend_id": "identity",
+              "order": [
+                0,
+                1
+              ],
+              "probe_absent": false,
+              "query_scene": 0,
+              "question_kind": "index"
+            }
+          },
+          "neg_prompt_sha256": "ebc441a52f010df215fa399235f33229ff8780d024decae2b1f5dd45186f0aa5",
+          "pair_id": "idx-0003-ba80800cdf9d:B1:identity:imgtransform",
+          "pos": {
+            "gt_label": null,
+            "labels": [
+              "A",
+              "B"
+            ],
+            "query_desc": "purple shape",
+            "spec": {
+              "filler_placement": "mid",
+              "filler_tokens": 0,
+              "item_id": "idx-0003-ba80800cdf9d",
+              "legend_id": "identity",
+              "order": [
+                0,
+                1
+              ],
+              "probe_absent": false,
+              "query_scene": 0,
+              "question_kind": "index"
+            }
+          },
+          "pos_prompt_sha256": "6a7c56ee979815ddf0d0ef519104de1d112d22542dbc19af7b330ed14ee244b8",
+          "prompt_bytes_identical": false
+        }
+      ],
+      "B1_shuffled": [
+        {
+          "arm": "B1",
+          "meta": {
+            "colour_neg": "purple",
+            "colour_pos": "red",
+            "legend_id": "identity",
+            "off_target": false,
+            "order": [
+              0,
+              1
+            ],
+            "shuffled": true,
+            "swapped": true
+          },
+          "neg": {
+            "gt_label": null,
+            "labels": [
+              "A",
+              "B"
+            ],
+            "query_desc": "red shape",
+            "spec": {
+              "filler_placement": "mid",
+              "filler_tokens": 0,
+              "item_id": "idx-0000-e7af6df6abdf",
+              "legend_id": "identity",
+              "order": [
+                0,
+                1
+              ],
+              "probe_absent": false,
+              "query_scene": 0,
+              "question_kind": "index"
+            }
+          },
+          "neg_prompt_sha256": "16b7a28576bbae46413d65ab934e994849bfcff04884eed767048d1e67c74aed",
+          "pair_id": "idx-0000-e7af6df6abdf:B1:identity:shuffled",
+          "pos": {
+            "gt_label": null,
+            "labels": [
+              "A",
+              "B"
+            ],
+            "query_desc": "purple shape",
+            "spec": {
+              "filler_placement": "mid",
+              "filler_tokens": 0,
+              "item_id": "idx-0000-e7af6df6abdf",
+              "legend_id": "identity",
+              "order": [
+                0,
+                1
+              ],
+              "probe_absent": false,
+              "query_scene": 0,
+              "question_kind": "index"
+            }
+          },
+          "pos_prompt_sha256": "6a7c56ee979815ddf0d0ef519104de1d112d22542dbc19af7b330ed14ee244b8",
+          "prompt_bytes_identical": false
+        },
+        {
+          "arm": "B1",
+          "meta": {
+            "colour_neg": "blue",
+            "colour_pos": "yellow",
+            "legend_id": "identity",
+            "off_target": false,
+            "order": [
+              0,
+              1
+            ],
+            "shuffled": true,
+            "swapped": true
+          },
+          "neg": {
+            "gt_label": null,
+            "labels": [
+              "A",
+              "B"
+            ],
+            "query_desc": "yellow shape",
+            "spec": {
+              "filler_placement": "mid",
+              "filler_tokens": 0,
+              "item_id": "idx-0001-0e038435c5d7",
+              "legend_id": "identity",
+              "order": [
+                0,
+                1
+              ],
+              "probe_absent": false,
+              "query_scene": 0,
+              "question_kind": "index"
+            }
+          },
+          "neg_prompt_sha256": "ebc441a52f010df215fa399235f33229ff8780d024decae2b1f5dd45186f0aa5",
+          "pair_id": "idx-0001-0e038435c5d7:B1:identity:shuffled",
+          "pos": {
+            "gt_label": null,
+            "labels": [
+              "A",
+              "B"
+            ],
+            "query_desc": "blue shape",
+            "spec": {
+              "filler_placement": "mid",
+              "filler_tokens": 0,
+              "item_id": "idx-0001-0e038435c5d7",
+              "legend_id": "identity",
+              "order": [
+                0,
+                1
+              ],
+              "probe_absent": false,
+              "query_scene": 0,
+              "question_kind": "index"
+            }
+          },
+          "pos_prompt_sha256": "9f860d35653c2773b58479e5274c88164228b3d7d13b1dc9e7494768a690b0b2",
+          "prompt_bytes_identical": false
+        },
+        {
+          "arm": "B1",
+          "meta": {
+            "colour_neg": "blue",
+            "colour_pos": "orange",
+            "legend_id": "identity",
+            "off_target": false,
+            "order": [
+              0,
+              1
+            ],
+            "shuffled": true,
+            "swapped": false
+          },
+          "neg": {
+            "gt_label": null,
+            "labels": [
+              "A",
+              "B"
+            ],
+            "query_desc": "blue shape",
+            "spec": {
+              "filler_placement": "mid",
+              "filler_tokens": 0,
+              "item_id": "idx-0002-27d0108460e9",
+              "legend_id": "identity",
+              "order": [
+                0,
+                1
+              ],
+              "probe_absent": false,
+              "query_scene": 0,
+              "question_kind": "index"
+            }
+          },
+          "neg_prompt_sha256": "9f860d35653c2773b58479e5274c88164228b3d7d13b1dc9e7494768a690b0b2",
+          "pair_id": "idx-0002-27d0108460e9:B1:identity:shuffled",
+          "pos": {
+            "gt_label": null,
+            "labels": [
+              "A",
+              "B"
+            ],
+            "query_desc": "orange shape",
+            "spec": {
+              "filler_placement": "mid",
+              "filler_tokens": 0,
+              "item_id": "idx-0002-27d0108460e9",
+              "legend_id": "identity",
+              "order": [
+                0,
+                1
+              ],
+              "probe_absent": false,
+              "query_scene": 0,
+              "question_kind": "index"
+            }
+          },
+          "pos_prompt_sha256": "7772e7f2dc4676c1fda57e55a1b131b288fa3efa97274064f46b2dcac7608a7e",
+          "prompt_bytes_identical": false
+        },
+        {
+          "arm": "B1",
+          "meta": {
+            "colour_neg": "yellow",
+            "colour_pos": "purple",
+            "legend_id": "identity",
+            "off_target": false,
+            "order": [
+              0,
+              1
+            ],
+            "shuffled": true,
+            "swapped": false
+          },
+          "neg": {
+            "gt_label": null,
+            "labels": [
+              "A",
+              "B"
+            ],
+            "query_desc": "yellow shape",
+            "spec": {
+              "filler_placement": "mid",
+              "filler_tokens": 0,
+              "item_id": "idx-0003-ba80800cdf9d",
+              "legend_id": "identity",
+              "order": [
+                0,
+                1
+              ],
+              "probe_absent": false,
+              "query_scene": 0,
+              "question_kind": "index"
+            }
+          },
+          "neg_prompt_sha256": "ebc441a52f010df215fa399235f33229ff8780d024decae2b1f5dd45186f0aa5",
+          "pair_id": "idx-0003-ba80800cdf9d:B1:identity:shuffled",
+          "pos": {
+            "gt_label": null,
+            "labels": [
+              "A",
+              "B"
+            ],
+            "query_desc": "purple shape",
+            "spec": {
+              "filler_placement": "mid",
+              "filler_tokens": 0,
+              "item_id": "idx-0003-ba80800cdf9d",
+              "legend_id": "identity",
+              "order": [
+                0,
+                1
+              ],
+              "probe_absent": false,
+              "query_scene": 0,
+              "question_kind": "index"
+            }
+          },
+          "pos_prompt_sha256": "6a7c56ee979815ddf0d0ef519104de1d112d22542dbc19af7b330ed14ee244b8",
+          "prompt_bytes_identical": false
+        }
+      ],
+      "B2": [
+        {
+          "arm": "B2",
+          "meta": {
+            "colour_neg": "orange",
+            "colour_pos": "green",
+            "legend_id": "identity",
+            "off_target": true,
+            "order": [
+              0,
+              1
+            ]
+          },
+          "neg": {
+            "gt_label": null,
+            "labels": [
+              "A",
+              "B"
+            ],
+            "query_desc": "orange shape",
+            "spec": {
+              "filler_placement": "mid",
+              "filler_tokens": 0,
+              "item_id": "idx-0000-e7af6df6abdf",
+              "legend_id": "identity",
+              "order": [
+                0,
+                1
+              ],
+              "probe_absent": false,
+              "query_scene": 0,
+              "question_kind": "index"
+            }
+          },
+          "neg_prompt_sha256": "7772e7f2dc4676c1fda57e55a1b131b288fa3efa97274064f46b2dcac7608a7e",
+          "pair_id": "idx-0000-e7af6df6abdf:B2:identity",
+          "pos": {
+            "gt_label": null,
+            "labels": [
+              "A",
+              "B"
+            ],
+            "query_desc": "green shape",
+            "spec": {
+              "filler_placement": "mid",
+              "filler_tokens": 0,
+              "item_id": "idx-0000-e7af6df6abdf",
+              "legend_id": "identity",
+              "order": [
+                0,
+                1
+              ],
+              "probe_absent": false,
+              "query_scene": 0,
+              "question_kind": "index"
+            }
+          },
+          "pos_prompt_sha256": "0900f0fb15a1ecd7c2a8a79f9e41f22c5b0b1f92940efc7dc497feedd8796bb8",
+          "prompt_bytes_identical": false
+        },
+        {
+          "arm": "B2",
+          "meta": {
+            "colour_neg": "green",
+            "colour_pos": "red",
+            "legend_id": "identity",
+            "off_target": true,
+            "order": [
+              0,
+              1
+            ]
+          },
+          "neg": {
+            "gt_label": null,
+            "labels": [
+              "A",
+              "B"
+            ],
+            "query_desc": "green shape",
+            "spec": {
+              "filler_placement": "mid",
+              "filler_tokens": 0,
+              "item_id": "idx-0001-0e038435c5d7",
+              "legend_id": "identity",
+              "order": [
+                0,
+                1
+              ],
+              "probe_absent": false,
+              "query_scene": 0,
+              "question_kind": "index"
+            }
+          },
+          "neg_prompt_sha256": "0900f0fb15a1ecd7c2a8a79f9e41f22c5b0b1f92940efc7dc497feedd8796bb8",
+          "pair_id": "idx-0001-0e038435c5d7:B2:identity",
+          "pos": {
+            "gt_label": null,
+            "labels": [
+              "A",
+              "B"
+            ],
+            "query_desc": "red shape",
+            "spec": {
+              "filler_placement": "mid",
+              "filler_tokens": 0,
+              "item_id": "idx-0001-0e038435c5d7",
+              "legend_id": "identity",
+              "order": [
+                0,
+                1
+              ],
+              "probe_absent": false,
+              "query_scene": 0,
+              "question_kind": "index"
+            }
+          },
+          "pos_prompt_sha256": "16b7a28576bbae46413d65ab934e994849bfcff04884eed767048d1e67c74aed",
+          "prompt_bytes_identical": false
+        },
+        {
+          "arm": "B2",
+          "meta": {
+            "colour_neg": "green",
+            "colour_pos": "yellow",
+            "legend_id": "identity",
+            "off_target": true,
+            "order": [
+              0,
+              1
+            ]
+          },
+          "neg": {
+            "gt_label": null,
+            "labels": [
+              "A",
+              "B"
+            ],
+            "query_desc": "green shape",
+            "spec": {
+              "filler_placement": "mid",
+              "filler_tokens": 0,
+              "item_id": "idx-0002-27d0108460e9",
+              "legend_id": "identity",
+              "order": [
+                0,
+                1
+              ],
+              "probe_absent": false,
+              "query_scene": 0,
+              "question_kind": "index"
+            }
+          },
+          "neg_prompt_sha256": "0900f0fb15a1ecd7c2a8a79f9e41f22c5b0b1f92940efc7dc497feedd8796bb8",
+          "pair_id": "idx-0002-27d0108460e9:B2:identity",
+          "pos": {
+            "gt_label": null,
+            "labels": [
+              "A",
+              "B"
+            ],
+            "query_desc": "yellow shape",
+            "spec": {
+              "filler_placement": "mid",
+              "filler_tokens": 0,
+              "item_id": "idx-0002-27d0108460e9",
+              "legend_id": "identity",
+              "order": [
+                0,
+                1
+              ],
+              "probe_absent": false,
+              "query_scene": 0,
+              "question_kind": "index"
+            }
+          },
+          "pos_prompt_sha256": "ebc441a52f010df215fa399235f33229ff8780d024decae2b1f5dd45186f0aa5",
+          "prompt_bytes_identical": false
+        },
+        {
+          "arm": "B2",
+          "meta": {
+            "colour_neg": "blue",
+            "colour_pos": "red",
+            "legend_id": "identity",
+            "off_target": true,
+            "order": [
+              0,
+              1
+            ]
+          },
+          "neg": {
+            "gt_label": null,
+            "labels": [
+              "A",
+              "B"
+            ],
+            "query_desc": "blue shape",
+            "spec": {
+              "filler_placement": "mid",
+              "filler_tokens": 0,
+              "item_id": "idx-0003-ba80800cdf9d",
+              "legend_id": "identity",
+              "order": [
+                0,
+                1
+              ],
+              "probe_absent": false,
+              "query_scene": 0,
+              "question_kind": "index"
+            }
+          },
+          "neg_prompt_sha256": "9f860d35653c2773b58479e5274c88164228b3d7d13b1dc9e7494768a690b0b2",
+          "pair_id": "idx-0003-ba80800cdf9d:B2:identity",
+          "pos": {
+            "gt_label": null,
+            "labels": [
+              "A",
+              "B"
+            ],
+            "query_desc": "red shape",
+            "spec": {
+              "filler_placement": "mid",
+              "filler_tokens": 0,
+              "item_id": "idx-0003-ba80800cdf9d",
+              "legend_id": "identity",
+              "order": [
+                0,
+                1
+              ],
+              "probe_absent": false,
+              "query_scene": 0,
+              "question_kind": "index"
+            }
+          },
+          "pos_prompt_sha256": "16b7a28576bbae46413d65ab934e994849bfcff04884eed767048d1e67c74aed",
+          "prompt_bytes_identical": false
+        }
+      ],
+      "C1_object": [
+        {
+          "arm": "C1",
+          "meta": {
+            "legend_id": "identity",
+            "off_target": false,
+            "order": [
+              0,
+              1
+            ],
+            "shape_neg": "diamond",
+            "shape_pos": "square"
+          },
+          "neg": {
+            "gt_label": null,
+            "labels": [
+              "A",
+              "B"
+            ],
+            "query_desc": "diamond",
+            "spec": {
+              "filler_placement": "mid",
+              "filler_tokens": 0,
+              "item_id": "idx-0000-e7af6df6abdf",
+              "legend_id": "identity",
+              "order": [
+                0,
+                1
+              ],
+              "probe_absent": false,
+              "query_scene": 0,
+              "question_kind": "index"
+            }
+          },
+          "neg_prompt_sha256": "bcffae917c7110b5e44b9ab3d49a3fb2c604d2574fdfdfc4311b0fa9ee63c0ab",
+          "pair_id": "idx-0000-e7af6df6abdf:C1:identity",
+          "pos": {
+            "gt_label": null,
+            "labels": [
+              "A",
+              "B"
+            ],
+            "query_desc": "square",
+            "spec": {
+              "filler_placement": "mid",
+              "filler_tokens": 0,
+              "item_id": "idx-0000-e7af6df6abdf",
+              "legend_id": "identity",
+              "order": [
+                0,
+                1
+              ],
+              "probe_absent": false,
+              "query_scene": 0,
+              "question_kind": "index"
+            }
+          },
+          "pos_prompt_sha256": "78ae0e484455381851f5cdca27f551a4583f269385b61440739d74127ea6acb6",
+          "prompt_bytes_identical": false
+        },
+        {
+          "arm": "C1",
+          "meta": {
+            "legend_id": "identity",
+            "off_target": false,
+            "order": [
+              0,
+              1
+            ],
+            "shape_neg": "circle",
+            "shape_pos": "square"
+          },
+          "neg": {
+            "gt_label": null,
+            "labels": [
+              "A",
+              "B"
+            ],
+            "query_desc": "circle",
+            "spec": {
+              "filler_placement": "mid",
+              "filler_tokens": 0,
+              "item_id": "idx-0001-0e038435c5d7",
+              "legend_id": "identity",
+              "order": [
+                0,
+                1
+              ],
+              "probe_absent": false,
+              "query_scene": 0,
+              "question_kind": "index"
+            }
+          },
+          "neg_prompt_sha256": "e34833a98f2dccedde3f461064f75e42d6660930e77e7d1603d35a04b39fb849",
+          "pair_id": "idx-0001-0e038435c5d7:C1:identity",
+          "pos": {
+            "gt_label": null,
+            "labels": [
+              "A",
+              "B"
+            ],
+            "query_desc": "square",
+            "spec": {
+              "filler_placement": "mid",
+              "filler_tokens": 0,
+              "item_id": "idx-0001-0e038435c5d7",
+              "legend_id": "identity",
+              "order": [
+                0,
+                1
+              ],
+              "probe_absent": false,
+              "query_scene": 0,
+              "question_kind": "index"
+            }
+          },
+          "pos_prompt_sha256": "78ae0e484455381851f5cdca27f551a4583f269385b61440739d74127ea6acb6",
+          "prompt_bytes_identical": false
+        },
+        {
+          "arm": "C1",
+          "meta": {
+            "legend_id": "identity",
+            "off_target": false,
+            "order": [
+              0,
+              1
+            ],
+            "shape_neg": "diamond",
+            "shape_pos": "hexagon"
+          },
+          "neg": {
+            "gt_label": null,
+            "labels": [
+              "A",
+              "B"
+            ],
+            "query_desc": "diamond",
+            "spec": {
+              "filler_placement": "mid",
+              "filler_tokens": 0,
+              "item_id": "idx-0002-27d0108460e9",
+              "legend_id": "identity",
+              "order": [
+                0,
+                1
+              ],
+              "probe_absent": false,
+              "query_scene": 0,
+              "question_kind": "index"
+            }
+          },
+          "neg_prompt_sha256": "bcffae917c7110b5e44b9ab3d49a3fb2c604d2574fdfdfc4311b0fa9ee63c0ab",
+          "pair_id": "idx-0002-27d0108460e9:C1:identity",
+          "pos": {
+            "gt_label": null,
+            "labels": [
+              "A",
+              "B"
+            ],
+            "query_desc": "hexagon",
+            "spec": {
+              "filler_placement": "mid",
+              "filler_tokens": 0,
+              "item_id": "idx-0002-27d0108460e9",
+              "legend_id": "identity",
+              "order": [
+                0,
+                1
+              ],
+              "probe_absent": false,
+              "query_scene": 0,
+              "question_kind": "index"
+            }
+          },
+          "pos_prompt_sha256": "bac3d4bed31acf95b7c417bd1c97adc52f3407082863cc11dd4fe470dfb8e660",
+          "prompt_bytes_identical": false
+        },
+        {
+          "arm": "C1",
+          "meta": {
+            "legend_id": "identity",
+            "off_target": false,
+            "order": [
+              0,
+              1
+            ],
+            "shape_neg": "star",
+            "shape_pos": "hexagon"
+          },
+          "neg": {
+            "gt_label": null,
+            "labels": [
+              "A",
+              "B"
+            ],
+            "query_desc": "star",
+            "spec": {
+              "filler_placement": "mid",
+              "filler_tokens": 0,
+              "item_id": "idx-0003-ba80800cdf9d",
+              "legend_id": "identity",
+              "order": [
+                0,
+                1
+              ],
+              "probe_absent": false,
+              "query_scene": 0,
+              "question_kind": "index"
+            }
+          },
+          "neg_prompt_sha256": "d41629b2d12c1eeb86ec370364291b2ddf01a7a4de59bc39851d4a87303a6792",
+          "pair_id": "idx-0003-ba80800cdf9d:C1:identity",
+          "pos": {
+            "gt_label": null,
+            "labels": [
+              "A",
+              "B"
+            ],
+            "query_desc": "hexagon",
+            "spec": {
+              "filler_placement": "mid",
+              "filler_tokens": 0,
+              "item_id": "idx-0003-ba80800cdf9d",
+              "legend_id": "identity",
+              "order": [
+                0,
+                1
+              ],
+              "probe_absent": false,
+              "query_scene": 0,
+              "question_kind": "index"
+            }
+          },
+          "pos_prompt_sha256": "bac3d4bed31acf95b7c417bd1c97adc52f3407082863cc11dd4fe470dfb8e660",
+          "prompt_bytes_identical": false
+        }
+      ],
+      "C1_object_shuffled": [
+        {
+          "arm": "C1",
+          "meta": {
+            "legend_id": "identity",
+            "off_target": false,
+            "order": [
+              0,
+              1
+            ],
+            "shape_neg": "diamond",
+            "shape_pos": "square",
+            "shuffled": true,
+            "swapped": false
+          },
+          "neg": {
+            "gt_label": null,
+            "labels": [
+              "A",
+              "B"
+            ],
+            "query_desc": "diamond",
+            "spec": {
+              "filler_placement": "mid",
+              "filler_tokens": 0,
+              "item_id": "idx-0000-e7af6df6abdf",
+              "legend_id": "identity",
+              "order": [
+                0,
+                1
+              ],
+              "probe_absent": false,
+              "query_scene": 0,
+              "question_kind": "index"
+            }
+          },
+          "neg_prompt_sha256": "bcffae917c7110b5e44b9ab3d49a3fb2c604d2574fdfdfc4311b0fa9ee63c0ab",
+          "pair_id": "idx-0000-e7af6df6abdf:C1:identity:shuffled",
+          "pos": {
+            "gt_label": null,
+            "labels": [
+              "A",
+              "B"
+            ],
+            "query_desc": "square",
+            "spec": {
+              "filler_placement": "mid",
+              "filler_tokens": 0,
+              "item_id": "idx-0000-e7af6df6abdf",
+              "legend_id": "identity",
+              "order": [
+                0,
+                1
+              ],
+              "probe_absent": false,
+              "query_scene": 0,
+              "question_kind": "index"
+            }
+          },
+          "pos_prompt_sha256": "78ae0e484455381851f5cdca27f551a4583f269385b61440739d74127ea6acb6",
+          "prompt_bytes_identical": false
+        },
+        {
+          "arm": "C1",
+          "meta": {
+            "legend_id": "identity",
+            "off_target": false,
+            "order": [
+              0,
+              1
+            ],
+            "shape_neg": "circle",
+            "shape_pos": "square",
+            "shuffled": true,
+            "swapped": false
+          },
+          "neg": {
+            "gt_label": null,
+            "labels": [
+              "A",
+              "B"
+            ],
+            "query_desc": "circle",
+            "spec": {
+              "filler_placement": "mid",
+              "filler_tokens": 0,
+              "item_id": "idx-0001-0e038435c5d7",
+              "legend_id": "identity",
+              "order": [
+                0,
+                1
+              ],
+              "probe_absent": false,
+              "query_scene": 0,
+              "question_kind": "index"
+            }
+          },
+          "neg_prompt_sha256": "e34833a98f2dccedde3f461064f75e42d6660930e77e7d1603d35a04b39fb849",
+          "pair_id": "idx-0001-0e038435c5d7:C1:identity:shuffled",
+          "pos": {
+            "gt_label": null,
+            "labels": [
+              "A",
+              "B"
+            ],
+            "query_desc": "square",
+            "spec": {
+              "filler_placement": "mid",
+              "filler_tokens": 0,
+              "item_id": "idx-0001-0e038435c5d7",
+              "legend_id": "identity",
+              "order": [
+                0,
+                1
+              ],
+              "probe_absent": false,
+              "query_scene": 0,
+              "question_kind": "index"
+            }
+          },
+          "pos_prompt_sha256": "78ae0e484455381851f5cdca27f551a4583f269385b61440739d74127ea6acb6",
+          "prompt_bytes_identical": false
+        },
+        {
+          "arm": "C1",
+          "meta": {
+            "legend_id": "identity",
+            "off_target": false,
+            "order": [
+              0,
+              1
+            ],
+            "shape_neg": "diamond",
+            "shape_pos": "hexagon",
+            "shuffled": true,
+            "swapped": true
+          },
+          "neg": {
+            "gt_label": null,
+            "labels": [
+              "A",
+              "B"
+            ],
+            "query_desc": "hexagon",
+            "spec": {
+              "filler_placement": "mid",
+              "filler_tokens": 0,
+              "item_id": "idx-0002-27d0108460e9",
+              "legend_id": "identity",
+              "order": [
+                0,
+                1
+              ],
+              "probe_absent": false,
+              "query_scene": 0,
+              "question_kind": "index"
+            }
+          },
+          "neg_prompt_sha256": "bac3d4bed31acf95b7c417bd1c97adc52f3407082863cc11dd4fe470dfb8e660",
+          "pair_id": "idx-0002-27d0108460e9:C1:identity:shuffled",
+          "pos": {
+            "gt_label": null,
+            "labels": [
+              "A",
+              "B"
+            ],
+            "query_desc": "diamond",
+            "spec": {
+              "filler_placement": "mid",
+              "filler_tokens": 0,
+              "item_id": "idx-0002-27d0108460e9",
+              "legend_id": "identity",
+              "order": [
+                0,
+                1
+              ],
+              "probe_absent": false,
+              "query_scene": 0,
+              "question_kind": "index"
+            }
+          },
+          "pos_prompt_sha256": "bcffae917c7110b5e44b9ab3d49a3fb2c604d2574fdfdfc4311b0fa9ee63c0ab",
+          "prompt_bytes_identical": false
+        },
+        {
+          "arm": "C1",
+          "meta": {
+            "legend_id": "identity",
+            "off_target": false,
+            "order": [
+              0,
+              1
+            ],
+            "shape_neg": "star",
+            "shape_pos": "hexagon",
+            "shuffled": true,
+            "swapped": true
+          },
+          "neg": {
+            "gt_label": null,
+            "labels": [
+              "A",
+              "B"
+            ],
+            "query_desc": "hexagon",
+            "spec": {
+              "filler_placement": "mid",
+              "filler_tokens": 0,
+              "item_id": "idx-0003-ba80800cdf9d",
+              "legend_id": "identity",
+              "order": [
+                0,
+                1
+              ],
+              "probe_absent": false,
+              "query_scene": 0,
+              "question_kind": "index"
+            }
+          },
+          "neg_prompt_sha256": "bac3d4bed31acf95b7c417bd1c97adc52f3407082863cc11dd4fe470dfb8e660",
+          "pair_id": "idx-0003-ba80800cdf9d:C1:identity:shuffled",
+          "pos": {
+            "gt_label": null,
+            "labels": [
+              "A",
+              "B"
+            ],
+            "query_desc": "star",
+            "spec": {
+              "filler_placement": "mid",
+              "filler_tokens": 0,
+              "item_id": "idx-0003-ba80800cdf9d",
+              "legend_id": "identity",
+              "order": [
+                0,
+                1
+              ],
+              "probe_absent": false,
+              "query_scene": 0,
+              "question_kind": "index"
+            }
+          },
+          "pos_prompt_sha256": "d41629b2d12c1eeb86ec370364291b2ddf01a7a4de59bc39851d4a87303a6792",
+          "prompt_bytes_identical": false
+        }
+      ],
+      "C2_object": [
+        {
+          "arm": "C2",
+          "meta": {
+            "legend_id": "identity",
+            "off_target": true,
+            "order": [
+              0,
+              1
+            ],
+            "shape_neg": "star",
+            "shape_pos": "hexagon"
+          },
+          "neg": {
+            "gt_label": null,
+            "labels": [
+              "A",
+              "B"
+            ],
+            "query_desc": "star",
+            "spec": {
+              "filler_placement": "mid",
+              "filler_tokens": 0,
+              "item_id": "idx-0000-e7af6df6abdf",
+              "legend_id": "identity",
+              "order": [
+                0,
+                1
+              ],
+              "probe_absent": false,
+              "query_scene": 0,
+              "question_kind": "index"
+            }
+          },
+          "neg_prompt_sha256": "d41629b2d12c1eeb86ec370364291b2ddf01a7a4de59bc39851d4a87303a6792",
+          "pair_id": "idx-0000-e7af6df6abdf:C2:identity",
+          "pos": {
+            "gt_label": null,
+            "labels": [
+              "A",
+              "B"
+            ],
+            "query_desc": "hexagon",
+            "spec": {
+              "filler_placement": "mid",
+              "filler_tokens": 0,
+              "item_id": "idx-0000-e7af6df6abdf",
+              "legend_id": "identity",
+              "order": [
+                0,
+                1
+              ],
+              "probe_absent": false,
+              "query_scene": 0,
+              "question_kind": "index"
+            }
+          },
+          "pos_prompt_sha256": "bac3d4bed31acf95b7c417bd1c97adc52f3407082863cc11dd4fe470dfb8e660",
+          "prompt_bytes_identical": false
+        },
+        {
+          "arm": "C2",
+          "meta": {
+            "legend_id": "identity",
+            "off_target": true,
+            "order": [
+              0,
+              1
+            ],
+            "shape_neg": "diamond",
+            "shape_pos": "triangle"
+          },
+          "neg": {
+            "gt_label": null,
+            "labels": [
+              "A",
+              "B"
+            ],
+            "query_desc": "diamond",
+            "spec": {
+              "filler_placement": "mid",
+              "filler_tokens": 0,
+              "item_id": "idx-0001-0e038435c5d7",
+              "legend_id": "identity",
+              "order": [
+                0,
+                1
+              ],
+              "probe_absent": false,
+              "query_scene": 0,
+              "question_kind": "index"
+            }
+          },
+          "neg_prompt_sha256": "bcffae917c7110b5e44b9ab3d49a3fb2c604d2574fdfdfc4311b0fa9ee63c0ab",
+          "pair_id": "idx-0001-0e038435c5d7:C2:identity",
+          "pos": {
+            "gt_label": null,
+            "labels": [
+              "A",
+              "B"
+            ],
+            "query_desc": "triangle",
+            "spec": {
+              "filler_placement": "mid",
+              "filler_tokens": 0,
+              "item_id": "idx-0001-0e038435c5d7",
+              "legend_id": "identity",
+              "order": [
+                0,
+                1
+              ],
+              "probe_absent": false,
+              "query_scene": 0,
+              "question_kind": "index"
+            }
+          },
+          "pos_prompt_sha256": "69963ca1269812539fe7843f70be250c84b9f3746c57ccaacae67ceefdca3c91",
+          "prompt_bytes_identical": false
+        },
+        {
+          "arm": "C2",
+          "meta": {
+            "legend_id": "identity",
+            "off_target": true,
+            "order": [
+              0,
+              1
+            ],
+            "shape_neg": "circle",
+            "shape_pos": "triangle"
+          },
+          "neg": {
+            "gt_label": null,
+            "labels": [
+              "A",
+              "B"
+            ],
+            "query_desc": "circle",
+            "spec": {
+              "filler_placement": "mid",
+              "filler_tokens": 0,
+              "item_id": "idx-0002-27d0108460e9",
+              "legend_id": "identity",
+              "order": [
+                0,
+                1
+              ],
+              "probe_absent": false,
+              "query_scene": 0,
+              "question_kind": "index"
+            }
+          },
+          "neg_prompt_sha256": "e34833a98f2dccedde3f461064f75e42d6660930e77e7d1603d35a04b39fb849",
+          "pair_id": "idx-0002-27d0108460e9:C2:identity",
+          "pos": {
+            "gt_label": null,
+            "labels": [
+              "A",
+              "B"
+            ],
+            "query_desc": "triangle",
+            "spec": {
+              "filler_placement": "mid",
+              "filler_tokens": 0,
+              "item_id": "idx-0002-27d0108460e9",
+              "legend_id": "identity",
+              "order": [
+                0,
+                1
+              ],
+              "probe_absent": false,
+              "query_scene": 0,
+              "question_kind": "index"
+            }
+          },
+          "pos_prompt_sha256": "69963ca1269812539fe7843f70be250c84b9f3746c57ccaacae67ceefdca3c91",
+          "prompt_bytes_identical": false
+        },
+        {
+          "arm": "C2",
+          "meta": {
+            "legend_id": "identity",
+            "off_target": true,
+            "order": [
+              0,
+              1
+            ],
+            "shape_neg": "circle",
+            "shape_pos": "triangle"
+          },
+          "neg": {
+            "gt_label": null,
+            "labels": [
+              "A",
+              "B"
+            ],
+            "query_desc": "circle",
+            "spec": {
+              "filler_placement": "mid",
+              "filler_tokens": 0,
+              "item_id": "idx-0003-ba80800cdf9d",
+              "legend_id": "identity",
+              "order": [
+                0,
+                1
+              ],
+              "probe_absent": false,
+              "query_scene": 0,
+              "question_kind": "index"
+            }
+          },
+          "neg_prompt_sha256": "e34833a98f2dccedde3f461064f75e42d6660930e77e7d1603d35a04b39fb849",
+          "pair_id": "idx-0003-ba80800cdf9d:C2:identity",
+          "pos": {
+            "gt_label": null,
+            "labels": [
+              "A",
+              "B"
+            ],
+            "query_desc": "triangle",
+            "spec": {
+              "filler_placement": "mid",
+              "filler_tokens": 0,
+              "item_id": "idx-0003-ba80800cdf9d",
+              "legend_id": "identity",
+              "order": [
+                0,
+                1
+              ],
+              "probe_absent": false,
+              "query_scene": 0,
+              "question_kind": "index"
+            }
+          },
+          "pos_prompt_sha256": "69963ca1269812539fe7843f70be250c84b9f3746c57ccaacae67ceefdca3c91",
+          "prompt_bytes_identical": false
+        }
+      ]
+    },
+    "prereg": "a pre-registration note kept outside this bundle",
+    "split": {
+      "fit": [
+        "idx-0000-e7af6df6abdf",
+        "idx-0001-0e038435c5d7",
+        "idx-0002-27d0108460e9",
+        "idx-0003-ba80800cdf9d"
+      ],
+      "test": [
+        "idx-0024-e8a0e1b3dd90",
+        "idx-0025-94237f125c2f",
+        "idx-0026-c4c35867baff",
+        "idx-0027-a9a51fb1186b"
+      ]
+    },
+    "stamp": {
+      "device": "cuda:0",
+      "dtype": "bfloat16",
+      "is_anchor_model": true,
+      "model_id": "Qwen/Qwen2-VL-7B-Instruct",
+      "preflight": {
+        "cuda_available": true,
+        "device_name": "[redacted for release]",
+        "executable": "[redacted for release]",
+        "torch": "2.11.0",
+        "transformers": "4.57.6",
+        "warnings": []
+      },
+      "scope_note": "Qwen2-VL-7B-Instruct. The intake method description this reimplements ran Qwen2.5-VL-3B-Instruct on MPS. Different model and different size; numbers from the two must never be merged into one table."
+    },
+    "verdict": "NOT COMPUTED BY SCRIPT. The reading rule is in the pre-registration and is applied by a human."
+  },
+  "payload_hash": "56f8164ead4973326e261188fdcee0ae8710d358000831c460bad8e7e3068dcb",
+  "provenance": {
+    "argv": [
+      "run_contrastive.py",
+      "--set",
+      "out/sets/distinct-60",
+      "--outdir",
+      "out/contrastive/armc-sanity",
+      "--model",
+      "Qwen/Qwen2-VL-7B-Instruct",
+      "--canvas",
+      "448",
+      "--layers",
+      "12",
+      "--sanity",
+      "--limit-fit",
+      "4",
+      "--limit-test",
+      "4",
+      "--force"
+    ],
+    "config": {
+      "alphas": "-3,-2,-1,1,2,3",
+      "canvas": 448,
+      "force": true,
+      "inject": "A_slot,A_letter,A_identity,B1,B1_grey,A_identity_noimg,A_identity_shuffled,C1_object,C2_object,C1_object_shuffled",
+      "layers": "12",
+      "limit_fit": 4,
+      "limit_test": 4,
+      "model": "Qwen/Qwen2-VL-7B-Instruct",
+      "outdir": "out/contrastive/armc-sanity",
+      "partb": null,
+      "sanity": true,
+      "seed": 20260819,
+      "setdir": "out/sets/distinct-60",
+      "stub": false
+    },
+    "git": {
+      "commit": "[redacted for release]",
+      "dirty": "[redacted for release]"
+    },
+    "hardware": {
+      "cuda_available": true,
+      "device_name": "[redacted for release]",
+      "executable": "[redacted for release]",
+      "platform": "[redacted for release]"
+    },
+    "libraries": {
+      "PIL": "12.3.0",
+      "numpy": "2.4.6",
+      "python": "3.11.9",
+      "torch": "2.11.0",
+      "transformers": "4.57.6"
+    },
+    "schema_version": "idxbind-artifact-1",
+    "seeds": {
+      "seed": 20260819
+    },
+    "written_utc": "[redacted for release]"
+  }
+}

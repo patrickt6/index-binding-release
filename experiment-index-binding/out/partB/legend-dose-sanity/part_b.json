@@ -1,0 +1,1093 @@
+{
+  "payload": {
+    "alphas": [
+      3.5
+    ],
+    "conditions": [
+      "index",
+      "sham",
+      "random"
+    ],
+    "confidence_floor": 0.2,
+    "delta_norms_by_layer": {
+      "12": 13.754778861999512
+    },
+    "delta_provenance": {
+      "fit_ids": [
+        "idx-0000-c46f1430a3fe",
+        "idx-0001-53c8d6be6612",
+        "idx-0002-6b9776669b97",
+        "idx-0003-58446163d3d9",
+        "idx-0004-cb42403d64e7",
+        "idx-0005-8394b7b06ac6",
+        "idx-0006-b1a3565fb3bc",
+        "idx-0007-c517d8140d90",
+        "idx-0008-a3d63ec95223",
+        "idx-0009-a4e43b06ba91",
+        "idx-0010-454ffd63681e",
+        "idx-0011-008f0a1d6da1",
+        "idx-0012-dd081ae0eae4",
+        "idx-0013-84f7ba07d50c",
+        "idx-0014-0982e205e160",
+        "idx-0015-0ae00908ef1c",
+        "idx-0016-1bd1273a190d",
+        "idx-0017-227a40ed788b",
+        "idx-0018-01dd041ec10f",
+        "idx-0019-eb34c045eff0",
+        "idx-0020-9d432e1ebb16",
+        "idx-0021-b63190aee682",
+        "idx-0022-8accc1745a3c",
+        "idx-0023-360ca7aba54b"
+      ],
+      "layers": [
+        12
+      ],
+      "legend": "swapped",
+      "n_fit_cells": 48,
+      "question": "index",
+      "setdir": "out\\sets\\distinct-60-fresh-2026-08-18",
+      "transferred_from": null
+    },
+    "human_signed": false,
+    "layers": [
+      12
+    ],
+    "model": {
+      "device": "cuda:0",
+      "dtype": "bfloat16",
+      "is_anchor_model": true,
+      "model_id": "Qwen/Qwen2-VL-7B-Instruct",
+      "preflight": {
+        "cuda_available": true,
+        "device_name": "[redacted for release]",
+        "executable": "[redacted for release]",
+        "torch": "2.11.0",
+        "transformers": "4.57.6",
+        "warnings": [
+          "HF_HUB_OFFLINE is not 1. Set it if this host's HuggingFace cache needs offline reads or cannot create symlinks."
+        ]
+      },
+      "scope_note": "Qwen2-VL-7B-Instruct. The intake method description this reimplements ran Qwen2.5-VL-3B-Instruct on MPS. Different model and different size; numbers from the two must never be merged into one table."
+    },
+    "mrope_gate": null,
+    "n_rows": 24,
+    "note": "Flip accounting is done in analyse.py from these rows, never here, so the artifact carries the raw per-cell decisions and every reported rate can be re-derived by verify_numbers.py.",
+    "part": "B",
+    "question": "index",
+    "rows": [
+      {
+        "alpha": 3.5,
+        "clean_label": "B",
+        "clean_margin": 5.1250001336447895,
+        "clean_pref": 5.1250001336447895,
+        "clean_slot": 0,
+        "condition": "index",
+        "gt_slot": 0,
+        "item_id": "idx-0024-4bd1aa1c1bf3",
+        "layer": 12,
+        "legend_id": "swapped",
+        "n_tokens": 585,
+        "order": [
+          0,
+          1
+        ],
+        "patched_label": "A",
+        "patched_margin": 2.1249999031424522,
+        "patched_pref": -2.1249999031424522,
+        "patched_slot": 1,
+        "query_scene": 0,
+        "question": "index",
+        "random_seed": null,
+        "signs": [
+          -1.0,
+          1.0
+        ],
+        "spans": [
+          [
+            15,
+            271
+          ],
+          [
+            273,
+            529
+          ]
+        ]
+      },
+      {
+        "alpha": 3.5,
+        "clean_label": "B",
+        "clean_margin": 5.1250001336447895,
+        "clean_pref": 5.1250001336447895,
+        "clean_slot": 0,
+        "condition": "sham",
+        "gt_slot": 0,
+        "item_id": "idx-0024-4bd1aa1c1bf3",
+        "layer": 12,
+        "legend_id": "swapped",
+        "n_tokens": 585,
+        "order": [
+          0,
+          1
+        ],
+        "patched_label": "B",
+        "patched_margin": 1.6249999701976776,
+        "patched_pref": 1.6249999701976776,
+        "patched_slot": 0,
+        "query_scene": 0,
+        "question": "index",
+        "random_seed": null,
+        "signs": [
+          -1.0,
+          -1.0
+        ],
+        "spans": [
+          [
+            15,
+            271
+          ],
+          [
+            273,
+            529
+          ]
+        ]
+      },
+      {
+        "alpha": 3.5,
+        "clean_label": "B",
+        "clean_margin": 5.1250001336447895,
+        "clean_pref": 5.1250001336447895,
+        "clean_slot": 0,
+        "condition": "random",
+        "gt_slot": 0,
+        "item_id": "idx-0024-4bd1aa1c1bf3",
+        "layer": 12,
+        "legend_id": "swapped",
+        "n_tokens": 585,
+        "order": [
+          0,
+          1
+        ],
+        "patched_label": "B",
+        "patched_margin": 5.50000012293458,
+        "patched_pref": 5.50000012293458,
+        "patched_slot": 0,
+        "query_scene": 0,
+        "question": "index",
+        "random_seed": 1781600298,
+        "signs": [
+          -1.0,
+          1.0
+        ],
+        "spans": [
+          [
+            15,
+            271
+          ],
+          [
+            273,
+            529
+          ]
+        ]
+      },
+      {
+        "alpha": 3.5,
+        "clean_label": "A",
+        "clean_margin": 4.875000051222742,
+        "clean_pref": -4.875000051222742,
+        "clean_slot": 1,
+        "condition": "index",
+        "gt_slot": 1,
+        "item_id": "idx-0024-4bd1aa1c1bf3",
+        "layer": 12,
+        "legend_id": "swapped",
+        "n_tokens": 584,
+        "order": [
+          0,
+          1
+        ],
+        "patched_label": "B",
+        "patched_margin": 4.250000135041773,
+        "patched_pref": 4.250000135041773,
+        "patched_slot": 0,
+        "query_scene": 1,
+        "question": "index",
+        "random_seed": null,
+        "signs": [
+          -1.0,
+          1.0
+        ],
+        "spans": [
+          [
+            15,
+            271
+          ],
+          [
+            273,
+            529
+          ]
+        ]
+      },
+      {
+        "alpha": 3.5,
+        "clean_label": "A",
+        "clean_margin": 4.875000051222742,
+        "clean_pref": -4.875000051222742,
+        "clean_slot": 1,
+        "condition": "sham",
+        "gt_slot": 1,
+        "item_id": "idx-0024-4bd1aa1c1bf3",
+        "layer": 12,
+        "legend_id": "swapped",
+        "n_tokens": 584,
+        "order": [
+          0,
+          1
+        ],
+        "patched_label": "A",
+        "patched_margin": 1.5000000149011612,
+        "patched_pref": -1.5000000149011612,
+        "patched_slot": 1,
+        "query_scene": 1,
+        "question": "index",
+        "random_seed": null,
+        "signs": [
+          -1.0,
+          -1.0
+        ],
+        "spans": [
+          [
+            15,
+            271
+          ],
+          [
+            273,
+            529
+          ]
+        ]
+      },
+      {
+        "alpha": 3.5,
+        "clean_label": "A",
+        "clean_margin": 4.875000051222742,
+        "clean_pref": -4.875000051222742,
+        "clean_slot": 1,
+        "condition": "random",
+        "gt_slot": 1,
+        "item_id": "idx-0024-4bd1aa1c1bf3",
+        "layer": 12,
+        "legend_id": "swapped",
+        "n_tokens": 584,
+        "order": [
+          0,
+          1
+        ],
+        "patched_label": "A",
+        "patched_margin": 1.2499999403953552,
+        "patched_pref": -1.2499999403953552,
+        "patched_slot": 1,
+        "query_scene": 1,
+        "question": "index",
+        "random_seed": 1781600298,
+        "signs": [
+          -1.0,
+          1.0
+        ],
+        "spans": [
+          [
+            15,
+            271
+          ],
+          [
+            273,
+            529
+          ]
+        ]
+      },
+      {
+        "alpha": 3.5,
+        "clean_label": "A",
+        "clean_margin": 6.9999998833518475,
+        "clean_pref": -6.9999998833518475,
+        "clean_slot": 1,
+        "condition": "index",
+        "gt_slot": 1,
+        "item_id": "idx-0024-4bd1aa1c1bf3",
+        "layer": 12,
+        "legend_id": "swapped",
+        "n_tokens": 585,
+        "order": [
+          1,
+          0
+        ],
+        "patched_label": "B",
+        "patched_margin": 1.8750000149011612,
+        "patched_pref": 1.8750000149011612,
+        "patched_slot": 0,
+        "query_scene": 0,
+        "question": "index",
+        "random_seed": null,
+        "signs": [
+          -1.0,
+          1.0
+        ],
+        "spans": [
+          [
+            15,
+            271
+          ],
+          [
+            273,
+            529
+          ]
+        ]
+      },
+      {
+        "alpha": 3.5,
+        "clean_label": "A",
+        "clean_margin": 6.9999998833518475,
+        "clean_pref": -6.9999998833518475,
+        "clean_slot": 1,
+        "condition": "sham",
+        "gt_slot": 1,
+        "item_id": "idx-0024-4bd1aa1c1bf3",
+        "layer": 12,
+        "legend_id": "swapped",
+        "n_tokens": 585,
+        "order": [
+          1,
+          0
+        ],
+        "patched_label": "A",
+        "patched_margin": 1.9999998956918716,
+        "patched_pref": -1.9999998956918716,
+        "patched_slot": 1,
+        "query_scene": 0,
+        "question": "index",
+        "random_seed": null,
+        "signs": [
+          -1.0,
+          -1.0
+        ],
+        "spans": [
+          [
+            15,
+            271
+          ],
+          [
+            273,
+            529
+          ]
+        ]
+      },
+      {
+        "alpha": 3.5,
+        "clean_label": "A",
+        "clean_margin": 6.9999998833518475,
+        "clean_pref": -6.9999998833518475,
+        "clean_slot": 1,
+        "condition": "random",
+        "gt_slot": 1,
+        "item_id": "idx-0024-4bd1aa1c1bf3",
+        "layer": 12,
+        "legend_id": "swapped",
+        "n_tokens": 585,
+        "order": [
+          1,
+          0
+        ],
+        "patched_label": "A",
+        "patched_margin": 5.875000162981451,
+        "patched_pref": -5.875000162981451,
+        "patched_slot": 1,
+        "query_scene": 0,
+        "question": "index",
+        "random_seed": 1781600298,
+        "signs": [
+          -1.0,
+          1.0
+        ],
+        "spans": [
+          [
+            15,
+            271
+          ],
+          [
+            273,
+            529
+          ]
+        ]
+      },
+      {
+        "alpha": 3.5,
+        "clean_label": "B",
+        "clean_margin": 5.749999767867848,
+        "clean_pref": 5.749999767867848,
+        "clean_slot": 0,
+        "condition": "index",
+        "gt_slot": 0,
+        "item_id": "idx-0024-4bd1aa1c1bf3",
+        "layer": 12,
+        "legend_id": "swapped",
+        "n_tokens": 584,
+        "order": [
+          1,
+          0
+        ],
+        "patched_label": "B",
+        "patched_margin": 1.125,
+        "patched_pref": 1.125,
+        "patched_slot": 0,
+        "query_scene": 1,
+        "question": "index",
+        "random_seed": null,
+        "signs": [
+          -1.0,
+          1.0
+        ],
+        "spans": [
+          [
+            15,
+            271
+          ],
+          [
+            273,
+            529
+          ]
+        ]
+      },
+      {
+        "alpha": 3.5,
+        "clean_label": "B",
+        "clean_margin": 5.749999767867848,
+        "clean_pref": 5.749999767867848,
+        "clean_slot": 0,
+        "condition": "sham",
+        "gt_slot": 0,
+        "item_id": "idx-0024-4bd1aa1c1bf3",
+        "layer": 12,
+        "legend_id": "swapped",
+        "n_tokens": 584,
+        "order": [
+          1,
+          0
+        ],
+        "patched_label": "B",
+        "patched_margin": 3.6249999906867743,
+        "patched_pref": 3.6249999906867743,
+        "patched_slot": 0,
+        "query_scene": 1,
+        "question": "index",
+        "random_seed": null,
+        "signs": [
+          -1.0,
+          -1.0
+        ],
+        "spans": [
+          [
+            15,
+            271
+          ],
+          [
+            273,
+            529
+          ]
+        ]
+      },
+      {
+        "alpha": 3.5,
+        "clean_label": "B",
+        "clean_margin": 5.749999767867848,
+        "clean_pref": 5.749999767867848,
+        "clean_slot": 0,
+        "condition": "random",
+        "gt_slot": 0,
+        "item_id": "idx-0024-4bd1aa1c1bf3",
+        "layer": 12,
+        "legend_id": "swapped",
+        "n_tokens": 584,
+        "order": [
+          1,
+          0
+        ],
+        "patched_label": "B",
+        "patched_margin": 6.249999867985025,
+        "patched_pref": 6.249999867985025,
+        "patched_slot": 0,
+        "query_scene": 1,
+        "question": "index",
+        "random_seed": 1781600298,
+        "signs": [
+          -1.0,
+          1.0
+        ],
+        "spans": [
+          [
+            15,
+            271
+          ],
+          [
+            273,
+            529
+          ]
+        ]
+      },
+      {
+        "alpha": 3.5,
+        "clean_label": "B",
+        "clean_margin": 5.6250001101288944,
+        "clean_pref": 5.6250001101288944,
+        "clean_slot": 0,
+        "condition": "index",
+        "gt_slot": 0,
+        "item_id": "idx-0025-6711c90e0f9a",
+        "layer": 12,
+        "legend_id": "swapped",
+        "n_tokens": 584,
+        "order": [
+          0,
+          1
+        ],
+        "patched_label": "A",
+        "patched_margin": 0.8750000298023224,
+        "patched_pref": -0.8750000298023224,
+        "patched_slot": 1,
+        "query_scene": 0,
+        "question": "index",
+        "random_seed": null,
+        "signs": [
+          -1.0,
+          1.0
+        ],
+        "spans": [
+          [
+            15,
+            271
+          ],
+          [
+            273,
+            529
+          ]
+        ]
+      },
+      {
+        "alpha": 3.5,
+        "clean_label": "B",
+        "clean_margin": 5.6250001101288944,
+        "clean_pref": 5.6250001101288944,
+        "clean_slot": 0,
+        "condition": "sham",
+        "gt_slot": 0,
+        "item_id": "idx-0025-6711c90e0f9a",
+        "layer": 12,
+        "legend_id": "swapped",
+        "n_tokens": 584,
+        "order": [
+          0,
+          1
+        ],
+        "patched_label": "B",
+        "patched_margin": 2.750000052154064,
+        "patched_pref": 2.750000052154064,
+        "patched_slot": 0,
+        "query_scene": 0,
+        "question": "index",
+        "random_seed": null,
+        "signs": [
+          -1.0,
+          -1.0
+        ],
+        "spans": [
+          [
+            15,
+            271
+          ],
+          [
+            273,
+            529
+          ]
+        ]
+      },
+      {
+        "alpha": 3.5,
+        "clean_label": "B",
+        "clean_margin": 5.6250001101288944,
+        "clean_pref": 5.6250001101288944,
+        "clean_slot": 0,
+        "condition": "random",
+        "gt_slot": 0,
+        "item_id": "idx-0025-6711c90e0f9a",
+        "layer": 12,
+        "legend_id": "swapped",
+        "n_tokens": 584,
+        "order": [
+          0,
+          1
+        ],
+        "patched_label": "B",
+        "patched_margin": 5.249999798368663,
+        "patched_pref": 5.249999798368663,
+        "patched_slot": 0,
+        "query_scene": 0,
+        "question": "index",
+        "random_seed": 865365519,
+        "signs": [
+          -1.0,
+          1.0
+        ],
+        "spans": [
+          [
+            15,
+            271
+          ],
+          [
+            273,
+            529
+          ]
+        ]
+      },
+      {
+        "alpha": 3.5,
+        "clean_label": "A",
+        "clean_margin": 6.999999870895408,
+        "clean_pref": -6.999999870895408,
+        "clean_slot": 1,
+        "condition": "index",
+        "gt_slot": 1,
+        "item_id": "idx-0025-6711c90e0f9a",
+        "layer": 12,
+        "legend_id": "swapped",
+        "n_tokens": 584,
+        "order": [
+          0,
+          1
+        ],
+        "patched_label": "B",
+        "patched_margin": 2.1250000670552254,
+        "patched_pref": 2.1250000670552254,
+        "patched_slot": 0,
+        "query_scene": 1,
+        "question": "index",
+        "random_seed": null,
+        "signs": [
+          -1.0,
+          1.0
+        ],
+        "spans": [
+          [
+            15,
+            271
+          ],
+          [
+            273,
+            529
+          ]
+        ]
+      },
+      {
+        "alpha": 3.5,
+        "clean_label": "A",
+        "clean_margin": 6.999999870895408,
+        "clean_pref": -6.999999870895408,
+        "clean_slot": 1,
+        "condition": "sham",
+        "gt_slot": 1,
+        "item_id": "idx-0025-6711c90e0f9a",
+        "layer": 12,
+        "legend_id": "swapped",
+        "n_tokens": 584,
+        "order": [
+          0,
+          1
+        ],
+        "patched_label": "A",
+        "patched_margin": 3.7499999292194843,
+        "patched_pref": -3.7499999292194843,
+        "patched_slot": 1,
+        "query_scene": 1,
+        "question": "index",
+        "random_seed": null,
+        "signs": [
+          -1.0,
+          -1.0
+        ],
+        "spans": [
+          [
+            15,
+            271
+          ],
+          [
+            273,
+            529
+          ]
+        ]
+      },
+      {
+        "alpha": 3.5,
+        "clean_label": "A",
+        "clean_margin": 6.999999870895408,
+        "clean_pref": -6.999999870895408,
+        "clean_slot": 1,
+        "condition": "random",
+        "gt_slot": 1,
+        "item_id": "idx-0025-6711c90e0f9a",
+        "layer": 12,
+        "legend_id": "swapped",
+        "n_tokens": 584,
+        "order": [
+          0,
+          1
+        ],
+        "patched_label": "A",
+        "patched_margin": 5.2499998938292265,
+        "patched_pref": -5.2499998938292265,
+        "patched_slot": 1,
+        "query_scene": 1,
+        "question": "index",
+        "random_seed": 865365519,
+        "signs": [
+          -1.0,
+          1.0
+        ],
+        "spans": [
+          [
+            15,
+            271
+          ],
+          [
+            273,
+            529
+          ]
+        ]
+      },
+      {
+        "alpha": 3.5,
+        "clean_label": "A",
+        "clean_margin": 6.500000226544216,
+        "clean_pref": -6.500000226544216,
+        "clean_slot": 1,
+        "condition": "index",
+        "gt_slot": 1,
+        "item_id": "idx-0025-6711c90e0f9a",
+        "layer": 12,
+        "legend_id": "swapped",
+        "n_tokens": 584,
+        "order": [
+          1,
+          0
+        ],
+        "patched_label": "B",
+        "patched_margin": 2.8750000707805157,
+        "patched_pref": 2.8750000707805157,
+        "patched_slot": 0,
+        "query_scene": 0,
+        "question": "index",
+        "random_seed": null,
+        "signs": [
+          -1.0,
+          1.0
+        ],
+        "spans": [
+          [
+            15,
+            271
+          ],
+          [
+            273,
+            529
+          ]
+        ]
+      },
+      {
+        "alpha": 3.5,
+        "clean_label": "A",
+        "clean_margin": 6.500000226544216,
+        "clean_pref": -6.500000226544216,
+        "clean_slot": 1,
+        "condition": "sham",
+        "gt_slot": 1,
+        "item_id": "idx-0025-6711c90e0f9a",
+        "layer": 12,
+        "legend_id": "swapped",
+        "n_tokens": 584,
+        "order": [
+          1,
+          0
+        ],
+        "patched_label": "A",
+        "patched_margin": 1.2499999701976776,
+        "patched_pref": -1.2499999701976776,
+        "patched_slot": 1,
+        "query_scene": 0,
+        "question": "index",
+        "random_seed": null,
+        "signs": [
+          -1.0,
+          -1.0
+        ],
+        "spans": [
+          [
+            15,
+            271
+          ],
+          [
+            273,
+            529
+          ]
+        ]
+      },
+      {
+        "alpha": 3.5,
+        "clean_label": "A",
+        "clean_margin": 6.500000226544216,
+        "clean_pref": -6.500000226544216,
+        "clean_slot": 1,
+        "condition": "random",
+        "gt_slot": 1,
+        "item_id": "idx-0025-6711c90e0f9a",
+        "layer": 12,
+        "legend_id": "swapped",
+        "n_tokens": 584,
+        "order": [
+          1,
+          0
+        ],
+        "patched_label": "A",
+        "patched_margin": 4.3750000316649675,
+        "patched_pref": -4.3750000316649675,
+        "patched_slot": 1,
+        "query_scene": 0,
+        "question": "index",
+        "random_seed": 865365519,
+        "signs": [
+          -1.0,
+          1.0
+        ],
+        "spans": [
+          [
+            15,
+            271
+          ],
+          [
+            273,
+            529
+          ]
+        ]
+      },
+      {
+        "alpha": 3.5,
+        "clean_label": "B",
+        "clean_margin": 5.749999929685146,
+        "clean_pref": 5.749999929685146,
+        "clean_slot": 0,
+        "condition": "index",
+        "gt_slot": 0,
+        "item_id": "idx-0025-6711c90e0f9a",
+        "layer": 12,
+        "legend_id": "swapped",
+        "n_tokens": 584,
+        "order": [
+          1,
+          0
+        ],
+        "patched_label": "A",
+        "patched_margin": 1.874999925494194,
+        "patched_pref": -1.874999925494194,
+        "patched_slot": 1,
+        "query_scene": 1,
+        "question": "index",
+        "random_seed": null,
+        "signs": [
+          -1.0,
+          1.0
+        ],
+        "spans": [
+          [
+            15,
+            271
+          ],
+          [
+            273,
+            529
+          ]
+        ]
+      },
+      {
+        "alpha": 3.5,
+        "clean_label": "B",
+        "clean_margin": 5.749999929685146,
+        "clean_pref": 5.749999929685146,
+        "clean_slot": 0,
+        "condition": "sham",
+        "gt_slot": 0,
+        "item_id": "idx-0025-6711c90e0f9a",
+        "layer": 12,
+        "legend_id": "swapped",
+        "n_tokens": 584,
+        "order": [
+          1,
+          0
+        ],
+        "patched_label": "B",
+        "patched_margin": 1.7499999850988388,
+        "patched_pref": 1.7499999850988388,
+        "patched_slot": 0,
+        "query_scene": 1,
+        "question": "index",
+        "random_seed": null,
+        "signs": [
+          -1.0,
+          -1.0
+        ],
+        "spans": [
+          [
+            15,
+            271
+          ],
+          [
+            273,
+            529
+          ]
+        ]
+      },
+      {
+        "alpha": 3.5,
+        "clean_label": "B",
+        "clean_margin": 5.749999929685146,
+        "clean_pref": 5.749999929685146,
+        "clean_slot": 0,
+        "condition": "random",
+        "gt_slot": 0,
+        "item_id": "idx-0025-6711c90e0f9a",
+        "layer": 12,
+        "legend_id": "swapped",
+        "n_tokens": 584,
+        "order": [
+          1,
+          0
+        ],
+        "patched_label": "B",
+        "patched_margin": 5.250000087078661,
+        "patched_pref": 5.250000087078661,
+        "patched_slot": 0,
+        "query_scene": 1,
+        "question": "index",
+        "random_seed": 865365519,
+        "signs": [
+          -1.0,
+          1.0
+        ],
+        "spans": [
+          [
+            15,
+            271
+          ],
+          [
+            273,
+            529
+          ]
+        ]
+      }
+    ],
+    "split": {
+      "fit_ids": [
+        "idx-0000-c46f1430a3fe",
+        "idx-0001-53c8d6be6612",
+        "idx-0002-6b9776669b97",
+        "idx-0003-58446163d3d9",
+        "idx-0004-cb42403d64e7",
+        "idx-0005-8394b7b06ac6",
+        "idx-0006-b1a3565fb3bc",
+        "idx-0007-c517d8140d90",
+        "idx-0008-a3d63ec95223",
+        "idx-0009-a4e43b06ba91",
+        "idx-0010-454ffd63681e",
+        "idx-0011-008f0a1d6da1",
+        "idx-0012-dd081ae0eae4",
+        "idx-0013-84f7ba07d50c",
+        "idx-0014-0982e205e160",
+        "idx-0015-0ae00908ef1c",
+        "idx-0016-1bd1273a190d",
+        "idx-0017-227a40ed788b",
+        "idx-0018-01dd041ec10f",
+        "idx-0019-eb34c045eff0",
+        "idx-0020-9d432e1ebb16",
+        "idx-0021-b63190aee682",
+        "idx-0022-8accc1745a3c",
+        "idx-0023-360ca7aba54b"
+      ],
+      "mode": "distinct",
+      "test_ids": [
+        "idx-0024-4bd1aa1c1bf3",
+        "idx-0025-6711c90e0f9a"
+      ]
+    },
+    "stage": 1,
+    "wall_clock_seconds": 11.134419202804565
+  },
+  "payload_hash": "e9a6f15cff0cb6ef2a8e952fb6e9677c4a7dd45c31e7d8dae67ec1ce10dd97bf",
+  "provenance": {
+    "argv": [
+      "run_part_b.py",
+      "--set",
+      "out/sets/distinct-60-fresh-2026-08-18",
+      "--outdir",
+      "out/partB/legend-dose-sanity",
+      "--stage",
+      "1",
+      "--layers",
+      "12",
+      "--alphas",
+      "3.5",
+      "--question",
+      "index",
+      "--legend",
+      "swapped",
+      "--conditions",
+      "index,sham,random",
+      "--limit-test",
+      "2"
+    ],
+    "config": {
+      "alphas": [
+        3.5
+      ],
+      "conditions": [
+        "index",
+        "sham",
+        "random"
+      ],
+      "layers": [
+        12
+      ],
+      "legend": "swapped",
+      "part": "B",
+      "question": "index",
+      "setdir": "out\\sets\\distinct-60-fresh-2026-08-18",
+      "stage": 1,
+      "stub": false
+    },
+    "git": {
+      "commit": "[redacted for release]",
+      "dirty": "[redacted for release]"
+    },
+    "hardware": {
+      "cuda_available": true,
+      "device_name": "[redacted for release]",
+      "executable": "[redacted for release]",
+      "platform": "[redacted for release]"
+    },
+    "libraries": {
+      "PIL": "12.3.0",
+      "numpy": "2.4.6",
+      "python": "3.11.9",
+      "torch": "2.11.0",
+      "transformers": "4.57.6"
+    },
+    "schema_version": "idxbind-artifact-1",
+    "seeds": {
+      "random_control_seed_base": 20260816,
+      "stimulus_seed": 20261118
+    },
+    "written_utc": "[redacted for release]"
+  }
+}
