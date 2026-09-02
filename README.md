@@ -9,12 +9,180 @@ re-derived from the shipped artifacts on a CPU, with no model weights and no net
 `NUMBERS-INDEX.md` maps each reported numeric claim to the artifact and key path that
 produces it.
 
+## For reviewers: start here
+
+You do not need a GPU, model weights, or a network connection to check this work. The
+two fitted direction vectors ship with the repository, and every reported number is
+re-derived from the raw per-cell rows by scripts in this repo. Budget about five minutes
+for the verification path below.
+
+### What is in the box
+
+| component | what it is | needs a GPU? |
+|---|---|---|
+| `experiment-index-binding/` | The main harness. Renders stimuli, fits the rank-one "which picture is which" direction, exchanges it between the two image spans, and runs every control. Contains the `idxbind` package, the Part A–D drivers, three more control batteries, and the shipped artifacts under `out/`. | only to re-run the experiments |
+| `experiment-readout/` | Asks whether that direction is a variable the model *reads* or a perturbation that merely moves the answer. Gradient (`v_grad`), read-aligned/orthogonal decomposition, whitening, necessity and rank-k removal arms. Reuses `idxbind` rather than copying it. | only to re-run the experiments |
+| `experiment-colour/` | A separate, notebook-based colour-steering experiment on Qwen2.5-VL-3B, with its own dataset, results and controls. | only to re-run the experiments |
+| `figures/` | Figure generators. `make_figure.py` holds its values as transcribed constants and reads no artifacts, so it renders a figure but verifies nothing. | no |
+| `KNOWN-ISSUES.md` | Declared defects and gaps, written by us. Read this before drawing conclusions. | — |
+| `NUMBERS-INDEX.md` | Every reported numeric claim mapped to the artifact and key path that produces it. | — |
+
+**Do not rename `experiment-index-binding/` or `experiment-readout/`.** The readout
+component locates its sibling by a literal path in `readout/_paths.py`; renaming either
+directory breaks every readout command with a missing-sibling error.
+
+### Setup
+
+```
+python3 -m venv .venv
+.venv/bin/pip install -r requirements.txt
+```
+
+A **CPU-only build of torch is sufficient** for everything in "Verify the numbers" and
+"Run the tests" below. A CUDA build is needed only to re-run the experiments themselves;
+the capability check in `idxbind/model.py` deliberately refuses to load a model without a
+visible CUDA device, so a CPU install failing that check is expected, not a bug.
+
+`transformers` major version 4 is mandatory and enforced at runtime. On 5.x the hooks
+silently attach to the wrong modules and return a plausible wrong number instead of
+raising, which is why the pin exists.
+
+### Verify the numbers (CPU, no weights, no network)
+
+Each command must be run **from the component directory it names**. Every one of these
+re-derives its numbers from the raw `cells.jsonl` rows and the shipped `.pt` vectors
+rather than reading back a stored summary, and exits non-zero on any mismatch.
+
+```
+cd experiment-index-binding
+python verify_numbers.py out/partA/main/part_a.json \
+    out/partB/main/part_b.json out/partB/main-stage2/part_b.json \
+    out/partB/main/analysis.json out/partB/main/stage1.json \
+    out/partC/main/part_c.json
+```
+Expect `checks passed: 2026` and `checks failed: 0`.
+
+```
+cd experiment-index-binding
+python verify_batteries.py
+```
+Expect `8605 checks run, 8605 passed, 0 failed`.
+
+```
+cd experiment-readout
+python verify.py --grad out/gradient --decompose out/decomposition --whiten out/whitening
+```
+Expect `checks passed: 262` and `ALL CHECKS PASSED`.
+
+Two more CPU-only checks: `python verify_tonight.py` from `experiment-index-binding/`
+checks every number reported in prose against the raw artifacts, and
+`python numbers_index_loads.py` from anywhere re-runs every load behind
+`NUMBERS-INDEX.md`, printing each value beside its label.
+
+**Three things that will trip you up:**
+
+- `verify_numbers.py` takes artifact **files**; `verify.py` takes output **directories**.
+- **Check counts are per argument list.** A shorter list is not a failure, it is a
+  smaller number. `2026` belongs to exactly the six files above. Passing
+  `stage1.json` where `part_b.json` belongs returns `1953`, a plausible number for the
+  wrong input, so copy the paths rather than retyping them. The full table of expected
+  counts per invocation is in "Verifying the shipped artifacts" below.
+- `verify_numbers.py` does **not** fail when run from the wrong working directory once
+  `idxbind` is importable — it resolves paths anyway and prints a correct-looking count.
+  Set the directory yourself.
+
+### Run the tests
+
+All three suites are CPU-only and run against a stub model, so none needs a GPU or any
+weights. Each must be invoked from its component directory, because each suite's
+`conftest.py` is what puts the component root on `sys.path`.
+
+```
+cd experiment-index-binding && python -m pytest tests -q             # 3 failed, 221 passed, 1 skipped
+cd experiment-index-binding && python -m pytest cputests-family -q   # 231 passed, after the prerequisites below
+cd experiment-readout       && python -m pytest cputests -q          # 1 failed, 89 passed
+```
+
+**The four failures are expected and must not be "fixed".**
+
+```
+tests/test_positions.py::test_gate_pinned_sources_are_byte_identical
+tests/test_positions.py::test_gate_patch_directional_source_is_unchanged
+tests/test_sublayer.py::test_layer_level_function_source_is_byte_identical
+cputests/test_necessity.py::test_additive_path_source_is_unchanged[patch_directional]
+```
+
+Each pins a SHA-256 of source *text* against a digest recorded on the build machine.
+Preparing this release rewrote comments and docstrings, so the digests differ while the
+executable code is unchanged. **Do not repin the digests.** A failure in any *other* test
+is a real regression.
+
+`cputests-family` has two prerequisites, and without them a large part of it skips or
+errors rather than passing:
+
+1. **The stimulus images must be rendered first.** Only `manifest.jsonl` and `split.json`
+   ship per set; no PNGs do. Render them with `python -m idxbind.stimuli` as described in
+   "Step 1" below. On a fresh clone, before that step, this suite reports 4 failures and
+   17 errors — including a payload-hash test that fails on a subprocess return code
+   before any hash is compared. That is a missing prerequisite, not a corrupted artifact.
+2. **Four non-Qwen processors must be cached locally** — `llava-hf/llava-1.5-7b-hf`,
+   `llava-hf/llava-onevision-qwen2-7b-ov-hf`, `HuggingFaceTB/SmolVLM2-2.2B-Instruct`,
+   and `HuggingFaceM4/Idefics3-8B-Llama3`. Only the config, tokeniser and processor JSON
+   are loaded; **no model weights are downloaded**. Without them those tests skip
+   cleanly and `231 passed` is unreachable.
+
+There is also an end-to-end rehearsal, `bash cpu_rehearsal.sh` from
+`experiment-index-binding/`, which runs the whole documented sequence against a stub
+backend at tiny item counts. Everything it writes is stamped `model_id STUB-random-init`
+and is evidence of nothing; it exists to catch path and flag errors in seconds.
+
+### What you cannot run from this repository alone
+
+- **Anything that loads a model.** Weights are not included; download
+  `Qwen/Qwen2-VL-7B-Instruct` with standard Hugging Face tooling first.
+- **The cross-image transfer step** (`run_part_c.py`). Its stimulus set comes from a
+  separate generator that is not part of this bundle, and its manifest path reads
+  `[redacted for release]` in the shipped artifact. Its measured rows and verdicts are
+  all present and all verify; what is absent is the pointer to the source images.
+- **The stimulus images**, until you render them. They are reproducible from the shipped
+  manifests, which is why the pixels are not tracked.
+
+### Before you re-run anything
+
+- **`--seed` is effectively mandatory** for `idxbind.stimuli`. Three of the four shipped
+  sets were not built with the default seed. Omitting it overwrites a shipped manifest
+  with a different item sample that no artifact describes, and the verifiers then
+  re-derive against inputs no run ever used. Read each set's seed from its own
+  `out/sets/<name>/split.json` and pass it back, or render into a scratch directory.
+- **Eight-digit integers in configs and manifests are seeds, not dates.** Long digit runs
+  inside `cells.jsonl` are usually the middle of a float. Never renumber or bulk-rewrite
+  them; changing a seed silently changes which items are sampled and which land in the
+  fit half.
+- **Three scripts are not read-only.** `summarize_energy_matched.py` and
+  `summarize_matched_energy.py` write into `out/`, and `mutation_test_sublayer.py` edits
+  production source in place while it runs. `restamp.py` is a one-off migration for
+  artifacts hashed under a superseded rule; a reviewer should never need it.
+
+### How to read a result
+
+Read the verdict block first, to see what the run itself claims. Then read the
+per-condition table cell by cell, to see whether the controls are silent where they
+should be silent — **a rate is only interpretable next to its own controls at the same
+layer and magnitude**, so never read the effect column alone. Then, for anything load
+bearing, read the raw rows.
+
+Every automated verdict is written into a field named `auto_verdict_hint` and is a hint,
+never the answer. Rates are computed per item and aggregated with bias-corrected and
+accelerated bootstrap intervals over **items**, not over cells, and a cell only enters a
+flip denominator if its unperturbed run was correct.
+
 ## Repository layout
 
 | path | contents |
 |---|---|
 | `experiment-index-binding/` | the main harness: stimulus generator, drivers, controls, tests, shipped artifacts under `out/` |
 | `experiment-readout/` | the read alignment component: gradient, decomposition, whitening, removal arms, its own tests and `out/` |
+| `experiment-colour/` | the colour-steering experiment: notebooks, dataset, results and controls |
 | `figures/` | the summary figure script |
 | `NUMBERS-INDEX.md` | every reported numeric claim mapped to the artifact and key path that produces it |
 | `KNOWN-ISSUES.md` | declared defects and gaps |

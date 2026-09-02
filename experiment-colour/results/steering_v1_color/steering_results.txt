@@ -1,0 +1,1891 @@
+============================================================
+FULL STEERING EXPERIMENT
+============================================================
+Pairs: 60
+Layers: [27, 29, 31]
+Strengths: [-2.0, -1.0, 0.0, 1.0, 2.0]
+Queries per condition: 2
+Total forward passes: 1800
+
+Data verification passed.
+
+Checking images...
+All required images found.
+
+Starting new experiment.
+Layer 27: vector norm = 12.861114
+Layer 29: vector norm = 15.940026
+Layer 31: vector norm = 21.141514
+
+
+============================================================
+[1/60] PAIR 000025
+============================================================
+
+Layer 27
+  Strength -2.0 | A gap=-3.828 | B gap=-5.547
+  Strength -1.0 | A gap=-1.547 | B gap=-4.000
+  Strength +0.0 | A gap=+0.750 | B gap=-1.641
+  Strength +1.0 | A gap=+2.625 | B gap=+0.828
+  Strength +2.0 | A gap=+3.891 | B gap=+2.750
+
+Layer 29
+  Strength -2.0 | A gap=-4.344 | B gap=-6.172
+  Strength -1.0 | A gap=-1.781 | B gap=-4.297
+  Strength +0.0 | A gap=+0.750 | B gap=-1.641
+  Strength +1.0 | A gap=+2.844 | B gap=+1.047
+  Strength +2.0 | A gap=+4.219 | B gap=+3.094
+
+Layer 31
+  Strength -2.0 | A gap=-3.938 | B gap=-6.219
+  Strength -1.0 | A gap=-1.469 | B gap=-4.141
+  Strength +0.0 | A gap=+0.750 | B gap=-1.641
+  Strength +1.0 | A gap=+2.969 | B gap=+0.750
+  Strength +2.0 | A gap=+4.969 | B gap=+3.094
+
+CHECKPOINT SAVED
+Completed: 1/60
+Pair time: 0.17 min
+Estimated remaining: 10.3 min
+
+
+============================================================
+[2/60] PAIR 000034
+============================================================
+
+Layer 27
+  Strength -2.0 | A gap=-4.125 | B gap=-5.453
+  Strength -1.0 | A gap=-2.109 | B gap=-3.906
+  Strength +0.0 | A gap=+0.000 | B gap=-1.516
+  Strength +1.0 | A gap=+1.781 | B gap=+0.906
+  Strength +2.0 | A gap=+3.062 | B gap=+2.781
+
+Layer 29
+  Strength -2.0 | A gap=-4.578 | B gap=-6.094
+  Strength -1.0 | A gap=-2.312 | B gap=-4.219
+  Strength +0.0 | A gap=+0.000 | B gap=-1.516
+  Strength +1.0 | A gap=+1.969 | B gap=+1.109
+  Strength +2.0 | A gap=+3.344 | B gap=+3.125
+
+Layer 31
+  Strength -2.0 | A gap=-4.531 | B gap=-6.047
+  Strength -1.0 | A gap=-2.188 | B gap=-3.922
+  Strength +0.0 | A gap=+0.000 | B gap=-1.516
+  Strength +1.0 | A gap=+2.094 | B gap=+0.703
+  Strength +2.0 | A gap=+4.047 | B gap=+2.906
+
+CHECKPOINT SAVED
+Completed: 2/60
+Pair time: 0.17 min
+Estimated remaining: 10.1 min
+
+
+============================================================
+[3/60] PAIR 000039
+============================================================
+
+Layer 27
+  Strength -2.0 | A gap=-3.938 | B gap=-5.172
+  Strength -1.0 | A gap=-1.750 | B gap=-3.359
+  Strength +0.0 | A gap=+0.484 | B gap=-1.000
+  Strength +1.0 | A gap=+2.250 | B gap=+1.109
+  Strength +2.0 | A gap=+3.438 | B gap=+2.703
+
+Layer 29
+  Strength -2.0 | A gap=-4.578 | B gap=-5.844
+  Strength -1.0 | A gap=-2.016 | B gap=-3.672
+  Strength +0.0 | A gap=+0.484 | B gap=-1.000
+  Strength +1.0 | A gap=+2.469 | B gap=+1.359
+  Strength +2.0 | A gap=+3.812 | B gap=+3.141
+
+Layer 31
+  Strength -2.0 | A gap=-4.281 | B gap=-5.766
+  Strength -1.0 | A gap=-1.766 | B gap=-3.438
+  Strength +0.0 | A gap=+0.484 | B gap=-1.000
+  Strength +1.0 | A gap=+2.656 | B gap=+1.188
+  Strength +2.0 | A gap=+4.656 | B gap=+3.391
+
+CHECKPOINT SAVED
+Completed: 3/60
+Pair time: 0.17 min
+Estimated remaining: 9.9 min
+
+
+============================================================
+[4/60] PAIR 000050
+============================================================
+
+Layer 27
+  Strength -2.0 | A gap=-3.672 | B gap=-5.375
+  Strength -1.0 | A gap=-1.469 | B gap=-3.797
+  Strength +0.0 | A gap=+0.594 | B gap=-1.547
+  Strength +1.0 | A gap=+2.281 | B gap=+0.656
+  Strength +2.0 | A gap=+3.438 | B gap=+2.500
+
+Layer 29
+  Strength -2.0 | A gap=-4.156 | B gap=-6.062
+  Strength -1.0 | A gap=-1.656 | B gap=-4.078
+  Strength +0.0 | A gap=+0.594 | B gap=-1.547
+  Strength +1.0 | A gap=+2.438 | B gap=+0.859
+  Strength +2.0 | A gap=+3.719 | B gap=+2.844
+
+Layer 31
+  Strength -2.0 | A gap=-3.703 | B gap=-6.047
+  Strength -1.0 | A gap=-1.391 | B gap=-3.844
+  Strength +0.0 | A gap=+0.594 | B gap=-1.547
+  Strength +1.0 | A gap=+2.531 | B gap=+0.438
+  Strength +2.0 | A gap=+4.422 | B gap=+2.406
+
+CHECKPOINT SAVED
+Completed: 4/60
+Pair time: 0.17 min
+Estimated remaining: 9.7 min
+
+
+============================================================
+[5/60] PAIR 000054
+============================================================
+
+Layer 27
+  Strength -2.0 | A gap=-3.609 | B gap=-5.516
+  Strength -1.0 | A gap=-1.406 | B gap=-4.062
+  Strength +0.0 | A gap=+0.703 | B gap=-1.797
+  Strength +1.0 | A gap=+2.344 | B gap=+0.688
+  Strength +2.0 | A gap=+3.469 | B gap=+2.703
+
+Layer 29
+  Strength -2.0 | A gap=-4.094 | B gap=-6.266
+  Strength -1.0 | A gap=-1.625 | B gap=-4.406
+  Strength +0.0 | A gap=+0.703 | B gap=-1.797
+  Strength +1.0 | A gap=+2.562 | B gap=+0.922
+  Strength +2.0 | A gap=+3.828 | B gap=+3.094
+
+Layer 31
+  Strength -2.0 | A gap=-3.828 | B gap=-6.375
+  Strength -1.0 | A gap=-1.438 | B gap=-4.297
+  Strength +0.0 | A gap=+0.703 | B gap=-1.797
+  Strength +1.0 | A gap=+2.781 | B gap=+0.609
+  Strength +2.0 | A gap=+4.703 | B gap=+3.016
+
+CHECKPOINT SAVED
+Completed: 5/60
+Pair time: 0.18 min
+Estimated remaining: 9.6 min
+
+
+============================================================
+[6/60] PAIR 000077
+============================================================
+
+Layer 27
+  Strength -2.0 | A gap=-3.750 | B gap=-5.453
+  Strength -1.0 | A gap=-1.516 | B gap=-4.094
+  Strength +0.0 | A gap=+0.672 | B gap=-1.906
+  Strength +1.0 | A gap=+2.422 | B gap=+0.484
+  Strength +2.0 | A gap=+3.547 | B gap=+2.484
+
+Layer 29
+  Strength -2.0 | A gap=-4.188 | B gap=-6.109
+  Strength -1.0 | A gap=-1.703 | B gap=-4.375
+  Strength +0.0 | A gap=+0.672 | B gap=-1.906
+  Strength +1.0 | A gap=+2.609 | B gap=+0.703
+  Strength +2.0 | A gap=+3.891 | B gap=+2.859
+
+Layer 31
+  Strength -2.0 | A gap=-3.672 | B gap=-6.156
+  Strength -1.0 | A gap=-1.375 | B gap=-4.219
+  Strength +0.0 | A gap=+0.672 | B gap=-1.906
+  Strength +1.0 | A gap=+2.719 | B gap=+0.281
+  Strength +2.0 | A gap=+4.594 | B gap=+2.422
+
+CHECKPOINT SAVED
+Completed: 6/60
+Pair time: 0.17 min
+Estimated remaining: 9.4 min
+
+
+============================================================
+[7/60] PAIR 000086
+============================================================
+
+Layer 27
+  Strength -2.0 | A gap=-3.828 | B gap=-5.375
+  Strength -1.0 | A gap=-1.547 | B gap=-3.734
+  Strength +0.0 | A gap=+0.734 | B gap=-1.266
+  Strength +1.0 | A gap=+2.500 | B gap=+1.156
+  Strength +2.0 | A gap=+3.641 | B gap=+3.016
+
+Layer 29
+  Strength -2.0 | A gap=-4.281 | B gap=-6.000
+  Strength -1.0 | A gap=-1.734 | B gap=-4.000
+  Strength +0.0 | A gap=+0.734 | B gap=-1.266
+  Strength +1.0 | A gap=+2.703 | B gap=+1.344
+  Strength +2.0 | A gap=+3.969 | B gap=+3.297
+
+Layer 31
+  Strength -2.0 | A gap=-4.000 | B gap=-5.859
+  Strength -1.0 | A gap=-1.547 | B gap=-3.688
+  Strength +0.0 | A gap=+0.734 | B gap=-1.266
+  Strength +1.0 | A gap=+2.969 | B gap=+0.953
+  Strength +2.0 | A gap=+4.922 | B gap=+3.156
+
+CHECKPOINT SAVED
+Completed: 7/60
+Pair time: 0.17 min
+Estimated remaining: 9.2 min
+
+
+============================================================
+[8/60] PAIR 000114
+============================================================
+
+Layer 27
+  Strength -2.0 | A gap=-3.672 | B gap=-5.469
+  Strength -1.0 | A gap=-1.250 | B gap=-3.891
+  Strength +0.0 | A gap=+1.000 | B gap=-1.609
+  Strength +1.0 | A gap=+2.688 | B gap=+0.672
+  Strength +2.0 | A gap=+3.812 | B gap=+2.422
+
+Layer 29
+  Strength -2.0 | A gap=-4.250 | B gap=-6.141
+  Strength -1.0 | A gap=-1.531 | B gap=-4.203
+  Strength +0.0 | A gap=+1.000 | B gap=-1.609
+  Strength +1.0 | A gap=+2.969 | B gap=+0.953
+  Strength +2.0 | A gap=+4.234 | B gap=+2.906
+
+Layer 31
+  Strength -2.0 | A gap=-3.453 | B gap=-6.156
+  Strength -1.0 | A gap=-1.109 | B gap=-4.031
+  Strength +0.0 | A gap=+1.000 | B gap=-1.609
+  Strength +1.0 | A gap=+3.094 | B gap=+0.672
+  Strength +2.0 | A gap=+4.984 | B gap=+2.922
+
+CHECKPOINT SAVED
+Completed: 8/60
+Pair time: 0.17 min
+Estimated remaining: 9.0 min
+
+
+============================================================
+[9/60] PAIR 000175
+============================================================
+
+Layer 27
+  Strength -2.0 | A gap=-4.047 | B gap=-5.266
+  Strength -1.0 | A gap=-1.812 | B gap=-3.797
+  Strength +0.0 | A gap=+0.469 | B gap=-1.672
+  Strength +1.0 | A gap=+2.328 | B gap=+0.547
+  Strength +2.0 | A gap=+3.578 | B gap=+2.469
+
+Layer 29
+  Strength -2.0 | A gap=-4.406 | B gap=-5.875
+  Strength -1.0 | A gap=-1.938 | B gap=-4.062
+  Strength +0.0 | A gap=+0.469 | B gap=-1.672
+  Strength +1.0 | A gap=+2.469 | B gap=+0.750
+  Strength +2.0 | A gap=+3.797 | B gap=+2.766
+
+Layer 31
+  Strength -2.0 | A gap=-3.797 | B gap=-5.984
+  Strength -1.0 | A gap=-1.531 | B gap=-3.922
+  Strength +0.0 | A gap=+0.469 | B gap=-1.672
+  Strength +1.0 | A gap=+2.422 | B gap=+0.391
+  Strength +2.0 | A gap=+4.281 | B gap=+2.453
+
+CHECKPOINT SAVED
+Completed: 9/60
+Pair time: 0.17 min
+Estimated remaining: 8.9 min
+
+
+============================================================
+[10/60] PAIR 000185
+============================================================
+
+Layer 27
+  Strength -2.0 | A gap=-4.109 | B gap=-5.750
+  Strength -1.0 | A gap=-1.766 | B gap=-4.312
+  Strength +0.0 | A gap=+0.594 | B gap=-2.031
+  Strength +1.0 | A gap=+2.516 | B gap=+0.438
+  Strength +2.0 | A gap=+3.750 | B gap=+2.484
+
+Layer 29
+  Strength -2.0 | A gap=-4.391 | B gap=-6.422
+  Strength -1.0 | A gap=-1.875 | B gap=-4.594
+  Strength +0.0 | A gap=+0.594 | B gap=-2.031
+  Strength +1.0 | A gap=+2.688 | B gap=+0.672
+  Strength +2.0 | A gap=+4.109 | B gap=+2.969
+
+Layer 31
+  Strength -2.0 | A gap=-3.906 | B gap=-6.672
+  Strength -1.0 | A gap=-1.531 | B gap=-4.531
+  Strength +0.0 | A gap=+0.594 | B gap=-2.031
+  Strength +1.0 | A gap=+2.719 | B gap=+0.297
+  Strength +2.0 | A gap=+4.734 | B gap=+2.641
+
+CHECKPOINT SAVED
+Completed: 10/60
+Pair time: 0.17 min
+Estimated remaining: 8.7 min
+
+
+============================================================
+[11/60] PAIR 000203
+============================================================
+
+Layer 27
+  Strength -2.0 | A gap=-3.766 | B gap=-4.812
+  Strength -1.0 | A gap=-1.625 | B gap=-3.250
+  Strength +0.0 | A gap=+0.547 | B gap=-1.141
+  Strength +1.0 | A gap=+2.266 | B gap=+0.953
+  Strength +2.0 | A gap=+3.422 | B gap=+2.609
+
+Layer 29
+  Strength -2.0 | A gap=-4.172 | B gap=-5.406
+  Strength -1.0 | A gap=-1.781 | B gap=-3.484
+  Strength +0.0 | A gap=+0.547 | B gap=-1.141
+  Strength +1.0 | A gap=+2.438 | B gap=+1.125
+  Strength +2.0 | A gap=+3.672 | B gap=+2.891
+
+Layer 31
+  Strength -2.0 | A gap=-3.906 | B gap=-5.469
+  Strength -1.0 | A gap=-1.594 | B gap=-3.359
+  Strength +0.0 | A gap=+0.547 | B gap=-1.141
+  Strength +1.0 | A gap=+2.641 | B gap=+0.938
+  Strength +2.0 | A gap=+4.562 | B gap=+2.984
+
+CHECKPOINT SAVED
+Completed: 11/60
+Pair time: 0.17 min
+Estimated remaining: 8.5 min
+
+
+============================================================
+[12/60] PAIR 000222
+============================================================
+
+Layer 27
+  Strength -2.0 | A gap=-3.641 | B gap=-4.859
+  Strength -1.0 | A gap=-1.484 | B gap=-3.266
+  Strength +0.0 | A gap=+0.625 | B gap=-1.156
+  Strength +1.0 | A gap=+2.281 | B gap=+0.953
+  Strength +2.0 | A gap=+3.422 | B gap=+2.656
+
+Layer 29
+  Strength -2.0 | A gap=-4.016 | B gap=-5.500
+  Strength -1.0 | A gap=-1.641 | B gap=-3.531
+  Strength +0.0 | A gap=+0.625 | B gap=-1.156
+  Strength +1.0 | A gap=+2.438 | B gap=+1.172
+  Strength +2.0 | A gap=+3.641 | B gap=+2.969
+
+Layer 31
+  Strength -2.0 | A gap=-3.781 | B gap=-5.656
+  Strength -1.0 | A gap=-1.453 | B gap=-3.484
+  Strength +0.0 | A gap=+0.625 | B gap=-1.156
+  Strength +1.0 | A gap=+2.625 | B gap=+1.062
+  Strength +2.0 | A gap=+4.484 | B gap=+3.203
+
+CHECKPOINT SAVED
+Completed: 12/60
+Pair time: 0.17 min
+Estimated remaining: 8.3 min
+
+
+============================================================
+[13/60] PAIR 000265
+============================================================
+
+Layer 27
+  Strength -2.0 | A gap=-3.719 | B gap=-5.359
+  Strength -1.0 | A gap=-1.422 | B gap=-3.656
+  Strength +0.0 | A gap=+0.797 | B gap=-1.156
+  Strength +1.0 | A gap=+2.531 | B gap=+1.328
+  Strength +2.0 | A gap=+3.688 | B gap=+3.188
+
+Layer 29
+  Strength -2.0 | A gap=-4.250 | B gap=-6.156
+  Strength -1.0 | A gap=-1.641 | B gap=-3.984
+  Strength +0.0 | A gap=+0.797 | B gap=-1.156
+  Strength +1.0 | A gap=+2.734 | B gap=+1.562
+  Strength +2.0 | A gap=+4.031 | B gap=+3.594
+
+Layer 31
+  Strength -2.0 | A gap=-4.000 | B gap=-6.156
+  Strength -1.0 | A gap=-1.469 | B gap=-3.766
+  Strength +0.0 | A gap=+0.797 | B gap=-1.156
+  Strength +1.0 | A gap=+2.984 | B gap=+1.266
+  Strength +2.0 | A gap=+4.953 | B gap=+3.656
+
+CHECKPOINT SAVED
+Completed: 13/60
+Pair time: 0.17 min
+Estimated remaining: 8.1 min
+
+
+============================================================
+[14/60] PAIR 000299
+============================================================
+
+Layer 27
+  Strength -2.0 | A gap=-4.156 | B gap=-5.562
+  Strength -1.0 | A gap=-1.797 | B gap=-4.031
+  Strength +0.0 | A gap=+0.531 | B gap=-1.703
+  Strength +1.0 | A gap=+2.406 | B gap=+0.703
+  Strength +2.0 | A gap=+3.688 | B gap=+2.656
+
+Layer 29
+  Strength -2.0 | A gap=-4.500 | B gap=-6.266
+  Strength -1.0 | A gap=-1.969 | B gap=-4.344
+  Strength +0.0 | A gap=+0.531 | B gap=-1.703
+  Strength +1.0 | A gap=+2.625 | B gap=+0.953
+  Strength +2.0 | A gap=+4.078 | B gap=+3.109
+
+Layer 31
+  Strength -2.0 | A gap=-4.156 | B gap=-6.453
+  Strength -1.0 | A gap=-1.672 | B gap=-4.219
+  Strength +0.0 | A gap=+0.531 | B gap=-1.703
+  Strength +1.0 | A gap=+2.734 | B gap=+0.641
+  Strength +2.0 | A gap=+4.781 | B gap=+2.984
+
+CHECKPOINT SAVED
+Completed: 14/60
+Pair time: 0.17 min
+Estimated remaining: 8.0 min
+
+
+============================================================
+[15/60] PAIR 000335
+============================================================
+
+Layer 27
+  Strength -2.0 | A gap=-3.859 | B gap=-5.375
+  Strength -1.0 | A gap=-1.766 | B gap=-3.859
+  Strength +0.0 | A gap=+0.406 | B gap=-1.453
+  Strength +1.0 | A gap=+2.172 | B gap=+1.172
+  Strength +2.0 | A gap=+3.359 | B gap=+3.109
+
+Layer 29
+  Strength -2.0 | A gap=-4.234 | B gap=-6.016
+  Strength -1.0 | A gap=-1.922 | B gap=-4.125
+  Strength +0.0 | A gap=+0.406 | B gap=-1.453
+  Strength +1.0 | A gap=+2.328 | B gap=+1.344
+  Strength +2.0 | A gap=+3.594 | B gap=+3.422
+
+Layer 31
+  Strength -2.0 | A gap=-4.531 | B gap=-6.234
+  Strength -1.0 | A gap=-1.984 | B gap=-4.078
+  Strength +0.0 | A gap=+0.406 | B gap=-1.453
+  Strength +1.0 | A gap=+2.672 | B gap=+1.125
+  Strength +2.0 | A gap=+4.672 | B gap=+3.594
+
+CHECKPOINT SAVED
+Completed: 15/60
+Pair time: 0.17 min
+Estimated remaining: 7.8 min
+
+
+============================================================
+[16/60] PAIR 000337
+============================================================
+
+Layer 27
+  Strength -2.0 | A gap=-3.984 | B gap=-5.406
+  Strength -1.0 | A gap=-1.703 | B gap=-3.906
+  Strength +0.0 | A gap=+0.547 | B gap=-1.703
+  Strength +1.0 | A gap=+2.406 | B gap=+0.562
+  Strength +2.0 | A gap=+3.656 | B gap=+2.516
+
+Layer 29
+  Strength -2.0 | A gap=-4.312 | B gap=-6.109
+  Strength -1.0 | A gap=-1.812 | B gap=-4.203
+  Strength +0.0 | A gap=+0.547 | B gap=-1.703
+  Strength +1.0 | A gap=+2.562 | B gap=+0.750
+  Strength +2.0 | A gap=+3.953 | B gap=+2.891
+
+Layer 31
+  Strength -2.0 | A gap=-3.844 | B gap=-6.312
+  Strength -1.0 | A gap=-1.500 | B gap=-4.109
+  Strength +0.0 | A gap=+0.547 | B gap=-1.703
+  Strength +1.0 | A gap=+2.578 | B gap=+0.422
+  Strength +2.0 | A gap=+4.531 | B gap=+2.609
+
+CHECKPOINT SAVED
+Completed: 16/60
+Pair time: 0.17 min
+Estimated remaining: 7.6 min
+
+
+============================================================
+[17/60] PAIR 000351
+============================================================
+
+Layer 27
+  Strength -2.0 | A gap=-4.109 | B gap=-6.000
+  Strength -1.0 | A gap=-1.969 | B gap=-4.594
+  Strength +0.0 | A gap=+0.266 | B gap=-2.219
+  Strength +1.0 | A gap=+2.047 | B gap=+0.484
+  Strength +2.0 | A gap=+3.312 | B gap=+2.656
+
+Layer 29
+  Strength -2.0 | A gap=-4.516 | B gap=-6.672
+  Strength -1.0 | A gap=-2.141 | B gap=-4.891
+  Strength +0.0 | A gap=+0.266 | B gap=-2.219
+  Strength +1.0 | A gap=+2.250 | B gap=+0.750
+  Strength +2.0 | A gap=+3.609 | B gap=+3.094
+
+Layer 31
+  Strength -2.0 | A gap=-4.531 | B gap=-6.875
+  Strength -1.0 | A gap=-2.031 | B gap=-4.844
+  Strength +0.0 | A gap=+0.266 | B gap=-2.219
+  Strength +1.0 | A gap=+2.453 | B gap=+0.375
+  Strength +2.0 | A gap=+4.484 | B gap=+2.875
+
+CHECKPOINT SAVED
+Completed: 17/60
+Pair time: 0.17 min
+Estimated remaining: 7.4 min
+
+
+============================================================
+[18/60] PAIR 000355
+============================================================
+
+Layer 27
+  Strength -2.0 | A gap=-3.703 | B gap=-5.703
+  Strength -1.0 | A gap=-1.453 | B gap=-4.203
+  Strength +0.0 | A gap=+0.703 | B gap=-1.844
+  Strength +1.0 | A gap=+2.391 | B gap=+0.719
+  Strength +2.0 | A gap=+3.516 | B gap=+2.688
+
+Layer 29
+  Strength -2.0 | A gap=-4.109 | B gap=-6.406
+  Strength -1.0 | A gap=-1.641 | B gap=-4.531
+  Strength +0.0 | A gap=+0.703 | B gap=-1.844
+  Strength +1.0 | A gap=+2.594 | B gap=+0.984
+  Strength +2.0 | A gap=+3.859 | B gap=+3.141
+
+Layer 31
+  Strength -2.0 | A gap=-4.125 | B gap=-6.625
+  Strength -1.0 | A gap=-1.578 | B gap=-4.516
+  Strength +0.0 | A gap=+0.703 | B gap=-1.844
+  Strength +1.0 | A gap=+2.891 | B gap=+0.812
+  Strength +2.0 | A gap=+4.828 | B gap=+3.344
+
+CHECKPOINT SAVED
+Completed: 18/60
+Pair time: 0.17 min
+Estimated remaining: 7.2 min
+
+
+============================================================
+[19/60] PAIR 000365
+============================================================
+
+Layer 27
+  Strength -2.0 | A gap=-3.859 | B gap=-5.453
+  Strength -1.0 | A gap=-1.766 | B gap=-3.797
+  Strength +0.0 | A gap=+0.328 | B gap=-1.328
+  Strength +1.0 | A gap=+2.016 | B gap=+1.172
+  Strength +2.0 | A gap=+3.188 | B gap=+3.047
+
+Layer 29
+  Strength -2.0 | A gap=-4.219 | B gap=-6.078
+  Strength -1.0 | A gap=-1.906 | B gap=-4.047
+  Strength +0.0 | A gap=+0.328 | B gap=-1.328
+  Strength +1.0 | A gap=+2.156 | B gap=+1.375
+  Strength +2.0 | A gap=+3.422 | B gap=+3.359
+
+Layer 31
+  Strength -2.0 | A gap=-4.438 | B gap=-6.266
+  Strength -1.0 | A gap=-1.922 | B gap=-4.000
+  Strength +0.0 | A gap=+0.328 | B gap=-1.328
+  Strength +1.0 | A gap=+2.469 | B gap=+1.250
+  Strength +2.0 | A gap=+4.438 | B gap=+3.703
+
+CHECKPOINT SAVED
+Completed: 19/60
+Pair time: 0.17 min
+Estimated remaining: 7.1 min
+
+
+============================================================
+[20/60] PAIR 000370
+============================================================
+
+Layer 27
+  Strength -2.0 | A gap=-3.719 | B gap=-5.344
+  Strength -1.0 | A gap=-1.500 | B gap=-3.578
+  Strength +0.0 | A gap=+0.672 | B gap=-1.062
+  Strength +1.0 | A gap=+2.375 | B gap=+1.312
+  Strength +2.0 | A gap=+3.547 | B gap=+3.016
+
+Layer 29
+  Strength -2.0 | A gap=-4.156 | B gap=-5.969
+  Strength -1.0 | A gap=-1.688 | B gap=-3.859
+  Strength +0.0 | A gap=+0.672 | B gap=-1.062
+  Strength +1.0 | A gap=+2.562 | B gap=+1.531
+  Strength +2.0 | A gap=+3.797 | B gap=+3.438
+
+Layer 31
+  Strength -2.0 | A gap=-4.156 | B gap=-5.922
+  Strength -1.0 | A gap=-1.609 | B gap=-3.594
+  Strength +0.0 | A gap=+0.672 | B gap=-1.062
+  Strength +1.0 | A gap=+2.875 | B gap=+1.297
+  Strength +2.0 | A gap=+4.875 | B gap=+3.609
+
+CHECKPOINT SAVED
+Completed: 20/60
+Pair time: 0.17 min
+Estimated remaining: 6.9 min
+
+
+============================================================
+[21/60] PAIR 000415
+============================================================
+
+Layer 27
+  Strength -2.0 | A gap=-4.188 | B gap=-5.703
+  Strength -1.0 | A gap=-1.969 | B gap=-4.281
+  Strength +0.0 | A gap=+0.219 | B gap=-2.062
+  Strength +1.0 | A gap=+2.047 | B gap=+0.375
+  Strength +2.0 | A gap=+3.344 | B gap=+2.438
+
+Layer 29
+  Strength -2.0 | A gap=-4.594 | B gap=-6.469
+  Strength -1.0 | A gap=-2.109 | B gap=-4.641
+  Strength +0.0 | A gap=+0.219 | B gap=-2.062
+  Strength +1.0 | A gap=+2.188 | B gap=+0.609
+  Strength +2.0 | A gap=+3.609 | B gap=+2.859
+
+Layer 31
+  Strength -2.0 | A gap=-4.234 | B gap=-6.625
+  Strength -1.0 | A gap=-1.844 | B gap=-4.531
+  Strength +0.0 | A gap=+0.219 | B gap=-2.062
+  Strength +1.0 | A gap=+2.203 | B gap=+0.250
+  Strength +2.0 | A gap=+4.172 | B gap=+2.562
+
+CHECKPOINT SAVED
+Completed: 21/60
+Pair time: 0.17 min
+Estimated remaining: 6.7 min
+
+
+============================================================
+[22/60] PAIR 000419
+============================================================
+
+Layer 27
+  Strength -2.0 | A gap=-3.703 | B gap=-5.750
+  Strength -1.0 | A gap=-1.547 | B gap=-4.156
+  Strength +0.0 | A gap=+0.578 | B gap=-1.594
+  Strength +1.0 | A gap=+2.250 | B gap=+1.078
+  Strength +2.0 | A gap=+3.406 | B gap=+3.047
+
+Layer 29
+  Strength -2.0 | A gap=-4.141 | B gap=-6.406
+  Strength -1.0 | A gap=-1.750 | B gap=-4.453
+  Strength +0.0 | A gap=+0.578 | B gap=-1.594
+  Strength +1.0 | A gap=+2.484 | B gap=+1.312
+  Strength +2.0 | A gap=+3.734 | B gap=+3.469
+
+Layer 31
+  Strength -2.0 | A gap=-4.172 | B gap=-6.359
+  Strength -1.0 | A gap=-1.703 | B gap=-4.172
+  Strength +0.0 | A gap=+0.578 | B gap=-1.594
+  Strength +1.0 | A gap=+2.766 | B gap=+0.844
+  Strength +2.0 | A gap=+4.734 | B gap=+3.234
+
+CHECKPOINT SAVED
+Completed: 22/60
+Pair time: 0.17 min
+Estimated remaining: 6.6 min
+
+
+============================================================
+[23/60] PAIR 000427
+============================================================
+
+Layer 27
+  Strength -2.0 | A gap=-3.781 | B gap=-5.500
+  Strength -1.0 | A gap=-1.766 | B gap=-3.953
+  Strength +0.0 | A gap=+0.281 | B gap=-1.688
+  Strength +1.0 | A gap=+2.031 | B gap=+0.578
+  Strength +2.0 | A gap=+3.234 | B gap=+2.516
+
+Layer 29
+  Strength -2.0 | A gap=-4.281 | B gap=-6.188
+  Strength -1.0 | A gap=-1.938 | B gap=-4.266
+  Strength +0.0 | A gap=+0.281 | B gap=-1.688
+  Strength +1.0 | A gap=+2.172 | B gap=+0.797
+  Strength +2.0 | A gap=+3.484 | B gap=+2.891
+
+Layer 31
+  Strength -2.0 | A gap=-4.078 | B gap=-6.203
+  Strength -1.0 | A gap=-1.734 | B gap=-4.047
+  Strength +0.0 | A gap=+0.281 | B gap=-1.688
+  Strength +1.0 | A gap=+2.219 | B gap=+0.359
+  Strength +2.0 | A gap=+4.125 | B gap=+2.375
+
+CHECKPOINT SAVED
+Completed: 23/60
+Pair time: 0.17 min
+Estimated remaining: 6.4 min
+
+
+============================================================
+[24/60] PAIR 000429
+============================================================
+
+Layer 27
+  Strength -2.0 | A gap=-3.859 | B gap=-5.359
+  Strength -1.0 | A gap=-1.641 | B gap=-3.812
+  Strength +0.0 | A gap=+0.609 | B gap=-1.547
+  Strength +1.0 | A gap=+2.344 | B gap=+0.766
+  Strength +2.0 | A gap=+3.531 | B gap=+2.562
+
+Layer 29
+  Strength -2.0 | A gap=-4.359 | B gap=-6.031
+  Strength -1.0 | A gap=-1.875 | B gap=-4.109
+  Strength +0.0 | A gap=+0.609 | B gap=-1.547
+  Strength +1.0 | A gap=+2.562 | B gap=+0.984
+  Strength +2.0 | A gap=+3.844 | B gap=+2.922
+
+Layer 31
+  Strength -2.0 | A gap=-4.109 | B gap=-6.125
+  Strength -1.0 | A gap=-1.656 | B gap=-4.000
+  Strength +0.0 | A gap=+0.609 | B gap=-1.547
+  Strength +1.0 | A gap=+2.812 | B gap=+0.750
+  Strength +2.0 | A gap=+4.828 | B gap=+2.984
+
+CHECKPOINT SAVED
+Completed: 24/60
+Pair time: 0.17 min
+Estimated remaining: 6.2 min
+
+
+============================================================
+[25/60] PAIR 000451
+============================================================
+
+Layer 27
+  Strength -2.0 | A gap=-4.344 | B gap=-5.938
+  Strength -1.0 | A gap=-2.203 | B gap=-4.531
+  Strength +0.0 | A gap=+0.094 | B gap=-2.109
+  Strength +1.0 | A gap=+1.922 | B gap=+0.594
+  Strength +2.0 | A gap=+3.188 | B gap=+2.734
+
+Layer 29
+  Strength -2.0 | A gap=-4.703 | B gap=-6.562
+  Strength -1.0 | A gap=-2.359 | B gap=-4.812
+  Strength +0.0 | A gap=+0.094 | B gap=-2.109
+  Strength +1.0 | A gap=+2.125 | B gap=+0.812
+  Strength +2.0 | A gap=+3.516 | B gap=+3.109
+
+Layer 31
+  Strength -2.0 | A gap=-4.516 | B gap=-6.578
+  Strength -1.0 | A gap=-2.172 | B gap=-4.625
+  Strength +0.0 | A gap=+0.094 | B gap=-2.109
+  Strength +1.0 | A gap=+2.266 | B gap=+0.312
+  Strength +2.0 | A gap=+4.266 | B gap=+2.703
+
+CHECKPOINT SAVED
+Completed: 25/60
+Pair time: 0.17 min
+Estimated remaining: 6.0 min
+
+
+============================================================
+[26/60] PAIR 000468
+============================================================
+
+Layer 27
+  Strength -2.0 | A gap=-3.672 | B gap=-6.047
+  Strength -1.0 | A gap=-1.172 | B gap=-4.859
+  Strength +0.0 | A gap=+1.219 | B gap=-2.703
+  Strength +1.0 | A gap=+2.906 | B gap=+0.172
+  Strength +2.0 | A gap=+3.969 | B gap=+2.594
+
+Layer 29
+  Strength -2.0 | A gap=-4.047 | B gap=-6.938
+  Strength -1.0 | A gap=-1.375 | B gap=-5.281
+  Strength +0.0 | A gap=+1.219 | B gap=-2.703
+  Strength +1.0 | A gap=+3.141 | B gap=+0.531
+  Strength +2.0 | A gap=+4.344 | B gap=+3.156
+
+Layer 31
+  Strength -2.0 | A gap=-3.734 | B gap=-7.156
+  Strength -1.0 | A gap=-1.172 | B gap=-5.297
+  Strength +0.0 | A gap=+1.219 | B gap=-2.703
+  Strength +1.0 | A gap=+3.469 | B gap=+0.172
+  Strength +2.0 | A gap=+5.391 | B gap=+2.969
+
+CHECKPOINT SAVED
+Completed: 26/60
+Pair time: 0.17 min
+Estimated remaining: 5.9 min
+
+
+============================================================
+[27/60] PAIR 000477
+============================================================
+
+Layer 27
+  Strength -2.0 | A gap=-4.094 | B gap=-5.750
+  Strength -1.0 | A gap=-1.703 | B gap=-4.391
+  Strength +0.0 | A gap=+0.703 | B gap=-2.047
+  Strength +1.0 | A gap=+2.531 | B gap=+0.688
+  Strength +2.0 | A gap=+3.734 | B gap=+2.828
+
+Layer 29
+  Strength -2.0 | A gap=-4.500 | B gap=-6.469
+  Strength -1.0 | A gap=-1.891 | B gap=-4.719
+  Strength +0.0 | A gap=+0.703 | B gap=-2.047
+  Strength +1.0 | A gap=+2.766 | B gap=+0.922
+  Strength +2.0 | A gap=+4.094 | B gap=+3.234
+
+Layer 31
+  Strength -2.0 | A gap=-4.047 | B gap=-6.500
+  Strength -1.0 | A gap=-1.578 | B gap=-4.547
+  Strength +0.0 | A gap=+0.703 | B gap=-2.047
+  Strength +1.0 | A gap=+2.938 | B gap=+0.453
+  Strength +2.0 | A gap=+4.922 | B gap=+2.891
+
+CHECKPOINT SAVED
+Completed: 27/60
+Pair time: 0.17 min
+Estimated remaining: 5.7 min
+
+
+============================================================
+[28/60] PAIR 000484
+============================================================
+
+Layer 27
+  Strength -2.0 | A gap=-3.719 | B gap=-5.531
+  Strength -1.0 | A gap=-1.641 | B gap=-4.078
+  Strength +0.0 | A gap=+0.359 | B gap=-1.906
+  Strength +1.0 | A gap=+2.016 | B gap=+0.312
+  Strength +2.0 | A gap=+3.219 | B gap=+2.234
+
+Layer 29
+  Strength -2.0 | A gap=-4.141 | B gap=-6.203
+  Strength -1.0 | A gap=-1.812 | B gap=-4.359
+  Strength +0.0 | A gap=+0.359 | B gap=-1.906
+  Strength +1.0 | A gap=+2.203 | B gap=+0.531
+  Strength +2.0 | A gap=+3.531 | B gap=+2.594
+
+Layer 31
+  Strength -2.0 | A gap=-3.812 | B gap=-6.375
+  Strength -1.0 | A gap=-1.578 | B gap=-4.281
+  Strength +0.0 | A gap=+0.359 | B gap=-1.906
+  Strength +1.0 | A gap=+2.266 | B gap=+0.250
+  Strength +2.0 | A gap=+4.141 | B gap=+2.391
+
+CHECKPOINT SAVED
+Completed: 28/60
+Pair time: 0.17 min
+Estimated remaining: 5.5 min
+
+
+============================================================
+[29/60] PAIR 000497
+============================================================
+
+Layer 27
+  Strength -2.0 | A gap=-3.766 | B gap=-5.250
+  Strength -1.0 | A gap=-1.547 | B gap=-3.781
+  Strength +0.0 | A gap=+0.625 | B gap=-1.547
+  Strength +1.0 | A gap=+2.344 | B gap=+0.828
+  Strength +2.0 | A gap=+3.500 | B gap=+2.719
+
+Layer 29
+  Strength -2.0 | A gap=-4.156 | B gap=-5.922
+  Strength -1.0 | A gap=-1.734 | B gap=-4.047
+  Strength +0.0 | A gap=+0.625 | B gap=-1.547
+  Strength +1.0 | A gap=+2.531 | B gap=+1.000
+  Strength +2.0 | A gap=+3.797 | B gap=+3.000
+
+Layer 31
+  Strength -2.0 | A gap=-4.000 | B gap=-6.031
+  Strength -1.0 | A gap=-1.594 | B gap=-3.906
+  Strength +0.0 | A gap=+0.625 | B gap=-1.547
+  Strength +1.0 | A gap=+2.797 | B gap=+0.688
+  Strength +2.0 | A gap=+4.719 | B gap=+2.875
+
+CHECKPOINT SAVED
+Completed: 29/60
+Pair time: 0.17 min
+Estimated remaining: 5.3 min
+
+
+============================================================
+[30/60] PAIR 000502
+============================================================
+
+Layer 27
+  Strength -2.0 | A gap=-3.766 | B gap=-5.938
+  Strength -1.0 | A gap=-1.516 | B gap=-4.609
+  Strength +0.0 | A gap=+0.703 | B gap=-2.266
+  Strength +1.0 | A gap=+2.406 | B gap=+0.453
+  Strength +2.0 | A gap=+3.547 | B gap=+2.641
+
+Layer 29
+  Strength -2.0 | A gap=-4.250 | B gap=-6.656
+  Strength -1.0 | A gap=-1.719 | B gap=-4.922
+  Strength +0.0 | A gap=+0.703 | B gap=-2.266
+  Strength +1.0 | A gap=+2.625 | B gap=+0.672
+  Strength +2.0 | A gap=+3.859 | B gap=+3.031
+
+Layer 31
+  Strength -2.0 | A gap=-4.078 | B gap=-6.844
+  Strength -1.0 | A gap=-1.562 | B gap=-4.891
+  Strength +0.0 | A gap=+0.703 | B gap=-2.266
+  Strength +1.0 | A gap=+2.891 | B gap=+0.328
+  Strength +2.0 | A gap=+4.875 | B gap=+2.844
+
+CHECKPOINT SAVED
+Completed: 30/60
+Pair time: 0.17 min
+Estimated remaining: 5.2 min
+
+
+============================================================
+[31/60] PAIR 000508
+============================================================
+
+Layer 27
+  Strength -2.0 | A gap=-4.172 | B gap=-5.609
+  Strength -1.0 | A gap=-1.953 | B gap=-4.234
+  Strength +0.0 | A gap=+0.375 | B gap=-2.047
+  Strength +1.0 | A gap=+2.297 | B gap=+0.359
+  Strength +2.0 | A gap=+3.609 | B gap=+2.391
+
+Layer 29
+  Strength -2.0 | A gap=-4.609 | B gap=-6.281
+  Strength -1.0 | A gap=-2.125 | B gap=-4.547
+  Strength +0.0 | A gap=+0.375 | B gap=-2.047
+  Strength +1.0 | A gap=+2.484 | B gap=+0.609
+  Strength +2.0 | A gap=+3.891 | B gap=+2.797
+
+Layer 31
+  Strength -2.0 | A gap=-4.219 | B gap=-6.453
+  Strength -1.0 | A gap=-1.797 | B gap=-4.469
+  Strength +0.0 | A gap=+0.375 | B gap=-2.047
+  Strength +1.0 | A gap=+2.500 | B gap=+0.234
+  Strength +2.0 | A gap=+4.500 | B gap=+2.453
+
+CHECKPOINT SAVED
+Completed: 31/60
+Pair time: 0.17 min
+Estimated remaining: 5.0 min
+
+
+============================================================
+[32/60] PAIR 000524
+============================================================
+
+Layer 27
+  Strength -2.0 | A gap=-4.172 | B gap=-5.516
+  Strength -1.0 | A gap=-1.875 | B gap=-4.031
+  Strength +0.0 | A gap=+0.578 | B gap=-1.594
+  Strength +1.0 | A gap=+2.500 | B gap=+1.094
+  Strength +2.0 | A gap=+3.766 | B gap=+3.156
+
+Layer 29
+  Strength -2.0 | A gap=-4.469 | B gap=-6.172
+  Strength -1.0 | A gap=-2.000 | B gap=-4.297
+  Strength +0.0 | A gap=+0.578 | B gap=-1.594
+  Strength +1.0 | A gap=+2.672 | B gap=+1.234
+  Strength +2.0 | A gap=+4.031 | B gap=+3.422
+
+Layer 31
+  Strength -2.0 | A gap=-4.328 | B gap=-6.391
+  Strength -1.0 | A gap=-1.797 | B gap=-4.219
+  Strength +0.0 | A gap=+0.578 | B gap=-1.594
+  Strength +1.0 | A gap=+2.859 | B gap=+0.984
+  Strength +2.0 | A gap=+4.906 | B gap=+3.484
+
+CHECKPOINT SAVED
+Completed: 32/60
+Pair time: 0.17 min
+Estimated remaining: 4.8 min
+
+
+============================================================
+[33/60] PAIR 000539
+============================================================
+
+Layer 27
+  Strength -2.0 | A gap=-4.047 | B gap=-5.422
+  Strength -1.0 | A gap=-1.906 | B gap=-3.859
+  Strength +0.0 | A gap=+0.234 | B gap=-1.625
+  Strength +1.0 | A gap=+2.031 | B gap=+0.641
+  Strength +2.0 | A gap=+3.359 | B gap=+2.516
+
+Layer 29
+  Strength -2.0 | A gap=-4.594 | B gap=-6.109
+  Strength -1.0 | A gap=-2.109 | B gap=-4.172
+  Strength +0.0 | A gap=+0.234 | B gap=-1.625
+  Strength +1.0 | A gap=+2.219 | B gap=+0.844
+  Strength +2.0 | A gap=+3.609 | B gap=+2.828
+
+Layer 31
+  Strength -2.0 | A gap=-4.203 | B gap=-6.188
+  Strength -1.0 | A gap=-1.812 | B gap=-4.047
+  Strength +0.0 | A gap=+0.234 | B gap=-1.625
+  Strength +1.0 | A gap=+2.234 | B gap=+0.562
+  Strength +2.0 | A gap=+4.188 | B gap=+2.703
+
+CHECKPOINT SAVED
+Completed: 33/60
+Pair time: 0.17 min
+Estimated remaining: 4.6 min
+
+
+============================================================
+[34/60] PAIR 000561
+============================================================
+
+Layer 27
+  Strength -2.0 | A gap=-3.609 | B gap=-5.719
+  Strength -1.0 | A gap=-1.344 | B gap=-4.094
+  Strength +0.0 | A gap=+0.750 | B gap=-1.609
+  Strength +1.0 | A gap=+2.312 | B gap=+0.859
+  Strength +2.0 | A gap=+3.359 | B gap=+2.688
+
+Layer 29
+  Strength -2.0 | A gap=-4.062 | B gap=-6.422
+  Strength -1.0 | A gap=-1.562 | B gap=-4.422
+  Strength +0.0 | A gap=+0.750 | B gap=-1.609
+  Strength +1.0 | A gap=+2.531 | B gap=+1.125
+  Strength +2.0 | A gap=+3.703 | B gap=+3.172
+
+Layer 31
+  Strength -2.0 | A gap=-3.906 | B gap=-6.359
+  Strength -1.0 | A gap=-1.453 | B gap=-4.141
+  Strength +0.0 | A gap=+0.750 | B gap=-1.609
+  Strength +1.0 | A gap=+2.875 | B gap=+0.719
+  Strength +2.0 | A gap=+4.812 | B gap=+3.000
+
+CHECKPOINT SAVED
+Completed: 34/60
+Pair time: 0.17 min
+Estimated remaining: 4.5 min
+
+
+============================================================
+[35/60] PAIR 000597
+============================================================
+
+Layer 27
+  Strength -2.0 | A gap=-3.750 | B gap=-5.703
+  Strength -1.0 | A gap=-1.469 | B gap=-4.125
+  Strength +0.0 | A gap=+0.766 | B gap=-1.734
+  Strength +1.0 | A gap=+2.500 | B gap=+0.719
+  Strength +2.0 | A gap=+3.641 | B gap=+2.688
+
+Layer 29
+  Strength -2.0 | A gap=-4.125 | B gap=-6.312
+  Strength -1.0 | A gap=-1.656 | B gap=-4.391
+  Strength +0.0 | A gap=+0.766 | B gap=-1.734
+  Strength +1.0 | A gap=+2.688 | B gap=+0.922
+  Strength +2.0 | A gap=+3.984 | B gap=+3.078
+
+Layer 31
+  Strength -2.0 | A gap=-4.047 | B gap=-6.391
+  Strength -1.0 | A gap=-1.531 | B gap=-4.234
+  Strength +0.0 | A gap=+0.766 | B gap=-1.734
+  Strength +1.0 | A gap=+2.984 | B gap=+0.531
+  Strength +2.0 | A gap=+4.969 | B gap=+2.781
+
+CHECKPOINT SAVED
+Completed: 35/60
+Pair time: 0.17 min
+Estimated remaining: 4.3 min
+
+
+============================================================
+[36/60] PAIR 000615
+============================================================
+
+Layer 27
+  Strength -2.0 | A gap=-3.828 | B gap=-5.094
+  Strength -1.0 | A gap=-1.781 | B gap=-3.594
+  Strength +0.0 | A gap=+0.297 | B gap=-1.469
+  Strength +1.0 | A gap=+2.000 | B gap=+0.641
+  Strength +2.0 | A gap=+3.219 | B gap=+2.406
+
+Layer 29
+  Strength -2.0 | A gap=-4.328 | B gap=-5.828
+  Strength -1.0 | A gap=-1.953 | B gap=-3.891
+  Strength +0.0 | A gap=+0.297 | B gap=-1.469
+  Strength +1.0 | A gap=+2.141 | B gap=+0.859
+  Strength +2.0 | A gap=+3.469 | B gap=+2.766
+
+Layer 31
+  Strength -2.0 | A gap=-4.094 | B gap=-5.984
+  Strength -1.0 | A gap=-1.734 | B gap=-3.766
+  Strength +0.0 | A gap=+0.297 | B gap=-1.469
+  Strength +1.0 | A gap=+2.250 | B gap=+0.547
+  Strength +2.0 | A gap=+4.156 | B gap=+2.547
+
+CHECKPOINT SAVED
+Completed: 36/60
+Pair time: 0.17 min
+Estimated remaining: 4.1 min
+
+
+============================================================
+[37/60] PAIR 000616
+============================================================
+
+Layer 27
+  Strength -2.0 | A gap=-3.547 | B gap=-5.453
+  Strength -1.0 | A gap=-1.359 | B gap=-4.078
+  Strength +0.0 | A gap=+0.812 | B gap=-1.875
+  Strength +1.0 | A gap=+2.547 | B gap=+0.594
+  Strength +2.0 | A gap=+3.734 | B gap=+2.672
+
+Layer 29
+  Strength -2.0 | A gap=-4.047 | B gap=-6.109
+  Strength -1.0 | A gap=-1.594 | B gap=-4.375
+  Strength +0.0 | A gap=+0.812 | B gap=-1.875
+  Strength +1.0 | A gap=+2.781 | B gap=+0.781
+  Strength +2.0 | A gap=+4.031 | B gap=+2.953
+
+Layer 31
+  Strength -2.0 | A gap=-3.875 | B gap=-6.281
+  Strength -1.0 | A gap=-1.438 | B gap=-4.297
+  Strength +0.0 | A gap=+0.812 | B gap=-1.875
+  Strength +1.0 | A gap=+3.000 | B gap=+0.406
+  Strength +2.0 | A gap=+4.875 | B gap=+2.641
+
+CHECKPOINT SAVED
+Completed: 37/60
+Pair time: 0.17 min
+Estimated remaining: 3.9 min
+
+
+============================================================
+[38/60] PAIR 000623
+============================================================
+
+Layer 27
+  Strength -2.0 | A gap=-3.562 | B gap=-5.281
+  Strength -1.0 | A gap=-1.438 | B gap=-3.625
+  Strength +0.0 | A gap=+0.594 | B gap=-1.234
+  Strength +1.0 | A gap=+2.219 | B gap=+1.094
+  Strength +2.0 | A gap=+3.375 | B gap=+2.922
+
+Layer 29
+  Strength -2.0 | A gap=-4.031 | B gap=-5.938
+  Strength -1.0 | A gap=-1.656 | B gap=-3.891
+  Strength +0.0 | A gap=+0.594 | B gap=-1.234
+  Strength +1.0 | A gap=+2.422 | B gap=+1.281
+  Strength +2.0 | A gap=+3.656 | B gap=+3.203
+
+Layer 31
+  Strength -2.0 | A gap=-3.781 | B gap=-5.766
+  Strength -1.0 | A gap=-1.469 | B gap=-3.578
+  Strength +0.0 | A gap=+0.594 | B gap=-1.234
+  Strength +1.0 | A gap=+2.609 | B gap=+0.938
+  Strength +2.0 | A gap=+4.469 | B gap=+3.109
+
+CHECKPOINT SAVED
+Completed: 38/60
+Pair time: 0.17 min
+Estimated remaining: 3.8 min
+
+
+============================================================
+[39/60] PAIR 000631
+============================================================
+
+Layer 27
+  Strength -2.0 | A gap=-3.781 | B gap=-6.094
+  Strength -1.0 | A gap=-1.516 | B gap=-4.766
+  Strength +0.0 | A gap=+0.594 | B gap=-2.531
+  Strength +1.0 | A gap=+2.172 | B gap=+0.047
+  Strength +2.0 | A gap=+3.250 | B gap=+2.125
+
+Layer 29
+  Strength -2.0 | A gap=-4.188 | B gap=-6.781
+  Strength -1.0 | A gap=-1.766 | B gap=-5.109
+  Strength +0.0 | A gap=+0.594 | B gap=-2.531
+  Strength +1.0 | A gap=+2.453 | B gap=+0.359
+  Strength +2.0 | A gap=+3.703 | B gap=+2.703
+
+Layer 31
+  Strength -2.0 | A gap=-4.062 | B gap=-6.984
+  Strength -1.0 | A gap=-1.656 | B gap=-5.078
+  Strength +0.0 | A gap=+0.594 | B gap=-2.531
+  Strength +1.0 | A gap=+2.766 | B gap=+0.000
+  Strength +2.0 | A gap=+4.719 | B gap=+2.453
+
+CHECKPOINT SAVED
+Completed: 39/60
+Pair time: 0.17 min
+Estimated remaining: 3.6 min
+
+
+============================================================
+[40/60] PAIR 000639
+============================================================
+
+Layer 27
+  Strength -2.0 | A gap=-4.281 | B gap=-5.094
+  Strength -1.0 | A gap=-2.172 | B gap=-3.469
+  Strength +0.0 | A gap=+0.031 | B gap=-1.266
+  Strength +1.0 | A gap=+1.844 | B gap=+0.859
+  Strength +2.0 | A gap=+3.109 | B gap=+2.562
+
+Layer 29
+  Strength -2.0 | A gap=-4.703 | B gap=-5.766
+  Strength -1.0 | A gap=-2.328 | B gap=-3.750
+  Strength +0.0 | A gap=+0.031 | B gap=-1.266
+  Strength +1.0 | A gap=+2.000 | B gap=+1.047
+  Strength +2.0 | A gap=+3.391 | B gap=+2.906
+
+Layer 31
+  Strength -2.0 | A gap=-4.375 | B gap=-5.781
+  Strength -1.0 | A gap=-2.047 | B gap=-3.547
+  Strength +0.0 | A gap=+0.031 | B gap=-1.266
+  Strength +1.0 | A gap=+2.016 | B gap=+0.797
+  Strength +2.0 | A gap=+3.984 | B gap=+2.859
+
+CHECKPOINT SAVED
+Completed: 40/60
+Pair time: 0.17 min
+Estimated remaining: 3.4 min
+
+
+============================================================
+[41/60] PAIR 000667
+============================================================
+
+Layer 27
+  Strength -2.0 | A gap=-3.891 | B gap=-5.391
+  Strength -1.0 | A gap=-1.734 | B gap=-3.844
+  Strength +0.0 | A gap=+0.531 | B gap=-1.422
+  Strength +1.0 | A gap=+2.359 | B gap=+1.125
+  Strength +2.0 | A gap=+3.578 | B gap=+3.031
+
+Layer 29
+  Strength -2.0 | A gap=-4.234 | B gap=-6.000
+  Strength -1.0 | A gap=-1.875 | B gap=-4.094
+  Strength +0.0 | A gap=+0.531 | B gap=-1.422
+  Strength +1.0 | A gap=+2.547 | B gap=+1.297
+  Strength +2.0 | A gap=+3.891 | B gap=+3.359
+
+Layer 31
+  Strength -2.0 | A gap=-4.109 | B gap=-6.109
+  Strength -1.0 | A gap=-1.719 | B gap=-3.969
+  Strength +0.0 | A gap=+0.531 | B gap=-1.422
+  Strength +1.0 | A gap=+2.734 | B gap=+1.062
+  Strength +2.0 | A gap=+4.734 | B gap=+3.484
+
+CHECKPOINT SAVED
+Completed: 41/60
+Pair time: 0.17 min
+Estimated remaining: 3.2 min
+
+
+============================================================
+[42/60] PAIR 000683
+============================================================
+
+Layer 27
+  Strength -2.0 | A gap=-4.156 | B gap=-5.703
+  Strength -1.0 | A gap=-1.875 | B gap=-4.312
+  Strength +0.0 | A gap=+0.453 | B gap=-2.062
+  Strength +1.0 | A gap=+2.344 | B gap=+0.500
+  Strength +2.0 | A gap=+3.609 | B gap=+2.625
+
+Layer 29
+  Strength -2.0 | A gap=-4.609 | B gap=-6.359
+  Strength -1.0 | A gap=-2.078 | B gap=-4.594
+  Strength +0.0 | A gap=+0.453 | B gap=-2.062
+  Strength +1.0 | A gap=+2.531 | B gap=+0.688
+  Strength +2.0 | A gap=+3.922 | B gap=+2.953
+
+Layer 31
+  Strength -2.0 | A gap=-4.297 | B gap=-6.531
+  Strength -1.0 | A gap=-1.812 | B gap=-4.547
+  Strength +0.0 | A gap=+0.453 | B gap=-2.062
+  Strength +1.0 | A gap=+2.656 | B gap=+0.297
+  Strength +2.0 | A gap=+4.688 | B gap=+2.609
+
+CHECKPOINT SAVED
+Completed: 42/60
+Pair time: 0.17 min
+Estimated remaining: 3.1 min
+
+
+============================================================
+[43/60] PAIR 000721
+============================================================
+
+Layer 27
+  Strength -2.0 | A gap=-4.047 | B gap=-5.328
+  Strength -1.0 | A gap=-1.984 | B gap=-3.734
+  Strength +0.0 | A gap=+0.141 | B gap=-1.391
+  Strength +1.0 | A gap=+1.906 | B gap=+0.984
+  Strength +2.0 | A gap=+3.188 | B gap=+2.812
+
+Layer 29
+  Strength -2.0 | A gap=-4.516 | B gap=-5.984
+  Strength -1.0 | A gap=-2.156 | B gap=-4.016
+  Strength +0.0 | A gap=+0.141 | B gap=-1.391
+  Strength +1.0 | A gap=+2.062 | B gap=+1.156
+  Strength +2.0 | A gap=+3.422 | B gap=+3.125
+
+Layer 31
+  Strength -2.0 | A gap=-4.375 | B gap=-6.016
+  Strength -1.0 | A gap=-1.984 | B gap=-3.828
+  Strength +0.0 | A gap=+0.141 | B gap=-1.391
+  Strength +1.0 | A gap=+2.172 | B gap=+0.875
+  Strength +2.0 | A gap=+4.141 | B gap=+3.109
+
+CHECKPOINT SAVED
+Completed: 43/60
+Pair time: 0.17 min
+Estimated remaining: 2.9 min
+
+
+============================================================
+[44/60] PAIR 000733
+============================================================
+
+Layer 27
+  Strength -2.0 | A gap=-3.578 | B gap=-5.500
+  Strength -1.0 | A gap=-1.406 | B gap=-4.000
+  Strength +0.0 | A gap=+0.688 | B gap=-1.672
+  Strength +1.0 | A gap=+2.359 | B gap=+0.797
+  Strength +2.0 | A gap=+3.531 | B gap=+2.750
+
+Layer 29
+  Strength -2.0 | A gap=-4.016 | B gap=-6.141
+  Strength -1.0 | A gap=-1.609 | B gap=-4.281
+  Strength +0.0 | A gap=+0.688 | B gap=-1.672
+  Strength +1.0 | A gap=+2.562 | B gap=+0.984
+  Strength +2.0 | A gap=+3.781 | B gap=+3.047
+
+Layer 31
+  Strength -2.0 | A gap=-3.891 | B gap=-6.219
+  Strength -1.0 | A gap=-1.469 | B gap=-4.094
+  Strength +0.0 | A gap=+0.688 | B gap=-1.672
+  Strength +1.0 | A gap=+2.797 | B gap=+0.562
+  Strength +2.0 | A gap=+4.672 | B gap=+2.781
+
+CHECKPOINT SAVED
+Completed: 44/60
+Pair time: 0.17 min
+Estimated remaining: 2.7 min
+
+
+============================================================
+[45/60] PAIR 000751
+============================================================
+
+Layer 27
+  Strength -2.0 | A gap=-3.984 | B gap=-5.266
+  Strength -1.0 | A gap=-1.828 | B gap=-3.719
+  Strength +0.0 | A gap=+0.344 | B gap=-1.547
+  Strength +1.0 | A gap=+2.188 | B gap=+0.609
+  Strength +2.0 | A gap=+3.469 | B gap=+2.438
+
+Layer 29
+  Strength -2.0 | A gap=-4.453 | B gap=-5.906
+  Strength -1.0 | A gap=-2.000 | B gap=-4.000
+  Strength +0.0 | A gap=+0.344 | B gap=-1.547
+  Strength +1.0 | A gap=+2.328 | B gap=+0.781
+  Strength +2.0 | A gap=+3.688 | B gap=+2.703
+
+Layer 31
+  Strength -2.0 | A gap=-4.031 | B gap=-5.953
+  Strength -1.0 | A gap=-1.672 | B gap=-3.812
+  Strength +0.0 | A gap=+0.344 | B gap=-1.547
+  Strength +1.0 | A gap=+2.328 | B gap=+0.422
+  Strength +2.0 | A gap=+4.234 | B gap=+2.359
+
+CHECKPOINT SAVED
+Completed: 45/60
+Pair time: 0.17 min
+Estimated remaining: 2.6 min
+
+
+============================================================
+[46/60] PAIR 000761
+============================================================
+
+Layer 27
+  Strength -2.0 | A gap=-3.984 | B gap=-5.406
+  Strength -1.0 | A gap=-1.641 | B gap=-3.797
+  Strength +0.0 | A gap=+0.719 | B gap=-1.359
+  Strength +1.0 | A gap=+2.531 | B gap=+1.141
+  Strength +2.0 | A gap=+3.703 | B gap=+3.047
+
+Layer 29
+  Strength -2.0 | A gap=-4.422 | B gap=-6.094
+  Strength -1.0 | A gap=-1.844 | B gap=-4.078
+  Strength +0.0 | A gap=+0.719 | B gap=-1.359
+  Strength +1.0 | A gap=+2.719 | B gap=+1.344
+  Strength +2.0 | A gap=+4.031 | B gap=+3.391
+
+Layer 31
+  Strength -2.0 | A gap=-4.250 | B gap=-6.188
+  Strength -1.0 | A gap=-1.672 | B gap=-3.938
+  Strength +0.0 | A gap=+0.719 | B gap=-1.359
+  Strength +1.0 | A gap=+3.016 | B gap=+1.078
+  Strength +2.0 | A gap=+5.016 | B gap=+3.453
+
+CHECKPOINT SAVED
+Completed: 46/60
+Pair time: 0.17 min
+Estimated remaining: 2.4 min
+
+
+============================================================
+[47/60] PAIR 000771
+============================================================
+
+Layer 27
+  Strength -2.0 | A gap=-4.062 | B gap=-5.594
+  Strength -1.0 | A gap=-1.938 | B gap=-4.156
+  Strength +0.0 | A gap=+0.234 | B gap=-1.797
+  Strength +1.0 | A gap=+2.000 | B gap=+0.828
+  Strength +2.0 | A gap=+3.281 | B gap=+2.938
+
+Layer 29
+  Strength -2.0 | A gap=-4.438 | B gap=-6.312
+  Strength -1.0 | A gap=-2.078 | B gap=-4.438
+  Strength +0.0 | A gap=+0.234 | B gap=-1.797
+  Strength +1.0 | A gap=+2.172 | B gap=+0.969
+  Strength +2.0 | A gap=+3.547 | B gap=+3.219
+
+Layer 31
+  Strength -2.0 | A gap=-4.406 | B gap=-6.469
+  Strength -1.0 | A gap=-1.984 | B gap=-4.344
+  Strength +0.0 | A gap=+0.234 | B gap=-1.797
+  Strength +1.0 | A gap=+2.359 | B gap=+0.656
+  Strength +2.0 | A gap=+4.359 | B gap=+3.094
+
+CHECKPOINT SAVED
+Completed: 47/60
+Pair time: 0.17 min
+Estimated remaining: 2.2 min
+
+
+============================================================
+[48/60] PAIR 000777
+============================================================
+
+Layer 27
+  Strength -2.0 | A gap=-3.969 | B gap=-5.344
+  Strength -1.0 | A gap=-1.766 | B gap=-3.672
+  Strength +0.0 | A gap=+0.562 | B gap=-1.203
+  Strength +1.0 | A gap=+2.391 | B gap=+1.250
+  Strength +2.0 | A gap=+3.594 | B gap=+3.078
+
+Layer 29
+  Strength -2.0 | A gap=-4.438 | B gap=-6.000
+  Strength -1.0 | A gap=-1.953 | B gap=-3.938
+  Strength +0.0 | A gap=+0.562 | B gap=-1.203
+  Strength +1.0 | A gap=+2.594 | B gap=+1.469
+  Strength +2.0 | A gap=+3.938 | B gap=+3.453
+
+Layer 31
+  Strength -2.0 | A gap=-4.391 | B gap=-6.031
+  Strength -1.0 | A gap=-1.844 | B gap=-3.750
+  Strength +0.0 | A gap=+0.562 | B gap=-1.203
+  Strength +1.0 | A gap=+2.875 | B gap=+1.219
+  Strength +2.0 | A gap=+4.891 | B gap=+3.578
+
+CHECKPOINT SAVED
+Completed: 48/60
+Pair time: 0.17 min
+Estimated remaining: 2.0 min
+
+
+============================================================
+[49/60] PAIR 000790
+============================================================
+
+Layer 27
+  Strength -2.0 | A gap=-3.875 | B gap=-5.641
+  Strength -1.0 | A gap=-1.703 | B gap=-4.141
+  Strength +0.0 | A gap=+0.578 | B gap=-1.797
+  Strength +1.0 | A gap=+2.391 | B gap=+0.781
+  Strength +2.0 | A gap=+3.594 | B gap=+2.797
+
+Layer 29
+  Strength -2.0 | A gap=-4.234 | B gap=-6.266
+  Strength -1.0 | A gap=-1.844 | B gap=-4.406
+  Strength +0.0 | A gap=+0.578 | B gap=-1.797
+  Strength +1.0 | A gap=+2.578 | B gap=+1.000
+  Strength +2.0 | A gap=+3.875 | B gap=+3.188
+
+Layer 31
+  Strength -2.0 | A gap=-4.328 | B gap=-6.484
+  Strength -1.0 | A gap=-1.812 | B gap=-4.391
+  Strength +0.0 | A gap=+0.578 | B gap=-1.797
+  Strength +1.0 | A gap=+2.875 | B gap=+0.719
+  Strength +2.0 | A gap=+4.875 | B gap=+3.125
+
+CHECKPOINT SAVED
+Completed: 49/60
+Pair time: 0.17 min
+Estimated remaining: 1.9 min
+
+
+============================================================
+[50/60] PAIR 000791
+============================================================
+
+Layer 27
+  Strength -2.0 | A gap=-4.219 | B gap=-5.719
+  Strength -1.0 | A gap=-2.125 | B gap=-4.297
+  Strength +0.0 | A gap=+0.078 | B gap=-2.000
+  Strength +1.0 | A gap=+1.875 | B gap=+0.484
+  Strength +2.0 | A gap=+3.141 | B gap=+2.453
+
+Layer 29
+  Strength -2.0 | A gap=-4.656 | B gap=-6.453
+  Strength -1.0 | A gap=-2.312 | B gap=-4.609
+  Strength +0.0 | A gap=+0.078 | B gap=-2.000
+  Strength +1.0 | A gap=+2.062 | B gap=+0.719
+  Strength +2.0 | A gap=+3.453 | B gap=+2.859
+
+Layer 31
+  Strength -2.0 | A gap=-4.547 | B gap=-6.547
+  Strength -1.0 | A gap=-2.156 | B gap=-4.500
+  Strength +0.0 | A gap=+0.078 | B gap=-2.000
+  Strength +1.0 | A gap=+2.203 | B gap=+0.406
+  Strength +2.0 | A gap=+4.219 | B gap=+2.750
+
+CHECKPOINT SAVED
+Completed: 50/60
+Pair time: 0.17 min
+Estimated remaining: 1.7 min
+
+
+============================================================
+[51/60] PAIR 000810
+============================================================
+
+Layer 27
+  Strength -2.0 | A gap=-4.359 | B gap=-4.797
+  Strength -1.0 | A gap=-2.469 | B gap=-3.000
+  Strength +0.0 | A gap=-0.281 | B gap=-0.688
+  Strength +1.0 | A gap=+1.656 | B gap=+1.484
+  Strength +2.0 | A gap=+3.109 | B gap=+3.094
+
+Layer 29
+  Strength -2.0 | A gap=-4.969 | B gap=-5.484
+  Strength -1.0 | A gap=-2.703 | B gap=-3.250
+  Strength +0.0 | A gap=-0.281 | B gap=-0.688
+  Strength +1.0 | A gap=+1.797 | B gap=+1.641
+  Strength +2.0 | A gap=+3.328 | B gap=+3.375
+
+Layer 31
+  Strength -2.0 | A gap=-5.109 | B gap=-5.562
+  Strength -1.0 | A gap=-2.672 | B gap=-3.141
+  Strength +0.0 | A gap=-0.281 | B gap=-0.688
+  Strength +1.0 | A gap=+1.938 | B gap=+1.562
+  Strength +2.0 | A gap=+4.031 | B gap=+3.766
+
+CHECKPOINT SAVED
+Completed: 51/60
+Pair time: 0.17 min
+Estimated remaining: 1.5 min
+
+
+============================================================
+[52/60] PAIR 000849
+============================================================
+
+Layer 27
+  Strength -2.0 | A gap=-3.562 | B gap=-5.406
+  Strength -1.0 | A gap=-1.297 | B gap=-3.641
+  Strength +0.0 | A gap=+0.875 | B gap=-1.141
+  Strength +1.0 | A gap=+2.594 | B gap=+1.312
+  Strength +2.0 | A gap=+3.750 | B gap=+3.141
+
+Layer 29
+  Strength -2.0 | A gap=-4.047 | B gap=-6.078
+  Strength -1.0 | A gap=-1.500 | B gap=-3.922
+  Strength +0.0 | A gap=+0.875 | B gap=-1.141
+  Strength +1.0 | A gap=+2.766 | B gap=+1.516
+  Strength +2.0 | A gap=+4.016 | B gap=+3.484
+
+Layer 31
+  Strength -2.0 | A gap=-3.875 | B gap=-6.109
+  Strength -1.0 | A gap=-1.344 | B gap=-3.766
+  Strength +0.0 | A gap=+0.875 | B gap=-1.141
+  Strength +1.0 | A gap=+3.031 | B gap=+1.297
+  Strength +2.0 | A gap=+4.953 | B gap=+3.672
+
+CHECKPOINT SAVED
+Completed: 52/60
+Pair time: 0.17 min
+Estimated remaining: 1.4 min
+
+
+============================================================
+[53/60] PAIR 000880
+============================================================
+
+Layer 27
+  Strength -2.0 | A gap=-4.156 | B gap=-5.438
+  Strength -1.0 | A gap=-1.844 | B gap=-3.906
+  Strength +0.0 | A gap=+0.469 | B gap=-1.594
+  Strength +1.0 | A gap=+2.328 | B gap=+0.781
+  Strength +2.0 | A gap=+3.609 | B gap=+2.688
+
+Layer 29
+  Strength -2.0 | A gap=-4.594 | B gap=-6.141
+  Strength -1.0 | A gap=-2.016 | B gap=-4.203
+  Strength +0.0 | A gap=+0.469 | B gap=-1.594
+  Strength +1.0 | A gap=+2.531 | B gap=+0.984
+  Strength +2.0 | A gap=+3.969 | B gap=+3.062
+
+Layer 31
+  Strength -2.0 | A gap=-4.000 | B gap=-6.203
+  Strength -1.0 | A gap=-1.625 | B gap=-4.016
+  Strength +0.0 | A gap=+0.469 | B gap=-1.594
+  Strength +1.0 | A gap=+2.547 | B gap=+0.594
+  Strength +2.0 | A gap=+4.531 | B gap=+2.812
+
+CHECKPOINT SAVED
+Completed: 53/60
+Pair time: 0.17 min
+Estimated remaining: 1.2 min
+
+
+============================================================
+[54/60] PAIR 000896
+============================================================
+
+Layer 27
+  Strength -2.0 | A gap=-3.922 | B gap=-5.297
+  Strength -1.0 | A gap=-1.719 | B gap=-3.844
+  Strength +0.0 | A gap=+0.453 | B gap=-1.594
+  Strength +1.0 | A gap=+2.156 | B gap=+0.766
+  Strength +2.0 | A gap=+3.312 | B gap=+2.594
+
+Layer 29
+  Strength -2.0 | A gap=-4.312 | B gap=-5.984
+  Strength -1.0 | A gap=-1.891 | B gap=-4.156
+  Strength +0.0 | A gap=+0.453 | B gap=-1.594
+  Strength +1.0 | A gap=+2.359 | B gap=+0.969
+  Strength +2.0 | A gap=+3.625 | B gap=+2.953
+
+Layer 31
+  Strength -2.0 | A gap=-3.906 | B gap=-6.031
+  Strength -1.0 | A gap=-1.609 | B gap=-3.969
+  Strength +0.0 | A gap=+0.453 | B gap=-1.594
+  Strength +1.0 | A gap=+2.500 | B gap=+0.656
+  Strength +2.0 | A gap=+4.422 | B gap=+2.875
+
+CHECKPOINT SAVED
+Completed: 54/60
+Pair time: 0.17 min
+Estimated remaining: 1.0 min
+
+
+============================================================
+[55/60] PAIR 000897
+============================================================
+
+Layer 27
+  Strength -2.0 | A gap=-3.516 | B gap=-5.406
+  Strength -1.0 | A gap=-1.406 | B gap=-3.797
+  Strength +0.0 | A gap=+0.609 | B gap=-1.500
+  Strength +1.0 | A gap=+2.172 | B gap=+0.766
+  Strength +2.0 | A gap=+3.266 | B gap=+2.516
+
+Layer 29
+  Strength -2.0 | A gap=-4.000 | B gap=-6.078
+  Strength -1.0 | A gap=-1.609 | B gap=-4.094
+  Strength +0.0 | A gap=+0.609 | B gap=-1.500
+  Strength +1.0 | A gap=+2.375 | B gap=+1.000
+  Strength +2.0 | A gap=+3.578 | B gap=+2.938
+
+Layer 31
+  Strength -2.0 | A gap=-3.953 | B gap=-6.156
+  Strength -1.0 | A gap=-1.547 | B gap=-3.938
+  Strength +0.0 | A gap=+0.609 | B gap=-1.500
+  Strength +1.0 | A gap=+2.703 | B gap=+0.703
+  Strength +2.0 | A gap=+4.641 | B gap=+2.875
+
+CHECKPOINT SAVED
+Completed: 55/60
+Pair time: 0.17 min
+Estimated remaining: 0.9 min
+
+
+============================================================
+[56/60] PAIR 000910
+============================================================
+
+Layer 27
+  Strength -2.0 | A gap=-3.875 | B gap=-5.219
+  Strength -1.0 | A gap=-1.625 | B gap=-3.750
+  Strength +0.0 | A gap=+0.625 | B gap=-1.438
+  Strength +1.0 | A gap=+2.391 | B gap=+1.078
+  Strength +2.0 | A gap=+3.562 | B gap=+2.969
+
+Layer 29
+  Strength -2.0 | A gap=-4.250 | B gap=-5.938
+  Strength -1.0 | A gap=-1.797 | B gap=-4.078
+  Strength +0.0 | A gap=+0.625 | B gap=-1.438
+  Strength +1.0 | A gap=+2.609 | B gap=+1.297
+  Strength +2.0 | A gap=+3.906 | B gap=+3.344
+
+Layer 31
+  Strength -2.0 | A gap=-3.953 | B gap=-5.938
+  Strength -1.0 | A gap=-1.562 | B gap=-3.859
+  Strength +0.0 | A gap=+0.625 | B gap=-1.438
+  Strength +1.0 | A gap=+2.781 | B gap=+0.922
+  Strength +2.0 | A gap=+4.703 | B gap=+3.188
+
+CHECKPOINT SAVED
+Completed: 56/60
+Pair time: 0.17 min
+Estimated remaining: 0.7 min
+
+
+============================================================
+[57/60] PAIR 000923
+============================================================
+
+Layer 27
+  Strength -2.0 | A gap=-3.625 | B gap=-5.656
+  Strength -1.0 | A gap=-1.484 | B gap=-4.062
+  Strength +0.0 | A gap=+0.641 | B gap=-1.641
+  Strength +1.0 | A gap=+2.328 | B gap=+0.859
+  Strength +2.0 | A gap=+3.484 | B gap=+2.812
+
+Layer 29
+  Strength -2.0 | A gap=-4.078 | B gap=-6.281
+  Strength -1.0 | A gap=-1.688 | B gap=-4.328
+  Strength +0.0 | A gap=+0.641 | B gap=-1.641
+  Strength +1.0 | A gap=+2.562 | B gap=+1.047
+  Strength +2.0 | A gap=+3.812 | B gap=+3.172
+
+Layer 31
+  Strength -2.0 | A gap=-4.109 | B gap=-6.344
+  Strength -1.0 | A gap=-1.641 | B gap=-4.156
+  Strength +0.0 | A gap=+0.641 | B gap=-1.641
+  Strength +1.0 | A gap=+2.859 | B gap=+0.672
+  Strength +2.0 | A gap=+4.812 | B gap=+2.969
+
+CHECKPOINT SAVED
+Completed: 57/60
+Pair time: 0.17 min
+Estimated remaining: 0.5 min
+
+
+============================================================
+[58/60] PAIR 000925
+============================================================
+
+Layer 27
+  Strength -2.0 | A gap=-4.062 | B gap=-5.719
+  Strength -1.0 | A gap=-1.719 | B gap=-4.250
+  Strength +0.0 | A gap=+0.672 | B gap=-1.906
+  Strength +1.0 | A gap=+2.547 | B gap=+0.609
+  Strength +2.0 | A gap=+3.750 | B gap=+2.672
+
+Layer 29
+  Strength -2.0 | A gap=-4.453 | B gap=-6.391
+  Strength -1.0 | A gap=-1.875 | B gap=-4.531
+  Strength +0.0 | A gap=+0.672 | B gap=-1.906
+  Strength +1.0 | A gap=+2.750 | B gap=+0.844
+  Strength +2.0 | A gap=+4.094 | B gap=+3.078
+
+Layer 31
+  Strength -2.0 | A gap=-4.203 | B gap=-6.562
+  Strength -1.0 | A gap=-1.656 | B gap=-4.469
+  Strength +0.0 | A gap=+0.672 | B gap=-1.906
+  Strength +1.0 | A gap=+2.922 | B gap=+0.469
+  Strength +2.0 | A gap=+4.969 | B gap=+2.781
+
+CHECKPOINT SAVED
+Completed: 58/60
+Pair time: 0.17 min
+Estimated remaining: 0.3 min
+
+
+============================================================
+[59/60] PAIR 000941
+============================================================
+
+Layer 27
+  Strength -2.0 | A gap=-3.781 | B gap=-5.438
+  Strength -1.0 | A gap=-1.406 | B gap=-3.969
+  Strength +0.0 | A gap=+0.938 | B gap=-1.688
+  Strength +1.0 | A gap=+2.750 | B gap=+0.766
+  Strength +2.0 | A gap=+3.953 | B gap=+2.766
+
+Layer 29
+  Strength -2.0 | A gap=-4.250 | B gap=-6.109
+  Strength -1.0 | A gap=-1.625 | B gap=-4.266
+  Strength +0.0 | A gap=+0.938 | B gap=-1.688
+  Strength +1.0 | A gap=+2.953 | B gap=+0.984
+  Strength +2.0 | A gap=+4.250 | B gap=+3.094
+
+Layer 31
+  Strength -2.0 | A gap=-3.641 | B gap=-6.125
+  Strength -1.0 | A gap=-1.234 | B gap=-4.078
+  Strength +0.0 | A gap=+0.938 | B gap=-1.688
+  Strength +1.0 | A gap=+3.078 | B gap=+0.562
+  Strength +2.0 | A gap=+5.000 | B gap=+2.797
+
+CHECKPOINT SAVED
+Completed: 59/60
+Pair time: 0.17 min
+Estimated remaining: 0.2 min
+
+
+============================================================
+[60/60] PAIR 000966
+============================================================
+
+Layer 27
+  Strength -2.0 | A gap=-3.953 | B gap=-6.078
+  Strength -1.0 | A gap=-1.516 | B gap=-4.594
+  Strength +0.0 | A gap=+0.844 | B gap=-2.172
+  Strength +1.0 | A gap=+2.641 | B gap=+0.516
+  Strength +2.0 | A gap=+3.844 | B gap=+2.625
+
+Layer 29
+  Strength -2.0 | A gap=-4.422 | B gap=-6.734
+  Strength -1.0 | A gap=-1.750 | B gap=-4.922
+  Strength +0.0 | A gap=+0.844 | B gap=-2.172
+  Strength +1.0 | A gap=+2.906 | B gap=+0.812
+  Strength +2.0 | A gap=+4.203 | B gap=+3.141
+
+Layer 31
+  Strength -2.0 | A gap=-4.078 | B gap=-6.844
+  Strength -1.0 | A gap=-1.500 | B gap=-4.812
+  Strength +0.0 | A gap=+0.844 | B gap=-2.172
+  Strength +1.0 | A gap=+3.109 | B gap=+0.438
+  Strength +2.0 | A gap=+5.094 | B gap=+2.922
+
+CHECKPOINT SAVED
+Completed: 60/60
+Pair time: 0.17 min
+Estimated remaining: 0.0 min
+
+
+============================================================
+STEERING EXPERIMENT COMPLETE
+============================================================
+Pairs: 60
+Layers: [27, 29, 31]
+Strengths: [-2.0, -1.0, 0.0, 1.0, 2.0]
+Total forward passes: 1800
+Total runtime: 10.22 minutes
+
+Results: /home/sagemaker-user/steering_results/steering_results.json
+Checkpoint: /home/sagemaker-user/steering_results/steering_checkpoint.json

@@ -1,0 +1,902 @@
+[
+  {
+    "pair_id": "000811",
+    "color_a": "yellow",
+    "color_b": "red",
+    "query_color_a": "yellow",
+    "query_color_b": "red",
+    "logit_gap_a": 0.484375,
+    "logit_gap_b": -2.328125,
+    "output_file": "vlm_color_reasoning_dataset/activations/pair_000811.pt"
+  },
+  {
+    "pair_id": "000812",
+    "color_a": "red",
+    "color_b": "yellow",
+    "query_color_a": "red",
+    "query_color_b": "yellow",
+    "logit_gap_a": 0.5,
+    "logit_gap_b": -1.390625,
+    "output_file": "vlm_color_reasoning_dataset/activations/pair_000812.pt"
+  },
+  {
+    "pair_id": "000813",
+    "color_a": "green",
+    "color_b": "purple",
+    "query_color_a": "green",
+    "query_color_b": "purple",
+    "logit_gap_a": 0.296875,
+    "logit_gap_b": -1.609375,
+    "output_file": "vlm_color_reasoning_dataset/activations/pair_000813.pt"
+  },
+  {
+    "pair_id": "000814",
+    "color_a": "purple",
+    "color_b": "yellow",
+    "query_color_a": "purple",
+    "query_color_b": "yellow",
+    "logit_gap_a": 0.734375,
+    "logit_gap_b": -1.625,
+    "output_file": "vlm_color_reasoning_dataset/activations/pair_000814.pt"
+  },
+  {
+    "pair_id": "000815",
+    "color_a": "yellow",
+    "color_b": "orange",
+    "query_color_a": "yellow",
+    "query_color_b": "orange",
+    "logit_gap_a": 0.65625,
+    "logit_gap_b": -1.375,
+    "output_file": "vlm_color_reasoning_dataset/activations/pair_000815.pt"
+  },
+  {
+    "pair_id": "000816",
+    "color_a": "red",
+    "color_b": "green",
+    "query_color_a": "red",
+    "query_color_b": "green",
+    "logit_gap_a": 0.59375,
+    "logit_gap_b": -2.296875,
+    "output_file": "vlm_color_reasoning_dataset/activations/pair_000816.pt"
+  },
+  {
+    "pair_id": "000817",
+    "color_a": "yellow",
+    "color_b": "red",
+    "query_color_a": "yellow",
+    "query_color_b": "red",
+    "logit_gap_a": 1.109375,
+    "logit_gap_b": -1.578125,
+    "output_file": "vlm_color_reasoning_dataset/activations/pair_000817.pt"
+  },
+  {
+    "pair_id": "000818",
+    "color_a": "blue",
+    "color_b": "green",
+    "query_color_a": "blue",
+    "query_color_b": "green",
+    "logit_gap_a": 0.140625,
+    "logit_gap_b": -1.71875,
+    "output_file": "vlm_color_reasoning_dataset/activations/pair_000818.pt"
+  },
+  {
+    "pair_id": "000819",
+    "color_a": "purple",
+    "color_b": "yellow",
+    "query_color_a": "purple",
+    "query_color_b": "yellow",
+    "logit_gap_a": 0.78125,
+    "logit_gap_b": -1.4375,
+    "output_file": "vlm_color_reasoning_dataset/activations/pair_000819.pt"
+  },
+  {
+    "pair_id": "000820",
+    "color_a": "green",
+    "color_b": "orange",
+    "query_color_a": "green",
+    "query_color_b": "orange",
+    "logit_gap_a": 0.859375,
+    "logit_gap_b": -1.90625,
+    "output_file": "vlm_color_reasoning_dataset/activations/pair_000820.pt"
+  },
+  {
+    "pair_id": "000821",
+    "color_a": "red",
+    "color_b": "yellow",
+    "query_color_a": "red",
+    "query_color_b": "yellow",
+    "logit_gap_a": 0.046875,
+    "logit_gap_b": -1.578125,
+    "output_file": "vlm_color_reasoning_dataset/activations/pair_000821.pt"
+  },
+  {
+    "pair_id": "000822",
+    "color_a": "blue",
+    "color_b": "red",
+    "query_color_a": "blue",
+    "query_color_b": "red",
+    "logit_gap_a": 0.375,
+    "logit_gap_b": -1.640625,
+    "output_file": "vlm_color_reasoning_dataset/activations/pair_000822.pt"
+  },
+  {
+    "pair_id": "000823",
+    "color_a": "yellow",
+    "color_b": "purple",
+    "query_color_a": "yellow",
+    "query_color_b": "purple",
+    "logit_gap_a": 1.046875,
+    "logit_gap_b": -2.15625,
+    "output_file": "vlm_color_reasoning_dataset/activations/pair_000823.pt"
+  },
+  {
+    "pair_id": "000824",
+    "color_a": "purple",
+    "color_b": "yellow",
+    "query_color_a": "purple",
+    "query_color_b": "yellow",
+    "logit_gap_a": 0.609375,
+    "logit_gap_b": -1.171875,
+    "output_file": "vlm_color_reasoning_dataset/activations/pair_000824.pt"
+  },
+  {
+    "pair_id": "000825",
+    "color_a": "red",
+    "color_b": "yellow",
+    "query_color_a": "red",
+    "query_color_b": "yellow",
+    "logit_gap_a": 0.40625,
+    "logit_gap_b": -1.65625,
+    "output_file": "vlm_color_reasoning_dataset/activations/pair_000825.pt"
+  },
+  {
+    "pair_id": "000826",
+    "color_a": "orange",
+    "color_b": "green",
+    "query_color_a": "orange",
+    "query_color_b": "green",
+    "logit_gap_a": 0.5,
+    "logit_gap_b": -1.640625,
+    "output_file": "vlm_color_reasoning_dataset/activations/pair_000826.pt"
+  },
+  {
+    "pair_id": "000827",
+    "color_a": "blue",
+    "color_b": "green",
+    "query_color_a": "blue",
+    "query_color_b": "green",
+    "logit_gap_a": 0.5,
+    "logit_gap_b": -1.96875,
+    "output_file": "vlm_color_reasoning_dataset/activations/pair_000827.pt"
+  },
+  {
+    "pair_id": "000828",
+    "color_a": "red",
+    "color_b": "blue",
+    "query_color_a": "red",
+    "query_color_b": "blue",
+    "logit_gap_a": 0.5625,
+    "logit_gap_b": -1.328125,
+    "output_file": "vlm_color_reasoning_dataset/activations/pair_000828.pt"
+  },
+  {
+    "pair_id": "000829",
+    "color_a": "purple",
+    "color_b": "red",
+    "query_color_a": "purple",
+    "query_color_b": "red",
+    "logit_gap_a": 0.359375,
+    "logit_gap_b": -1.703125,
+    "output_file": "vlm_color_reasoning_dataset/activations/pair_000829.pt"
+  },
+  {
+    "pair_id": "000830",
+    "color_a": "orange",
+    "color_b": "purple",
+    "query_color_a": "orange",
+    "query_color_b": "purple",
+    "logit_gap_a": 0.734375,
+    "logit_gap_b": -2.296875,
+    "output_file": "vlm_color_reasoning_dataset/activations/pair_000830.pt"
+  },
+  {
+    "pair_id": "000831",
+    "color_a": "blue",
+    "color_b": "green",
+    "query_color_a": "blue",
+    "query_color_b": "green",
+    "logit_gap_a": 0.5625,
+    "logit_gap_b": -1.546875,
+    "output_file": "vlm_color_reasoning_dataset/activations/pair_000831.pt"
+  },
+  {
+    "pair_id": "000832",
+    "color_a": "blue",
+    "color_b": "green",
+    "query_color_a": "blue",
+    "query_color_b": "green",
+    "logit_gap_a": 0.390625,
+    "logit_gap_b": -1.453125,
+    "output_file": "vlm_color_reasoning_dataset/activations/pair_000832.pt"
+  },
+  {
+    "pair_id": "000833",
+    "color_a": "blue",
+    "color_b": "red",
+    "query_color_a": "blue",
+    "query_color_b": "red",
+    "logit_gap_a": 0.609375,
+    "logit_gap_b": -1.671875,
+    "output_file": "vlm_color_reasoning_dataset/activations/pair_000833.pt"
+  },
+  {
+    "pair_id": "000834",
+    "color_a": "green",
+    "color_b": "blue",
+    "query_color_a": "green",
+    "query_color_b": "blue",
+    "logit_gap_a": 0.765625,
+    "logit_gap_b": -1.453125,
+    "output_file": "vlm_color_reasoning_dataset/activations/pair_000834.pt"
+  },
+  {
+    "pair_id": "000835",
+    "color_a": "blue",
+    "color_b": "orange",
+    "query_color_a": "blue",
+    "query_color_b": "orange",
+    "logit_gap_a": 0.421875,
+    "logit_gap_b": -1.0625,
+    "output_file": "vlm_color_reasoning_dataset/activations/pair_000835.pt"
+  },
+  {
+    "pair_id": "000836",
+    "color_a": "blue",
+    "color_b": "purple",
+    "query_color_a": "blue",
+    "query_color_b": "purple",
+    "logit_gap_a": 0.609375,
+    "logit_gap_b": -2.09375,
+    "output_file": "vlm_color_reasoning_dataset/activations/pair_000836.pt"
+  },
+  {
+    "pair_id": "000837",
+    "color_a": "orange",
+    "color_b": "red",
+    "query_color_a": "orange",
+    "query_color_b": "red",
+    "logit_gap_a": 0.515625,
+    "logit_gap_b": -2.109375,
+    "output_file": "vlm_color_reasoning_dataset/activations/pair_000837.pt"
+  },
+  {
+    "pair_id": "000838",
+    "color_a": "yellow",
+    "color_b": "blue",
+    "query_color_a": "yellow",
+    "query_color_b": "blue",
+    "logit_gap_a": 0.59375,
+    "logit_gap_b": -1.53125,
+    "output_file": "vlm_color_reasoning_dataset/activations/pair_000838.pt"
+  },
+  {
+    "pair_id": "000839",
+    "color_a": "yellow",
+    "color_b": "purple",
+    "query_color_a": "yellow",
+    "query_color_b": "purple",
+    "logit_gap_a": 0.640625,
+    "logit_gap_b": -2.296875,
+    "output_file": "vlm_color_reasoning_dataset/activations/pair_000839.pt"
+  },
+  {
+    "pair_id": "000840",
+    "color_a": "yellow",
+    "color_b": "purple",
+    "query_color_a": "yellow",
+    "query_color_b": "purple",
+    "logit_gap_a": 0.71875,
+    "logit_gap_b": -1.640625,
+    "output_file": "vlm_color_reasoning_dataset/activations/pair_000840.pt"
+  },
+  {
+    "pair_id": "000841",
+    "color_a": "orange",
+    "color_b": "purple",
+    "query_color_a": "orange",
+    "query_color_b": "purple",
+    "logit_gap_a": 0.671875,
+    "logit_gap_b": -1.828125,
+    "output_file": "vlm_color_reasoning_dataset/activations/pair_000841.pt"
+  },
+  {
+    "pair_id": "000842",
+    "color_a": "purple",
+    "color_b": "orange",
+    "query_color_a": "purple",
+    "query_color_b": "orange",
+    "logit_gap_a": 0.734375,
+    "logit_gap_b": -0.96875,
+    "output_file": "vlm_color_reasoning_dataset/activations/pair_000842.pt"
+  },
+  {
+    "pair_id": "000843",
+    "color_a": "green",
+    "color_b": "orange",
+    "query_color_a": "green",
+    "query_color_b": "orange",
+    "logit_gap_a": 0.71875,
+    "logit_gap_b": -1.625,
+    "output_file": "vlm_color_reasoning_dataset/activations/pair_000843.pt"
+  },
+  {
+    "pair_id": "000844",
+    "color_a": "yellow",
+    "color_b": "blue",
+    "query_color_a": "yellow",
+    "query_color_b": "blue",
+    "logit_gap_a": 0.921875,
+    "logit_gap_b": -2.171875,
+    "output_file": "vlm_color_reasoning_dataset/activations/pair_000844.pt"
+  },
+  {
+    "pair_id": "000845",
+    "color_a": "red",
+    "color_b": "yellow",
+    "query_color_a": "red",
+    "query_color_b": "yellow",
+    "logit_gap_a": 0.265625,
+    "logit_gap_b": -1.59375,
+    "output_file": "vlm_color_reasoning_dataset/activations/pair_000845.pt"
+  },
+  {
+    "pair_id": "000846",
+    "color_a": "green",
+    "color_b": "yellow",
+    "query_color_a": "green",
+    "query_color_b": "yellow",
+    "logit_gap_a": 0.234375,
+    "logit_gap_b": -1.65625,
+    "output_file": "vlm_color_reasoning_dataset/activations/pair_000846.pt"
+  },
+  {
+    "pair_id": "000847",
+    "color_a": "green",
+    "color_b": "purple",
+    "query_color_a": "green",
+    "query_color_b": "purple",
+    "logit_gap_a": 0.390625,
+    "logit_gap_b": -1.578125,
+    "output_file": "vlm_color_reasoning_dataset/activations/pair_000847.pt"
+  },
+  {
+    "pair_id": "000848",
+    "color_a": "green",
+    "color_b": "red",
+    "query_color_a": "green",
+    "query_color_b": "red",
+    "logit_gap_a": 0.21875,
+    "logit_gap_b": -1.515625,
+    "output_file": "vlm_color_reasoning_dataset/activations/pair_000848.pt"
+  },
+  {
+    "pair_id": "000849",
+    "color_a": "purple",
+    "color_b": "red",
+    "query_color_a": "purple",
+    "query_color_b": "red",
+    "logit_gap_a": 0.875,
+    "logit_gap_b": -1.125,
+    "output_file": "vlm_color_reasoning_dataset/activations/pair_000849.pt"
+  },
+  {
+    "pair_id": "000850",
+    "color_a": "yellow",
+    "color_b": "green",
+    "query_color_a": "yellow",
+    "query_color_b": "green",
+    "logit_gap_a": 0.15625,
+    "logit_gap_b": -1.984375,
+    "output_file": "vlm_color_reasoning_dataset/activations/pair_000850.pt"
+  },
+  {
+    "pair_id": "000851",
+    "color_a": "yellow",
+    "color_b": "red",
+    "query_color_a": "yellow",
+    "query_color_b": "red",
+    "logit_gap_a": 0.859375,
+    "logit_gap_b": -1.375,
+    "output_file": "vlm_color_reasoning_dataset/activations/pair_000851.pt"
+  },
+  {
+    "pair_id": "000852",
+    "color_a": "green",
+    "color_b": "red",
+    "query_color_a": "green",
+    "query_color_b": "red",
+    "logit_gap_a": 0.65625,
+    "logit_gap_b": -1.296875,
+    "output_file": "vlm_color_reasoning_dataset/activations/pair_000852.pt"
+  },
+  {
+    "pair_id": "000853",
+    "color_a": "green",
+    "color_b": "red",
+    "query_color_a": "green",
+    "query_color_b": "red",
+    "logit_gap_a": 0.40625,
+    "logit_gap_b": -1.703125,
+    "output_file": "vlm_color_reasoning_dataset/activations/pair_000853.pt"
+  },
+  {
+    "pair_id": "000854",
+    "color_a": "red",
+    "color_b": "orange",
+    "query_color_a": "red",
+    "query_color_b": "orange",
+    "logit_gap_a": 0.0625,
+    "logit_gap_b": -1.578125,
+    "output_file": "vlm_color_reasoning_dataset/activations/pair_000854.pt"
+  },
+  {
+    "pair_id": "000855",
+    "color_a": "purple",
+    "color_b": "orange",
+    "query_color_a": "purple",
+    "query_color_b": "orange",
+    "logit_gap_a": 1.125,
+    "logit_gap_b": -1.546875,
+    "output_file": "vlm_color_reasoning_dataset/activations/pair_000855.pt"
+  },
+  {
+    "pair_id": "000856",
+    "color_a": "yellow",
+    "color_b": "purple",
+    "query_color_a": "yellow",
+    "query_color_b": "purple",
+    "logit_gap_a": 0.4375,
+    "logit_gap_b": -1.546875,
+    "output_file": "vlm_color_reasoning_dataset/activations/pair_000856.pt"
+  },
+  {
+    "pair_id": "000857",
+    "color_a": "yellow",
+    "color_b": "purple",
+    "query_color_a": "yellow",
+    "query_color_b": "purple",
+    "logit_gap_a": 0.765625,
+    "logit_gap_b": -1.53125,
+    "output_file": "vlm_color_reasoning_dataset/activations/pair_000857.pt"
+  },
+  {
+    "pair_id": "000858",
+    "color_a": "red",
+    "color_b": "purple",
+    "query_color_a": "red",
+    "query_color_b": "purple",
+    "logit_gap_a": 0.03125,
+    "logit_gap_b": -0.6875,
+    "output_file": "vlm_color_reasoning_dataset/activations/pair_000858.pt"
+  },
+  {
+    "pair_id": "000859",
+    "color_a": "yellow",
+    "color_b": "purple",
+    "query_color_a": "yellow",
+    "query_color_b": "purple",
+    "logit_gap_a": 0.765625,
+    "logit_gap_b": -2.125,
+    "output_file": "vlm_color_reasoning_dataset/activations/pair_000859.pt"
+  },
+  {
+    "pair_id": "000860",
+    "color_a": "blue",
+    "color_b": "orange",
+    "query_color_a": "blue",
+    "query_color_b": "orange",
+    "logit_gap_a": 0.609375,
+    "logit_gap_b": -0.921875,
+    "output_file": "vlm_color_reasoning_dataset/activations/pair_000860.pt"
+  },
+  {
+    "pair_id": "000861",
+    "color_a": "green",
+    "color_b": "purple",
+    "query_color_a": "green",
+    "query_color_b": "purple",
+    "logit_gap_a": 0.4375,
+    "logit_gap_b": -1.859375,
+    "output_file": "vlm_color_reasoning_dataset/activations/pair_000861.pt"
+  },
+  {
+    "pair_id": "000862",
+    "color_a": "purple",
+    "color_b": "yellow",
+    "query_color_a": "purple",
+    "query_color_b": "yellow",
+    "logit_gap_a": 0.671875,
+    "logit_gap_b": -1.46875,
+    "output_file": "vlm_color_reasoning_dataset/activations/pair_000862.pt"
+  },
+  {
+    "pair_id": "000863",
+    "color_a": "blue",
+    "color_b": "red",
+    "query_color_a": "blue",
+    "query_color_b": "red",
+    "logit_gap_a": 0.390625,
+    "logit_gap_b": -1.390625,
+    "output_file": "vlm_color_reasoning_dataset/activations/pair_000863.pt"
+  },
+  {
+    "pair_id": "000864",
+    "color_a": "red",
+    "color_b": "yellow",
+    "query_color_a": "red",
+    "query_color_b": "yellow",
+    "logit_gap_a": 0.4375,
+    "logit_gap_b": -2.15625,
+    "output_file": "vlm_color_reasoning_dataset/activations/pair_000864.pt"
+  },
+  {
+    "pair_id": "000865",
+    "color_a": "green",
+    "color_b": "red",
+    "query_color_a": "green",
+    "query_color_b": "red",
+    "logit_gap_a": 0.875,
+    "logit_gap_b": -1.390625,
+    "output_file": "vlm_color_reasoning_dataset/activations/pair_000865.pt"
+  },
+  {
+    "pair_id": "000866",
+    "color_a": "blue",
+    "color_b": "purple",
+    "query_color_a": "blue",
+    "query_color_b": "purple",
+    "logit_gap_a": 0.609375,
+    "logit_gap_b": -1.78125,
+    "output_file": "vlm_color_reasoning_dataset/activations/pair_000866.pt"
+  },
+  {
+    "pair_id": "000867",
+    "color_a": "red",
+    "color_b": "blue",
+    "query_color_a": "red",
+    "query_color_b": "blue",
+    "logit_gap_a": 0.8125,
+    "logit_gap_b": -1.96875,
+    "output_file": "vlm_color_reasoning_dataset/activations/pair_000867.pt"
+  },
+  {
+    "pair_id": "000868",
+    "color_a": "yellow",
+    "color_b": "orange",
+    "query_color_a": "yellow",
+    "query_color_b": "orange",
+    "logit_gap_a": 0.453125,
+    "logit_gap_b": -1.40625,
+    "output_file": "vlm_color_reasoning_dataset/activations/pair_000868.pt"
+  },
+  {
+    "pair_id": "000869",
+    "color_a": "yellow",
+    "color_b": "purple",
+    "query_color_a": "yellow",
+    "query_color_b": "purple",
+    "logit_gap_a": 0.90625,
+    "logit_gap_b": -1.625,
+    "output_file": "vlm_color_reasoning_dataset/activations/pair_000869.pt"
+  },
+  {
+    "pair_id": "000870",
+    "color_a": "orange",
+    "color_b": "purple",
+    "query_color_a": "orange",
+    "query_color_b": "purple",
+    "logit_gap_a": 0.34375,
+    "logit_gap_b": -2.5,
+    "output_file": "vlm_color_reasoning_dataset/activations/pair_000870.pt"
+  },
+  {
+    "pair_id": "000871",
+    "color_a": "blue",
+    "color_b": "green",
+    "query_color_a": "blue",
+    "query_color_b": "green",
+    "logit_gap_a": 0.515625,
+    "logit_gap_b": -1.609375,
+    "output_file": "vlm_color_reasoning_dataset/activations/pair_000871.pt"
+  },
+  {
+    "pair_id": "000872",
+    "color_a": "orange",
+    "color_b": "green",
+    "query_color_a": "orange",
+    "query_color_b": "green",
+    "logit_gap_a": 0.5,
+    "logit_gap_b": -1.96875,
+    "output_file": "vlm_color_reasoning_dataset/activations/pair_000872.pt"
+  },
+  {
+    "pair_id": "000873",
+    "color_a": "yellow",
+    "color_b": "orange",
+    "query_color_a": "yellow",
+    "query_color_b": "orange",
+    "logit_gap_a": 0.390625,
+    "logit_gap_b": -1.734375,
+    "output_file": "vlm_color_reasoning_dataset/activations/pair_000873.pt"
+  },
+  {
+    "pair_id": "000874",
+    "color_a": "purple",
+    "color_b": "green",
+    "query_color_a": "purple",
+    "query_color_b": "green",
+    "logit_gap_a": 1.125,
+    "logit_gap_b": -1.734375,
+    "output_file": "vlm_color_reasoning_dataset/activations/pair_000874.pt"
+  },
+  {
+    "pair_id": "000875",
+    "color_a": "red",
+    "color_b": "green",
+    "query_color_a": "red",
+    "query_color_b": "green",
+    "logit_gap_a": 0.203125,
+    "logit_gap_b": -1.453125,
+    "output_file": "vlm_color_reasoning_dataset/activations/pair_000875.pt"
+  },
+  {
+    "pair_id": "000876",
+    "color_a": "green",
+    "color_b": "red",
+    "query_color_a": "green",
+    "query_color_b": "red",
+    "logit_gap_a": 0.53125,
+    "logit_gap_b": -1.828125,
+    "output_file": "vlm_color_reasoning_dataset/activations/pair_000876.pt"
+  },
+  {
+    "pair_id": "000877",
+    "color_a": "red",
+    "color_b": "purple",
+    "query_color_a": "red",
+    "query_color_b": "purple",
+    "logit_gap_a": 0.15625,
+    "logit_gap_b": -1.671875,
+    "output_file": "vlm_color_reasoning_dataset/activations/pair_000877.pt"
+  },
+  {
+    "pair_id": "000878",
+    "color_a": "yellow",
+    "color_b": "orange",
+    "query_color_a": "yellow",
+    "query_color_b": "orange",
+    "logit_gap_a": 0.734375,
+    "logit_gap_b": -1.3125,
+    "output_file": "vlm_color_reasoning_dataset/activations/pair_000878.pt"
+  },
+  {
+    "pair_id": "000879",
+    "color_a": "green",
+    "color_b": "orange",
+    "query_color_a": "green",
+    "query_color_b": "orange",
+    "logit_gap_a": 0.3125,
+    "logit_gap_b": -0.46875,
+    "output_file": "vlm_color_reasoning_dataset/activations/pair_000879.pt"
+  },
+  {
+    "pair_id": "000880",
+    "color_a": "purple",
+    "color_b": "orange",
+    "query_color_a": "purple",
+    "query_color_b": "orange",
+    "logit_gap_a": 0.453125,
+    "logit_gap_b": -1.59375,
+    "output_file": "vlm_color_reasoning_dataset/activations/pair_000880.pt"
+  },
+  {
+    "pair_id": "000881",
+    "color_a": "blue",
+    "color_b": "green",
+    "query_color_a": "blue",
+    "query_color_b": "green",
+    "logit_gap_a": 0.609375,
+    "logit_gap_b": -1.421875,
+    "output_file": "vlm_color_reasoning_dataset/activations/pair_000881.pt"
+  },
+  {
+    "pair_id": "000882",
+    "color_a": "purple",
+    "color_b": "red",
+    "query_color_a": "purple",
+    "query_color_b": "red",
+    "logit_gap_a": 1.09375,
+    "logit_gap_b": -1.109375,
+    "output_file": "vlm_color_reasoning_dataset/activations/pair_000882.pt"
+  },
+  {
+    "pair_id": "000883",
+    "color_a": "orange",
+    "color_b": "blue",
+    "query_color_a": "orange",
+    "query_color_b": "blue",
+    "logit_gap_a": 0.75,
+    "logit_gap_b": -1.796875,
+    "output_file": "vlm_color_reasoning_dataset/activations/pair_000883.pt"
+  },
+  {
+    "pair_id": "000884",
+    "color_a": "orange",
+    "color_b": "green",
+    "query_color_a": "orange",
+    "query_color_b": "green",
+    "logit_gap_a": 0.4375,
+    "logit_gap_b": -1.421875,
+    "output_file": "vlm_color_reasoning_dataset/activations/pair_000884.pt"
+  },
+  {
+    "pair_id": "000885",
+    "color_a": "orange",
+    "color_b": "yellow",
+    "query_color_a": "orange",
+    "query_color_b": "yellow",
+    "logit_gap_a": 0.1875,
+    "logit_gap_b": -1.5625,
+    "output_file": "vlm_color_reasoning_dataset/activations/pair_000885.pt"
+  },
+  {
+    "pair_id": "000886",
+    "color_a": "purple",
+    "color_b": "blue",
+    "query_color_a": "purple",
+    "query_color_b": "blue",
+    "logit_gap_a": 0.46875,
+    "logit_gap_b": -1.796875,
+    "output_file": "vlm_color_reasoning_dataset/activations/pair_000886.pt"
+  },
+  {
+    "pair_id": "000887",
+    "color_a": "orange",
+    "color_b": "red",
+    "query_color_a": "orange",
+    "query_color_b": "red",
+    "logit_gap_a": 0.703125,
+    "logit_gap_b": -1.71875,
+    "output_file": "vlm_color_reasoning_dataset/activations/pair_000887.pt"
+  },
+  {
+    "pair_id": "000888",
+    "color_a": "purple",
+    "color_b": "green",
+    "query_color_a": "purple",
+    "query_color_b": "green",
+    "logit_gap_a": 0.546875,
+    "logit_gap_b": -1.203125,
+    "output_file": "vlm_color_reasoning_dataset/activations/pair_000888.pt"
+  },
+  {
+    "pair_id": "000889",
+    "color_a": "yellow",
+    "color_b": "green",
+    "query_color_a": "yellow",
+    "query_color_b": "green",
+    "logit_gap_a": 0.53125,
+    "logit_gap_b": -1.75,
+    "output_file": "vlm_color_reasoning_dataset/activations/pair_000889.pt"
+  },
+  {
+    "pair_id": "000890",
+    "color_a": "purple",
+    "color_b": "blue",
+    "query_color_a": "purple",
+    "query_color_b": "blue",
+    "logit_gap_a": 0.609375,
+    "logit_gap_b": -1.34375,
+    "output_file": "vlm_color_reasoning_dataset/activations/pair_000890.pt"
+  },
+  {
+    "pair_id": "000891",
+    "color_a": "red",
+    "color_b": "yellow",
+    "query_color_a": "red",
+    "query_color_b": "yellow",
+    "logit_gap_a": 0.265625,
+    "logit_gap_b": -1.296875,
+    "output_file": "vlm_color_reasoning_dataset/activations/pair_000891.pt"
+  },
+  {
+    "pair_id": "000892",
+    "color_a": "green",
+    "color_b": "purple",
+    "query_color_a": "green",
+    "query_color_b": "purple",
+    "logit_gap_a": 0.6875,
+    "logit_gap_b": -1.484375,
+    "output_file": "vlm_color_reasoning_dataset/activations/pair_000892.pt"
+  },
+  {
+    "pair_id": "000893",
+    "color_a": "red",
+    "color_b": "green",
+    "query_color_a": "red",
+    "query_color_b": "green",
+    "logit_gap_a": 0.25,
+    "logit_gap_b": -1.796875,
+    "output_file": "vlm_color_reasoning_dataset/activations/pair_000893.pt"
+  },
+  {
+    "pair_id": "000894",
+    "color_a": "blue",
+    "color_b": "green",
+    "query_color_a": "blue",
+    "query_color_b": "green",
+    "logit_gap_a": 0.125,
+    "logit_gap_b": -1.21875,
+    "output_file": "vlm_color_reasoning_dataset/activations/pair_000894.pt"
+  },
+  {
+    "pair_id": "000895",
+    "color_a": "blue",
+    "color_b": "green",
+    "query_color_a": "blue",
+    "query_color_b": "green",
+    "logit_gap_a": 0.34375,
+    "logit_gap_b": -1.625,
+    "output_file": "vlm_color_reasoning_dataset/activations/pair_000895.pt"
+  },
+  {
+    "pair_id": "000896",
+    "color_a": "blue",
+    "color_b": "yellow",
+    "query_color_a": "blue",
+    "query_color_b": "yellow",
+    "logit_gap_a": 0.46875,
+    "logit_gap_b": -1.59375,
+    "output_file": "vlm_color_reasoning_dataset/activations/pair_000896.pt"
+  },
+  {
+    "pair_id": "000897",
+    "color_a": "blue",
+    "color_b": "orange",
+    "query_color_a": "blue",
+    "query_color_b": "orange",
+    "logit_gap_a": 0.609375,
+    "logit_gap_b": -1.515625,
+    "output_file": "vlm_color_reasoning_dataset/activations/pair_000897.pt"
+  },
+  {
+    "pair_id": "000898",
+    "color_a": "red",
+    "color_b": "blue",
+    "query_color_a": "red",
+    "query_color_b": "blue",
+    "logit_gap_a": 0.140625,
+    "logit_gap_b": -1.453125,
+    "output_file": "vlm_color_reasoning_dataset/activations/pair_000898.pt"
+  },
+  {
+    "pair_id": "000899",
+    "color_a": "green",
+    "color_b": "red",
+    "query_color_a": "green",
+    "query_color_b": "red",
+    "logit_gap_a": 0.46875,
+    "logit_gap_b": -1.125,
+    "output_file": "vlm_color_reasoning_dataset/activations/pair_000899.pt"
+  },
+  {
+    "pair_id": "000900",
+    "color_a": "orange",
+    "color_b": "purple",
+    "query_color_a": "orange",
+    "query_color_b": "purple",
+    "logit_gap_a": 0.640625,
+    "logit_gap_b": -2.015625,
+    "output_file": "vlm_color_reasoning_dataset/activations/pair_000900.pt"
+  }
+]

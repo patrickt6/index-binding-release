@@ -1,0 +1,542 @@
+[
+  {
+    "pair_id": "000025",
+    "image_a": "000025_A.png",
+    "image_b": "000025_B.png",
+    "prompt_a": "Which picture has the purple shape? Option A or B.",
+    "prompt_b": "Which picture has the red shape? Option A or B.",
+    "layers": {},
+    "elapsed_seconds": 10.479342937469482
+  },
+  {
+    "pair_id": "000034",
+    "image_a": "000034_A.png",
+    "image_b": "000034_B.png",
+    "prompt_a": "Which picture has the green shape? Option A or B.",
+    "prompt_b": "Which picture has the yellow shape? Option A or B.",
+    "layers": {},
+    "elapsed_seconds": 10.408625841140747
+  },
+  {
+    "pair_id": "000039",
+    "image_a": "000039_A.png",
+    "image_b": "000039_B.png",
+    "prompt_a": "Which picture has the orange shape? Option A or B.",
+    "prompt_b": "Which picture has the red shape? Option A or B.",
+    "layers": {},
+    "elapsed_seconds": 10.434209823608398
+  },
+  {
+    "pair_id": "000050",
+    "image_a": "000050_A.png",
+    "image_b": "000050_B.png",
+    "prompt_a": "Which picture has the green shape? Option A or B.",
+    "prompt_b": "Which picture has the purple shape? Option A or B.",
+    "layers": {},
+    "elapsed_seconds": 10.45588731765747
+  },
+  {
+    "pair_id": "000054",
+    "image_a": "000054_A.png",
+    "image_b": "000054_B.png",
+    "prompt_a": "Which picture has the orange shape? Option A or B.",
+    "prompt_b": "Which picture has the blue shape? Option A or B.",
+    "layers": {},
+    "elapsed_seconds": 10.532150268554688
+  },
+  {
+    "pair_id": "000077",
+    "image_a": "000077_A.png",
+    "image_b": "000077_B.png",
+    "prompt_a": "Which picture has the orange shape? Option A or B.",
+    "prompt_b": "Which picture has the green shape? Option A or B.",
+    "layers": {},
+    "elapsed_seconds": 10.329666137695312
+  },
+  {
+    "pair_id": "000086",
+    "image_a": "000086_A.png",
+    "image_b": "000086_B.png",
+    "prompt_a": "Which picture has the green shape? Option A or B.",
+    "prompt_b": "Which picture has the purple shape? Option A or B.",
+    "layers": {},
+    "elapsed_seconds": 10.386996030807495
+  },
+  {
+    "pair_id": "000114",
+    "image_a": "000114_A.png",
+    "image_b": "000114_B.png",
+    "prompt_a": "Which picture has the purple shape? Option A or B.",
+    "prompt_b": "Which picture has the red shape? Option A or B.",
+    "layers": {},
+    "elapsed_seconds": 10.462811470031738
+  },
+  {
+    "pair_id": "000175",
+    "image_a": "000175_A.png",
+    "image_b": "000175_B.png",
+    "prompt_a": "Which picture has the yellow shape? Option A or B.",
+    "prompt_b": "Which picture has the green shape? Option A or B.",
+    "layers": {},
+    "elapsed_seconds": 10.294142007827759
+  },
+  {
+    "pair_id": "000185",
+    "image_a": "000185_A.png",
+    "image_b": "000185_B.png",
+    "prompt_a": "Which picture has the yellow shape? Option A or B.",
+    "prompt_b": "Which picture has the purple shape? Option A or B.",
+    "layers": {},
+    "elapsed_seconds": 10.40398907661438
+  },
+  {
+    "pair_id": "000203",
+    "image_a": "000203_A.png",
+    "image_b": "000203_B.png",
+    "prompt_a": "Which picture has the blue shape? Option A or B.",
+    "prompt_b": "Which picture has the yellow shape? Option A or B.",
+    "layers": {},
+    "elapsed_seconds": 10.328733444213867
+  },
+  {
+    "pair_id": "000222",
+    "image_a": "000222_A.png",
+    "image_b": "000222_B.png",
+    "prompt_a": "Which picture has the blue shape? Option A or B.",
+    "prompt_b": "Which picture has the red shape? Option A or B.",
+    "layers": {},
+    "elapsed_seconds": 10.266857862472534
+  },
+  {
+    "pair_id": "000265",
+    "image_a": "000265_A.png",
+    "image_b": "000265_B.png",
+    "prompt_a": "Which picture has the purple shape? Option A or B.",
+    "prompt_b": "Which picture has the orange shape? Option A or B.",
+    "layers": {},
+    "elapsed_seconds": 10.229494094848633
+  },
+  {
+    "pair_id": "000299",
+    "image_a": "000299_A.png",
+    "image_b": "000299_B.png",
+    "prompt_a": "Which picture has the purple shape? Option A or B.",
+    "prompt_b": "Which picture has the orange shape? Option A or B.",
+    "layers": {},
+    "elapsed_seconds": 10.346060276031494
+  },
+  {
+    "pair_id": "000335",
+    "image_a": "000335_A.png",
+    "image_b": "000335_B.png",
+    "prompt_a": "Which picture has the orange shape? Option A or B.",
+    "prompt_b": "Which picture has the yellow shape? Option A or B.",
+    "layers": {},
+    "elapsed_seconds": 10.22374677658081
+  },
+  {
+    "pair_id": "000337",
+    "image_a": "000337_A.png",
+    "image_b": "000337_B.png",
+    "prompt_a": "Which picture has the yellow shape? Option A or B.",
+    "prompt_b": "Which picture has the blue shape? Option A or B.",
+    "layers": {},
+    "elapsed_seconds": 10.230041027069092
+  },
+  {
+    "pair_id": "000351",
+    "image_a": "000351_A.png",
+    "image_b": "000351_B.png",
+    "prompt_a": "Which picture has the yellow shape? Option A or B.",
+    "prompt_b": "Which picture has the red shape? Option A or B.",
+    "layers": {},
+    "elapsed_seconds": 10.315320253372192
+  },
+  {
+    "pair_id": "000355",
+    "image_a": "000355_A.png",
+    "image_b": "000355_B.png",
+    "prompt_a": "Which picture has the orange shape? Option A or B.",
+    "prompt_b": "Which picture has the red shape? Option A or B.",
+    "layers": {},
+    "elapsed_seconds": 10.2737455368042
+  },
+  {
+    "pair_id": "000365",
+    "image_a": "000365_A.png",
+    "image_b": "000365_B.png",
+    "prompt_a": "Which picture has the orange shape? Option A or B.",
+    "prompt_b": "Which picture has the red shape? Option A or B.",
+    "layers": {},
+    "elapsed_seconds": 10.229101181030273
+  },
+  {
+    "pair_id": "000370",
+    "image_a": "000370_A.png",
+    "image_b": "000370_B.png",
+    "prompt_a": "Which picture has the blue shape? Option A or B.",
+    "prompt_b": "Which picture has the yellow shape? Option A or B.",
+    "layers": {},
+    "elapsed_seconds": 10.356404542922974
+  },
+  {
+    "pair_id": "000415",
+    "image_a": "000415_A.png",
+    "image_b": "000415_B.png",
+    "prompt_a": "Which picture has the orange shape? Option A or B.",
+    "prompt_b": "Which picture has the blue shape? Option A or B.",
+    "layers": {},
+    "elapsed_seconds": 10.281076192855835
+  },
+  {
+    "pair_id": "000419",
+    "image_a": "000419_A.png",
+    "image_b": "000419_B.png",
+    "prompt_a": "Which picture has the green shape? Option A or B.",
+    "prompt_b": "Which picture has the yellow shape? Option A or B.",
+    "layers": {},
+    "elapsed_seconds": 10.30624532699585
+  },
+  {
+    "pair_id": "000427",
+    "image_a": "000427_A.png",
+    "image_b": "000427_B.png",
+    "prompt_a": "Which picture has the orange shape? Option A or B.",
+    "prompt_b": "Which picture has the purple shape? Option A or B.",
+    "layers": {},
+    "elapsed_seconds": 10.313427448272705
+  },
+  {
+    "pair_id": "000429",
+    "image_a": "000429_A.png",
+    "image_b": "000429_B.png",
+    "prompt_a": "Which picture has the blue shape? Option A or B.",
+    "prompt_b": "Which picture has the orange shape? Option A or B.",
+    "layers": {},
+    "elapsed_seconds": 10.353095769882202
+  },
+  {
+    "pair_id": "000451",
+    "image_a": "000451_A.png",
+    "image_b": "000451_B.png",
+    "prompt_a": "Which picture has the red shape? Option A or B.",
+    "prompt_b": "Which picture has the purple shape? Option A or B.",
+    "layers": {},
+    "elapsed_seconds": 10.312430143356323
+  },
+  {
+    "pair_id": "000468",
+    "image_a": "000468_A.png",
+    "image_b": "000468_B.png",
+    "prompt_a": "Which picture has the orange shape? Option A or B.",
+    "prompt_b": "Which picture has the blue shape? Option A or B.",
+    "layers": {},
+    "elapsed_seconds": 10.125447988510132
+  },
+  {
+    "pair_id": "000477",
+    "image_a": "000477_A.png",
+    "image_b": "000477_B.png",
+    "prompt_a": "Which picture has the red shape? Option A or B.",
+    "prompt_b": "Which picture has the blue shape? Option A or B.",
+    "layers": {},
+    "elapsed_seconds": 10.13071894645691
+  },
+  {
+    "pair_id": "000484",
+    "image_a": "000484_A.png",
+    "image_b": "000484_B.png",
+    "prompt_a": "Which picture has the orange shape? Option A or B.",
+    "prompt_b": "Which picture has the red shape? Option A or B.",
+    "layers": {},
+    "elapsed_seconds": 10.120688199996948
+  },
+  {
+    "pair_id": "000497",
+    "image_a": "000497_A.png",
+    "image_b": "000497_B.png",
+    "prompt_a": "Which picture has the red shape? Option A or B.",
+    "prompt_b": "Which picture has the orange shape? Option A or B.",
+    "layers": {},
+    "elapsed_seconds": 10.127202272415161
+  },
+  {
+    "pair_id": "000502",
+    "image_a": "000502_A.png",
+    "image_b": "000502_B.png",
+    "prompt_a": "Which picture has the yellow shape? Option A or B.",
+    "prompt_b": "Which picture has the blue shape? Option A or B.",
+    "layers": {},
+    "elapsed_seconds": 10.085491418838501
+  },
+  {
+    "pair_id": "000508",
+    "image_a": "000508_A.png",
+    "image_b": "000508_B.png",
+    "prompt_a": "Which picture has the yellow shape? Option A or B.",
+    "prompt_b": "Which picture has the green shape? Option A or B.",
+    "layers": {},
+    "elapsed_seconds": 10.205798864364624
+  },
+  {
+    "pair_id": "000524",
+    "image_a": "000524_A.png",
+    "image_b": "000524_B.png",
+    "prompt_a": "Which picture has the yellow shape? Option A or B.",
+    "prompt_b": "Which picture has the orange shape? Option A or B.",
+    "layers": {},
+    "elapsed_seconds": 10.15480351448059
+  },
+  {
+    "pair_id": "000539",
+    "image_a": "000539_A.png",
+    "image_b": "000539_B.png",
+    "prompt_a": "Which picture has the purple shape? Option A or B.",
+    "prompt_b": "Which picture has the green shape? Option A or B.",
+    "layers": {},
+    "elapsed_seconds": 10.071961164474487
+  },
+  {
+    "pair_id": "000561",
+    "image_a": "000561_A.png",
+    "image_b": "000561_B.png",
+    "prompt_a": "Which picture has the blue shape? Option A or B.",
+    "prompt_b": "Which picture has the yellow shape? Option A or B.",
+    "layers": {},
+    "elapsed_seconds": 10.054126262664795
+  },
+  {
+    "pair_id": "000597",
+    "image_a": "000597_A.png",
+    "image_b": "000597_B.png",
+    "prompt_a": "Which picture has the red shape? Option A or B.",
+    "prompt_b": "Which picture has the purple shape? Option A or B.",
+    "layers": {},
+    "elapsed_seconds": 10.043032169342041
+  },
+  {
+    "pair_id": "000615",
+    "image_a": "000615_A.png",
+    "image_b": "000615_B.png",
+    "prompt_a": "Which picture has the blue shape? Option A or B.",
+    "prompt_b": "Which picture has the yellow shape? Option A or B.",
+    "layers": {},
+    "elapsed_seconds": 10.057222604751587
+  },
+  {
+    "pair_id": "000616",
+    "image_a": "000616_A.png",
+    "image_b": "000616_B.png",
+    "prompt_a": "Which picture has the green shape? Option A or B.",
+    "prompt_b": "Which picture has the purple shape? Option A or B.",
+    "layers": {},
+    "elapsed_seconds": 10.130248308181763
+  },
+  {
+    "pair_id": "000623",
+    "image_a": "000623_A.png",
+    "image_b": "000623_B.png",
+    "prompt_a": "Which picture has the green shape? Option A or B.",
+    "prompt_b": "Which picture has the blue shape? Option A or B.",
+    "layers": {},
+    "elapsed_seconds": 10.146644115447998
+  },
+  {
+    "pair_id": "000631",
+    "image_a": "000631_A.png",
+    "image_b": "000631_B.png",
+    "prompt_a": "Which picture has the red shape? Option A or B.",
+    "prompt_b": "Which picture has the purple shape? Option A or B.",
+    "layers": {},
+    "elapsed_seconds": 10.146124601364136
+  },
+  {
+    "pair_id": "000639",
+    "image_a": "000639_A.png",
+    "image_b": "000639_B.png",
+    "prompt_a": "Which picture has the blue shape? Option A or B.",
+    "prompt_b": "Which picture has the green shape? Option A or B.",
+    "layers": {},
+    "elapsed_seconds": 10.071614503860474
+  },
+  {
+    "pair_id": "000667",
+    "image_a": "000667_A.png",
+    "image_b": "000667_B.png",
+    "prompt_a": "Which picture has the yellow shape? Option A or B.",
+    "prompt_b": "Which picture has the green shape? Option A or B.",
+    "layers": {},
+    "elapsed_seconds": 10.128759384155273
+  },
+  {
+    "pair_id": "000683",
+    "image_a": "000683_A.png",
+    "image_b": "000683_B.png",
+    "prompt_a": "Which picture has the red shape? Option A or B.",
+    "prompt_b": "Which picture has the blue shape? Option A or B.",
+    "layers": {},
+    "elapsed_seconds": 10.177320003509521
+  },
+  {
+    "pair_id": "000721",
+    "image_a": "000721_A.png",
+    "image_b": "000721_B.png",
+    "prompt_a": "Which picture has the blue shape? Option A or B.",
+    "prompt_b": "Which picture has the green shape? Option A or B.",
+    "layers": {},
+    "elapsed_seconds": 10.186537027359009
+  },
+  {
+    "pair_id": "000733",
+    "image_a": "000733_A.png",
+    "image_b": "000733_B.png",
+    "prompt_a": "Which picture has the green shape? Option A or B.",
+    "prompt_b": "Which picture has the yellow shape? Option A or B.",
+    "layers": {},
+    "elapsed_seconds": 10.101394176483154
+  },
+  {
+    "pair_id": "000751",
+    "image_a": "000751_A.png",
+    "image_b": "000751_B.png",
+    "prompt_a": "Which picture has the green shape? Option A or B.",
+    "prompt_b": "Which picture has the purple shape? Option A or B.",
+    "layers": {},
+    "elapsed_seconds": 10.031153202056885
+  },
+  {
+    "pair_id": "000761",
+    "image_a": "000761_A.png",
+    "image_b": "000761_B.png",
+    "prompt_a": "Which picture has the purple shape? Option A or B.",
+    "prompt_b": "Which picture has the orange shape? Option A or B.",
+    "layers": {},
+    "elapsed_seconds": 10.06884479522705
+  },
+  {
+    "pair_id": "000771",
+    "image_a": "000771_A.png",
+    "image_b": "000771_B.png",
+    "prompt_a": "Which picture has the red shape? Option A or B.",
+    "prompt_b": "Which picture has the blue shape? Option A or B.",
+    "layers": {},
+    "elapsed_seconds": 10.108326196670532
+  },
+  {
+    "pair_id": "000777",
+    "image_a": "000777_A.png",
+    "image_b": "000777_B.png",
+    "prompt_a": "Which picture has the green shape? Option A or B.",
+    "prompt_b": "Which picture has the orange shape? Option A or B.",
+    "layers": {},
+    "elapsed_seconds": 10.181026935577393
+  },
+  {
+    "pair_id": "000790",
+    "image_a": "000790_A.png",
+    "image_b": "000790_B.png",
+    "prompt_a": "Which picture has the yellow shape? Option A or B.",
+    "prompt_b": "Which picture has the green shape? Option A or B.",
+    "layers": {},
+    "elapsed_seconds": 10.107473611831665
+  },
+  {
+    "pair_id": "000791",
+    "image_a": "000791_A.png",
+    "image_b": "000791_B.png",
+    "prompt_a": "Which picture has the red shape? Option A or B.",
+    "prompt_b": "Which picture has the green shape? Option A or B.",
+    "layers": {},
+    "elapsed_seconds": 10.072522640228271
+  },
+  {
+    "pair_id": "000810",
+    "image_a": "000810_A.png",
+    "image_b": "000810_B.png",
+    "prompt_a": "Which picture has the red shape? Option A or B.",
+    "prompt_b": "Which picture has the orange shape? Option A or B.",
+    "layers": {},
+    "elapsed_seconds": 10.0935959815979
+  },
+  {
+    "pair_id": "000849",
+    "image_a": "000849_A.png",
+    "image_b": "000849_B.png",
+    "prompt_a": "Which picture has the purple shape? Option A or B.",
+    "prompt_b": "Which picture has the red shape? Option A or B.",
+    "layers": {},
+    "elapsed_seconds": 10.132397174835205
+  },
+  {
+    "pair_id": "000880",
+    "image_a": "000880_A.png",
+    "image_b": "000880_B.png",
+    "prompt_a": "Which picture has the purple shape? Option A or B.",
+    "prompt_b": "Which picture has the orange shape? Option A or B.",
+    "layers": {},
+    "elapsed_seconds": 10.236937999725342
+  },
+  {
+    "pair_id": "000896",
+    "image_a": "000896_A.png",
+    "image_b": "000896_B.png",
+    "prompt_a": "Which picture has the blue shape? Option A or B.",
+    "prompt_b": "Which picture has the yellow shape? Option A or B.",
+    "layers": {},
+    "elapsed_seconds": 10.241377592086792
+  },
+  {
+    "pair_id": "000897",
+    "image_a": "000897_A.png",
+    "image_b": "000897_B.png",
+    "prompt_a": "Which picture has the blue shape? Option A or B.",
+    "prompt_b": "Which picture has the orange shape? Option A or B.",
+    "layers": {},
+    "elapsed_seconds": 10.25859522819519
+  },
+  {
+    "pair_id": "000910",
+    "image_a": "000910_A.png",
+    "image_b": "000910_B.png",
+    "prompt_a": "Which picture has the purple shape? Option A or B.",
+    "prompt_b": "Which picture has the yellow shape? Option A or B.",
+    "layers": {},
+    "elapsed_seconds": 10.23218560218811
+  },
+  {
+    "pair_id": "000923",
+    "image_a": "000923_A.png",
+    "image_b": "000923_B.png",
+    "prompt_a": "Which picture has the green shape? Option A or B.",
+    "prompt_b": "Which picture has the purple shape? Option A or B.",
+    "layers": {},
+    "elapsed_seconds": 10.386425495147705
+  },
+  {
+    "pair_id": "000925",
+    "image_a": "000925_A.png",
+    "image_b": "000925_B.png",
+    "prompt_a": "Which picture has the red shape? Option A or B.",
+    "prompt_b": "Which picture has the green shape? Option A or B.",
+    "layers": {},
+    "elapsed_seconds": 10.080334901809692
+  },
+  {
+    "pair_id": "000941",
+    "image_a": "000941_A.png",
+    "image_b": "000941_B.png",
+    "prompt_a": "Which picture has the yellow shape? Option A or B.",
+    "prompt_b": "Which picture has the blue shape? Option A or B.",
+    "layers": {},
+    "elapsed_seconds": 10.117830991744995
+  },
+  {
+    "pair_id": "000966",
+    "image_a": "000966_A.png",
+    "image_b": "000966_B.png",
+    "prompt_a": "Which picture has the purple shape? Option A or B.",
+    "prompt_b": "Which picture has the red shape? Option A or B.",
+    "layers": {},
+    "elapsed_seconds": 10.162365913391113
+  }
+]

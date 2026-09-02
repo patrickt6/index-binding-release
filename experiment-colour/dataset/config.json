@@ -1,0 +1,25 @@
+{
+  "seed": 42,
+  "num_image_pairs": 1000,
+  "num_total_prompts": 2000,
+  "train_pairs": 800,
+  "test_pairs": 200,
+  "image_size": 224,
+  "colors": [
+    "red",
+    "blue",
+    "green",
+    "yellow",
+    "purple",
+    "orange"
+  ],
+  "shapes": [
+    "circle",
+    "square",
+    "triangle",
+    "pentagon",
+    "star"
+  ],
+  "prompt_template": "Which picture has the {color} shape? Option A or B.",
+  "contrastive_design": "Each image pair is queried twice. The images remain identical while the queried color changes."
+}

@@ -1,0 +1,11 @@
+{
+  "baseline_p_target_mean": 0.7304095097556419,
+  "baseline_p_target_std": 0.11639780295783896,
+  "baseline_accuracy": 0.9833333333333333,
+  "baseline_frac_saturated": 0.0,
+  "alpha2_p_target_mean": 0.5116727825525298,
+  "alpha2_accuracy": 0.5,
+  "alpha2_frac_saturated": 0.30833333333333335,
+  "note": "p_target is the two-alternative conditional probability P(correct | {A,B}) = sigmoid(+/- gap). It is NOT the full-vocabulary probability, which the stored files do not permit recovering.",
+  "provenance": "Computed locally in pure Python (no numpy/pandas available); replicates pipeline.ipynb SS7.18-7.19."
+}

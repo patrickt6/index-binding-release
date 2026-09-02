@@ -1,0 +1,602 @@
+[
+  {
+    "pair_id": "000025",
+    "color_a": "purple",
+    "color_b": "red",
+    "query_color_a": "purple",
+    "query_color_b": "red",
+    "logit_gap_a": 0.765625,
+    "logit_gap_b": -1.640625,
+    "output_file": "/content/drive/MyDrive/vlm_color_reasoning_dataset/balanced_activations/pair_000025.pt"
+  },
+  {
+    "pair_id": "000034",
+    "color_a": "green",
+    "color_b": "yellow",
+    "query_color_a": "green",
+    "query_color_b": "yellow",
+    "logit_gap_a": 0.0,
+    "logit_gap_b": -1.5,
+    "output_file": "/content/drive/MyDrive/vlm_color_reasoning_dataset/balanced_activations/pair_000034.pt"
+  },
+  {
+    "pair_id": "000039",
+    "color_a": "orange",
+    "color_b": "red",
+    "query_color_a": "orange",
+    "query_color_b": "red",
+    "logit_gap_a": 0.46875,
+    "logit_gap_b": -1.015625,
+    "output_file": "/content/drive/MyDrive/vlm_color_reasoning_dataset/balanced_activations/pair_000039.pt"
+  },
+  {
+    "pair_id": "000050",
+    "color_a": "green",
+    "color_b": "purple",
+    "query_color_a": "green",
+    "query_color_b": "purple",
+    "logit_gap_a": 0.59375,
+    "logit_gap_b": -1.53125,
+    "output_file": "/content/drive/MyDrive/vlm_color_reasoning_dataset/balanced_activations/pair_000050.pt"
+  },
+  {
+    "pair_id": "000054",
+    "color_a": "orange",
+    "color_b": "blue",
+    "query_color_a": "orange",
+    "query_color_b": "blue",
+    "logit_gap_a": 0.6875,
+    "logit_gap_b": -1.8125,
+    "output_file": "/content/drive/MyDrive/vlm_color_reasoning_dataset/balanced_activations/pair_000054.pt"
+  },
+  {
+    "pair_id": "000077",
+    "color_a": "orange",
+    "color_b": "green",
+    "query_color_a": "orange",
+    "query_color_b": "green",
+    "logit_gap_a": 0.671875,
+    "logit_gap_b": -1.90625,
+    "output_file": "/content/drive/MyDrive/vlm_color_reasoning_dataset/balanced_activations/pair_000077.pt"
+  },
+  {
+    "pair_id": "000086",
+    "color_a": "green",
+    "color_b": "purple",
+    "query_color_a": "green",
+    "query_color_b": "purple",
+    "logit_gap_a": 0.734375,
+    "logit_gap_b": -1.265625,
+    "output_file": "/content/drive/MyDrive/vlm_color_reasoning_dataset/balanced_activations/pair_000086.pt"
+  },
+  {
+    "pair_id": "000114",
+    "color_a": "purple",
+    "color_b": "red",
+    "query_color_a": "purple",
+    "query_color_b": "red",
+    "logit_gap_a": 0.984375,
+    "logit_gap_b": -1.609375,
+    "output_file": "/content/drive/MyDrive/vlm_color_reasoning_dataset/balanced_activations/pair_000114.pt"
+  },
+  {
+    "pair_id": "000175",
+    "color_a": "yellow",
+    "color_b": "green",
+    "query_color_a": "yellow",
+    "query_color_b": "green",
+    "logit_gap_a": 0.46875,
+    "logit_gap_b": -1.671875,
+    "output_file": "/content/drive/MyDrive/vlm_color_reasoning_dataset/balanced_activations/pair_000175.pt"
+  },
+  {
+    "pair_id": "000185",
+    "color_a": "yellow",
+    "color_b": "purple",
+    "query_color_a": "yellow",
+    "query_color_b": "purple",
+    "logit_gap_a": 0.59375,
+    "logit_gap_b": -2.03125,
+    "output_file": "/content/drive/MyDrive/vlm_color_reasoning_dataset/balanced_activations/pair_000185.pt"
+  },
+  {
+    "pair_id": "000203",
+    "color_a": "blue",
+    "color_b": "yellow",
+    "query_color_a": "blue",
+    "query_color_b": "yellow",
+    "logit_gap_a": 0.546875,
+    "logit_gap_b": -1.125,
+    "output_file": "/content/drive/MyDrive/vlm_color_reasoning_dataset/balanced_activations/pair_000203.pt"
+  },
+  {
+    "pair_id": "000222",
+    "color_a": "blue",
+    "color_b": "red",
+    "query_color_a": "blue",
+    "query_color_b": "red",
+    "logit_gap_a": 0.609375,
+    "logit_gap_b": -1.140625,
+    "output_file": "/content/drive/MyDrive/vlm_color_reasoning_dataset/balanced_activations/pair_000222.pt"
+  },
+  {
+    "pair_id": "000265",
+    "color_a": "purple",
+    "color_b": "orange",
+    "query_color_a": "purple",
+    "query_color_b": "orange",
+    "logit_gap_a": 0.796875,
+    "logit_gap_b": -1.15625,
+    "output_file": "/content/drive/MyDrive/vlm_color_reasoning_dataset/balanced_activations/pair_000265.pt"
+  },
+  {
+    "pair_id": "000299",
+    "color_a": "purple",
+    "color_b": "orange",
+    "query_color_a": "purple",
+    "query_color_b": "orange",
+    "logit_gap_a": 0.53125,
+    "logit_gap_b": -1.734375,
+    "output_file": "/content/drive/MyDrive/vlm_color_reasoning_dataset/balanced_activations/pair_000299.pt"
+  },
+  {
+    "pair_id": "000335",
+    "color_a": "orange",
+    "color_b": "yellow",
+    "query_color_a": "orange",
+    "query_color_b": "yellow",
+    "logit_gap_a": 0.421875,
+    "logit_gap_b": -1.453125,
+    "output_file": "/content/drive/MyDrive/vlm_color_reasoning_dataset/balanced_activations/pair_000335.pt"
+  },
+  {
+    "pair_id": "000337",
+    "color_a": "yellow",
+    "color_b": "blue",
+    "query_color_a": "yellow",
+    "query_color_b": "blue",
+    "logit_gap_a": 0.546875,
+    "logit_gap_b": -1.71875,
+    "output_file": "/content/drive/MyDrive/vlm_color_reasoning_dataset/balanced_activations/pair_000337.pt"
+  },
+  {
+    "pair_id": "000351",
+    "color_a": "yellow",
+    "color_b": "red",
+    "query_color_a": "yellow",
+    "query_color_b": "red",
+    "logit_gap_a": 0.265625,
+    "logit_gap_b": -2.203125,
+    "output_file": "/content/drive/MyDrive/vlm_color_reasoning_dataset/balanced_activations/pair_000351.pt"
+  },
+  {
+    "pair_id": "000355",
+    "color_a": "orange",
+    "color_b": "red",
+    "query_color_a": "orange",
+    "query_color_b": "red",
+    "logit_gap_a": 0.703125,
+    "logit_gap_b": -1.828125,
+    "output_file": "/content/drive/MyDrive/vlm_color_reasoning_dataset/balanced_activations/pair_000355.pt"
+  },
+  {
+    "pair_id": "000365",
+    "color_a": "orange",
+    "color_b": "red",
+    "query_color_a": "orange",
+    "query_color_b": "red",
+    "logit_gap_a": 0.328125,
+    "logit_gap_b": -1.3125,
+    "output_file": "/content/drive/MyDrive/vlm_color_reasoning_dataset/balanced_activations/pair_000365.pt"
+  },
+  {
+    "pair_id": "000370",
+    "color_a": "blue",
+    "color_b": "yellow",
+    "query_color_a": "blue",
+    "query_color_b": "yellow",
+    "logit_gap_a": 0.671875,
+    "logit_gap_b": -1.078125,
+    "output_file": "/content/drive/MyDrive/vlm_color_reasoning_dataset/balanced_activations/pair_000370.pt"
+  },
+  {
+    "pair_id": "000415",
+    "color_a": "orange",
+    "color_b": "blue",
+    "query_color_a": "orange",
+    "query_color_b": "blue",
+    "logit_gap_a": 0.21875,
+    "logit_gap_b": -2.0625,
+    "output_file": "/content/drive/MyDrive/vlm_color_reasoning_dataset/balanced_activations/pair_000415.pt"
+  },
+  {
+    "pair_id": "000419",
+    "color_a": "green",
+    "color_b": "yellow",
+    "query_color_a": "green",
+    "query_color_b": "yellow",
+    "logit_gap_a": 0.5625,
+    "logit_gap_b": -1.59375,
+    "output_file": "/content/drive/MyDrive/vlm_color_reasoning_dataset/balanced_activations/pair_000419.pt"
+  },
+  {
+    "pair_id": "000427",
+    "color_a": "orange",
+    "color_b": "purple",
+    "query_color_a": "orange",
+    "query_color_b": "purple",
+    "logit_gap_a": 0.28125,
+    "logit_gap_b": -1.6875,
+    "output_file": "/content/drive/MyDrive/vlm_color_reasoning_dataset/balanced_activations/pair_000427.pt"
+  },
+  {
+    "pair_id": "000429",
+    "color_a": "blue",
+    "color_b": "orange",
+    "query_color_a": "blue",
+    "query_color_b": "orange",
+    "logit_gap_a": 0.609375,
+    "logit_gap_b": -1.546875,
+    "output_file": "/content/drive/MyDrive/vlm_color_reasoning_dataset/balanced_activations/pair_000429.pt"
+  },
+  {
+    "pair_id": "000451",
+    "color_a": "red",
+    "color_b": "purple",
+    "query_color_a": "red",
+    "query_color_b": "purple",
+    "logit_gap_a": 0.09375,
+    "logit_gap_b": -2.125,
+    "output_file": "/content/drive/MyDrive/vlm_color_reasoning_dataset/balanced_activations/pair_000451.pt"
+  },
+  {
+    "pair_id": "000468",
+    "color_a": "orange",
+    "color_b": "blue",
+    "query_color_a": "orange",
+    "query_color_b": "blue",
+    "logit_gap_a": 1.203125,
+    "logit_gap_b": -2.671875,
+    "output_file": "/content/drive/MyDrive/vlm_color_reasoning_dataset/balanced_activations/pair_000468.pt"
+  },
+  {
+    "pair_id": "000477",
+    "color_a": "red",
+    "color_b": "blue",
+    "query_color_a": "red",
+    "query_color_b": "blue",
+    "logit_gap_a": 0.703125,
+    "logit_gap_b": -2.046875,
+    "output_file": "/content/drive/MyDrive/vlm_color_reasoning_dataset/balanced_activations/pair_000477.pt"
+  },
+  {
+    "pair_id": "000484",
+    "color_a": "orange",
+    "color_b": "red",
+    "query_color_a": "orange",
+    "query_color_b": "red",
+    "logit_gap_a": 0.375,
+    "logit_gap_b": -1.90625,
+    "output_file": "/content/drive/MyDrive/vlm_color_reasoning_dataset/balanced_activations/pair_000484.pt"
+  },
+  {
+    "pair_id": "000497",
+    "color_a": "red",
+    "color_b": "orange",
+    "query_color_a": "red",
+    "query_color_b": "orange",
+    "logit_gap_a": 0.625,
+    "logit_gap_b": -1.5625,
+    "output_file": "/content/drive/MyDrive/vlm_color_reasoning_dataset/balanced_activations/pair_000497.pt"
+  },
+  {
+    "pair_id": "000502",
+    "color_a": "yellow",
+    "color_b": "blue",
+    "query_color_a": "yellow",
+    "query_color_b": "blue",
+    "logit_gap_a": 0.703125,
+    "logit_gap_b": -2.265625,
+    "output_file": "/content/drive/MyDrive/vlm_color_reasoning_dataset/balanced_activations/pair_000502.pt"
+  },
+  {
+    "pair_id": "000508",
+    "color_a": "yellow",
+    "color_b": "green",
+    "query_color_a": "yellow",
+    "query_color_b": "green",
+    "logit_gap_a": 0.390625,
+    "logit_gap_b": -2.046875,
+    "output_file": "/content/drive/MyDrive/vlm_color_reasoning_dataset/balanced_activations/pair_000508.pt"
+  },
+  {
+    "pair_id": "000524",
+    "color_a": "yellow",
+    "color_b": "orange",
+    "query_color_a": "yellow",
+    "query_color_b": "orange",
+    "logit_gap_a": 0.5625,
+    "logit_gap_b": -1.625,
+    "output_file": "/content/drive/MyDrive/vlm_color_reasoning_dataset/balanced_activations/pair_000524.pt"
+  },
+  {
+    "pair_id": "000539",
+    "color_a": "purple",
+    "color_b": "green",
+    "query_color_a": "purple",
+    "query_color_b": "green",
+    "logit_gap_a": 0.234375,
+    "logit_gap_b": -1.609375,
+    "output_file": "/content/drive/MyDrive/vlm_color_reasoning_dataset/balanced_activations/pair_000539.pt"
+  },
+  {
+    "pair_id": "000561",
+    "color_a": "blue",
+    "color_b": "yellow",
+    "query_color_a": "blue",
+    "query_color_b": "yellow",
+    "logit_gap_a": 0.734375,
+    "logit_gap_b": -1.609375,
+    "output_file": "/content/drive/MyDrive/vlm_color_reasoning_dataset/balanced_activations/pair_000561.pt"
+  },
+  {
+    "pair_id": "000597",
+    "color_a": "red",
+    "color_b": "purple",
+    "query_color_a": "red",
+    "query_color_b": "purple",
+    "logit_gap_a": 0.765625,
+    "logit_gap_b": -1.734375,
+    "output_file": "/content/drive/MyDrive/vlm_color_reasoning_dataset/balanced_activations/pair_000597.pt"
+  },
+  {
+    "pair_id": "000615",
+    "color_a": "blue",
+    "color_b": "yellow",
+    "query_color_a": "blue",
+    "query_color_b": "yellow",
+    "logit_gap_a": 0.28125,
+    "logit_gap_b": -1.453125,
+    "output_file": "/content/drive/MyDrive/vlm_color_reasoning_dataset/balanced_activations/pair_000615.pt"
+  },
+  {
+    "pair_id": "000616",
+    "color_a": "green",
+    "color_b": "purple",
+    "query_color_a": "green",
+    "query_color_b": "purple",
+    "logit_gap_a": 0.8125,
+    "logit_gap_b": -1.890625,
+    "output_file": "/content/drive/MyDrive/vlm_color_reasoning_dataset/balanced_activations/pair_000616.pt"
+  },
+  {
+    "pair_id": "000623",
+    "color_a": "green",
+    "color_b": "blue",
+    "query_color_a": "green",
+    "query_color_b": "blue",
+    "logit_gap_a": 0.59375,
+    "logit_gap_b": -1.234375,
+    "output_file": "/content/drive/MyDrive/vlm_color_reasoning_dataset/balanced_activations/pair_000623.pt"
+  },
+  {
+    "pair_id": "000631",
+    "color_a": "red",
+    "color_b": "purple",
+    "query_color_a": "red",
+    "query_color_b": "purple",
+    "logit_gap_a": 0.59375,
+    "logit_gap_b": -2.515625,
+    "output_file": "/content/drive/MyDrive/vlm_color_reasoning_dataset/balanced_activations/pair_000631.pt"
+  },
+  {
+    "pair_id": "000639",
+    "color_a": "blue",
+    "color_b": "green",
+    "query_color_a": "blue",
+    "query_color_b": "green",
+    "logit_gap_a": 0.03125,
+    "logit_gap_b": -1.265625,
+    "output_file": "/content/drive/MyDrive/vlm_color_reasoning_dataset/balanced_activations/pair_000639.pt"
+  },
+  {
+    "pair_id": "000667",
+    "color_a": "yellow",
+    "color_b": "green",
+    "query_color_a": "yellow",
+    "query_color_b": "green",
+    "logit_gap_a": 0.53125,
+    "logit_gap_b": -1.4375,
+    "output_file": "/content/drive/MyDrive/vlm_color_reasoning_dataset/balanced_activations/pair_000667.pt"
+  },
+  {
+    "pair_id": "000683",
+    "color_a": "red",
+    "color_b": "blue",
+    "query_color_a": "red",
+    "query_color_b": "blue",
+    "logit_gap_a": 0.453125,
+    "logit_gap_b": -2.046875,
+    "output_file": "/content/drive/MyDrive/vlm_color_reasoning_dataset/balanced_activations/pair_000683.pt"
+  },
+  {
+    "pair_id": "000721",
+    "color_a": "blue",
+    "color_b": "green",
+    "query_color_a": "blue",
+    "query_color_b": "green",
+    "logit_gap_a": 0.140625,
+    "logit_gap_b": -1.375,
+    "output_file": "/content/drive/MyDrive/vlm_color_reasoning_dataset/balanced_activations/pair_000721.pt"
+  },
+  {
+    "pair_id": "000733",
+    "color_a": "green",
+    "color_b": "yellow",
+    "query_color_a": "green",
+    "query_color_b": "yellow",
+    "logit_gap_a": 0.703125,
+    "logit_gap_b": -1.671875,
+    "output_file": "/content/drive/MyDrive/vlm_color_reasoning_dataset/balanced_activations/pair_000733.pt"
+  },
+  {
+    "pair_id": "000751",
+    "color_a": "green",
+    "color_b": "purple",
+    "query_color_a": "green",
+    "query_color_b": "purple",
+    "logit_gap_a": 0.34375,
+    "logit_gap_b": -1.546875,
+    "output_file": "/content/drive/MyDrive/vlm_color_reasoning_dataset/balanced_activations/pair_000751.pt"
+  },
+  {
+    "pair_id": "000761",
+    "color_a": "purple",
+    "color_b": "orange",
+    "query_color_a": "purple",
+    "query_color_b": "orange",
+    "logit_gap_a": 0.71875,
+    "logit_gap_b": -1.359375,
+    "output_file": "/content/drive/MyDrive/vlm_color_reasoning_dataset/balanced_activations/pair_000761.pt"
+  },
+  {
+    "pair_id": "000771",
+    "color_a": "red",
+    "color_b": "blue",
+    "query_color_a": "red",
+    "query_color_b": "blue",
+    "logit_gap_a": 0.234375,
+    "logit_gap_b": -1.796875,
+    "output_file": "/content/drive/MyDrive/vlm_color_reasoning_dataset/balanced_activations/pair_000771.pt"
+  },
+  {
+    "pair_id": "000777",
+    "color_a": "green",
+    "color_b": "orange",
+    "query_color_a": "green",
+    "query_color_b": "orange",
+    "logit_gap_a": 0.5625,
+    "logit_gap_b": -1.1875,
+    "output_file": "/content/drive/MyDrive/vlm_color_reasoning_dataset/balanced_activations/pair_000777.pt"
+  },
+  {
+    "pair_id": "000790",
+    "color_a": "yellow",
+    "color_b": "green",
+    "query_color_a": "yellow",
+    "query_color_b": "green",
+    "logit_gap_a": 0.578125,
+    "logit_gap_b": -1.796875,
+    "output_file": "/content/drive/MyDrive/vlm_color_reasoning_dataset/balanced_activations/pair_000790.pt"
+  },
+  {
+    "pair_id": "000791",
+    "color_a": "red",
+    "color_b": "green",
+    "query_color_a": "red",
+    "query_color_b": "green",
+    "logit_gap_a": 0.078125,
+    "logit_gap_b": -1.984375,
+    "output_file": "/content/drive/MyDrive/vlm_color_reasoning_dataset/balanced_activations/pair_000791.pt"
+  },
+  {
+    "pair_id": "000810",
+    "color_a": "red",
+    "color_b": "orange",
+    "query_color_a": "red",
+    "query_color_b": "orange",
+    "logit_gap_a": -0.296875,
+    "logit_gap_b": -0.671875,
+    "output_file": "/content/drive/MyDrive/vlm_color_reasoning_dataset/balanced_activations/pair_000810.pt"
+  },
+  {
+    "pair_id": "000849",
+    "color_a": "purple",
+    "color_b": "red",
+    "query_color_a": "purple",
+    "query_color_b": "red",
+    "logit_gap_a": 0.875,
+    "logit_gap_b": -1.125,
+    "output_file": "/content/drive/MyDrive/vlm_color_reasoning_dataset/balanced_activations/pair_000849.pt"
+  },
+  {
+    "pair_id": "000880",
+    "color_a": "purple",
+    "color_b": "orange",
+    "query_color_a": "purple",
+    "query_color_b": "orange",
+    "logit_gap_a": 0.453125,
+    "logit_gap_b": -1.59375,
+    "output_file": "/content/drive/MyDrive/vlm_color_reasoning_dataset/balanced_activations/pair_000880.pt"
+  },
+  {
+    "pair_id": "000896",
+    "color_a": "blue",
+    "color_b": "yellow",
+    "query_color_a": "blue",
+    "query_color_b": "yellow",
+    "logit_gap_a": 0.46875,
+    "logit_gap_b": -1.59375,
+    "output_file": "/content/drive/MyDrive/vlm_color_reasoning_dataset/balanced_activations/pair_000896.pt"
+  },
+  {
+    "pair_id": "000897",
+    "color_a": "blue",
+    "color_b": "orange",
+    "query_color_a": "blue",
+    "query_color_b": "orange",
+    "logit_gap_a": 0.609375,
+    "logit_gap_b": -1.515625,
+    "output_file": "/content/drive/MyDrive/vlm_color_reasoning_dataset/balanced_activations/pair_000897.pt"
+  },
+  {
+    "pair_id": "000910",
+    "color_a": "purple",
+    "color_b": "yellow",
+    "query_color_a": "purple",
+    "query_color_b": "yellow",
+    "logit_gap_a": 0.640625,
+    "logit_gap_b": -1.421875,
+    "output_file": "/content/drive/MyDrive/vlm_color_reasoning_dataset/balanced_activations/pair_000910.pt"
+  },
+  {
+    "pair_id": "000923",
+    "color_a": "green",
+    "color_b": "purple",
+    "query_color_a": "green",
+    "query_color_b": "purple",
+    "logit_gap_a": 0.640625,
+    "logit_gap_b": -1.625,
+    "output_file": "/content/drive/MyDrive/vlm_color_reasoning_dataset/balanced_activations/pair_000923.pt"
+  },
+  {
+    "pair_id": "000925",
+    "color_a": "red",
+    "color_b": "green",
+    "query_color_a": "red",
+    "query_color_b": "green",
+    "logit_gap_a": 0.65625,
+    "logit_gap_b": -1.921875,
+    "output_file": "/content/drive/MyDrive/vlm_color_reasoning_dataset/balanced_activations/pair_000925.pt"
+  },
+  {
+    "pair_id": "000941",
+    "color_a": "yellow",
+    "color_b": "blue",
+    "query_color_a": "yellow",
+    "query_color_b": "blue",
+    "logit_gap_a": 0.921875,
+    "logit_gap_b": -1.65625,
+    "output_file": "/content/drive/MyDrive/vlm_color_reasoning_dataset/balanced_activations/pair_000941.pt"
+  },
+  {
+    "pair_id": "000966",
+    "color_a": "purple",
+    "color_b": "red",
+    "query_color_a": "purple",
+    "query_color_b": "red",
+    "logit_gap_a": 0.859375,
+    "logit_gap_b": -2.15625,
+    "output_file": "/content/drive/MyDrive/vlm_color_reasoning_dataset/balanced_activations/pair_000966.pt"
+  }
+]
