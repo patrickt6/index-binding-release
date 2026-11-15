@@ -66,6 +66,7 @@ __all__ = [
     "shuffle_pairs",
     "last_state",
     "fit_direction",
+    "cosine_matched_direction",
     "cosine",
     "l2",
     "score_with_injection",
@@ -636,6 +637,28 @@ def l2(vector: Any) -> float:
     import torch
 
     return float(torch.linalg.vector_norm(vector.detach().float().cpu()))
+
+
+def cosine_matched_direction(direction, reference, seed):
+    """Preserve norm and signed axis projection; randomize the orthogonal component."""
+    import torch
+
+    fitted = direction.detach().to(device="cpu", dtype=torch.float64)
+    axis = reference.detach().to(device="cpu", dtype=torch.float64)
+    if fitted.shape != axis.shape or fitted.ndim != 1:
+        raise ValueError("direction and reference must be vectors of the same shape")
+    if axis.norm() == 0 or fitted.norm() == 0:
+        raise ValueError("direction and reference must be nonzero")
+    axis = axis / axis.norm()
+    parallel = torch.dot(fitted, axis) * axis
+    residual_norm = (fitted - parallel).norm()
+    if residual_norm == 0:
+        return parallel.to(direction)
+    generator = torch.Generator(device="cpu").manual_seed(int(seed))
+    orthogonal = torch.randn(fitted.shape, generator=generator, dtype=torch.float64)
+    orthogonal -= torch.dot(orthogonal, axis) * axis
+    control = parallel + residual_norm * orthogonal / orthogonal.norm()
+    return control.to(direction)
 
 
 def cosine(a: Any, b: Any) -> float:

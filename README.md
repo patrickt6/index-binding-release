@@ -4,15 +4,26 @@ This repository holds the harness, controls, and verifiers for an interpretabili
 experiment on a 7B vision language model. The model sees two images and a question that
 names an object, and must answer about one image rather than the other. The code fits a
 rank one direction from contrastive activation means, injects or removes it, and runs a
-battery of controls and attribution tests on the result. Every reported number can be
-re-derived from the shipped artifacts on a CPU, with no model weights and no network.
+battery of controls and attribution tests on the result. Historical shipped numbers can be re-derived from the bundled artifacts on a CPU,
+with no model weights and no network. The newer color/source-binding runners are
+code releases; their full raw run archives are not included in this checkout.
 `NUMBERS-INDEX.md` maps each reported numeric claim to the artifact and key path that
 produces it.
+
+## Readout correction and new runners
+
+The original color notebooks compared first-step A/B scores before the model
+completed its answer. Those scores do not establish uniform generated-answer
+collapse or absence of color information. The notebooks now use completed answers
+as their primary readout and write into separate `generated_readout_v2` directories.
+See [the color component](experiment-colour/README.md) for the correction, CPU tests,
+new disjoint-fit experiment runners, analysis scripts and frozen protocols.
+The historical artifacts and their verification path below are unchanged.
 
 ## For reviewers: start here
 
 You do not need a GPU, model weights, or a network connection to check this work. The
-two fitted direction vectors ship with the repository, and every reported number is
+two historical fitted direction vectors ship with the repository, and their reported numbers are
 re-derived from the raw per-cell rows by scripts in this repo. Budget about five minutes
 for the verification path below.
 
@@ -22,7 +33,7 @@ for the verification path below.
 |---|---|---|
 | `experiment-index-binding/` | The main harness. Renders stimuli, fits the rank-one "which picture is which" direction, exchanges it between the two image spans, and runs every control. Contains the `idxbind` package, the Part A–D drivers, three more control batteries, and the shipped artifacts under `out/`. | only to re-run the experiments |
 | `experiment-readout/` | Asks whether that direction is a variable the model *reads* or a perturbation that merely moves the answer. Gradient (`v_grad`), read-aligned/orthogonal decomposition, whitening, necessity and rank-k removal arms. Reuses `idxbind` rather than copying it. | only to re-run the experiments |
-| `experiment-colour/` | A separate, notebook-based colour-steering experiment on Qwen2.5-VL-3B, with its own dataset, results and controls. | only to re-run the experiments |
+| `experiment-colour/` | Color notebooks plus generated-answer, color-intervention and source-binding runners, tests and protocols. Historical artifacts remain separate from new run outputs. | only to re-run the experiments |
 | `figures/` | Figure generators. `make_figure.py` holds its values as transcribed constants and reads no artifacts, so it renders a figure but verifies nothing. | no |
 | `KNOWN-ISSUES.md` | Declared defects and gaps, written by us. Read this before drawing conclusions. | — |
 | `NUMBERS-INDEX.md` | Every reported numeric claim mapped to the artifact and key path that produces it. | — |
@@ -98,7 +109,7 @@ weights. Each must be invoked from its component directory, because each suite's
 `conftest.py` is what puts the component root on `sys.path`.
 
 ```
-cd experiment-index-binding && python -m pytest tests -q             # 3 failed, 221 passed, 1 skipped
+cd experiment-index-binding && python -m pytest tests -q             # 3 failed, 229 passed, 1 skipped
 cd experiment-index-binding && python -m pytest cputests-family -q   # 231 passed, after the prerequisites below
 cd experiment-readout       && python -m pytest cputests -q          # 1 failed, 89 passed
 ```

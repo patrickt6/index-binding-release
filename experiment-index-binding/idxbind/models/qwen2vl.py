@@ -80,7 +80,12 @@ class Qwen2VLFamily(Family):
     def load(self, model_id: str, dtype: Any) -> Tuple[Any, Any]:
         from transformers import AutoProcessor, Qwen2VLForConditionalGeneration
 
-        model = Qwen2VLForConditionalGeneration.from_pretrained(
+        model_class = Qwen2VLForConditionalGeneration
+        if model_id.lower().startswith("qwen/qwen2.5-vl"):
+            from transformers import Qwen2_5_VLForConditionalGeneration
+
+            model_class = Qwen2_5_VLForConditionalGeneration
+        model = model_class.from_pretrained(
             model_id, dtype=dtype, device_map={"": 0}
         )
         model.eval()
@@ -88,6 +93,8 @@ class Qwen2VLFamily(Family):
         return model, processor
 
     def scope_note(self, model_id: str) -> str:
+        if model_id.lower().startswith("qwen/qwen2.5-vl"):
+            return f"Qwen2.5-VL checkpoint {model_id}. Report separately from Qwen2-VL runs."
         return (
             "Qwen2-VL-7B-Instruct. The source method description this "
             "reimplements ran Qwen2.5-VL-3B-Instruct on MPS. Different model and "

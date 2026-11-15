@@ -1,0 +1,108 @@
+{
+  "status": "Specified before new model evaluation; follow-up to completed color-swap and component-removal studies",
+  "question": "Does a first-image red-minus-blue direction act like a local color intervention when sign is fixed without using true color and output does not use A/B?",
+  "model": "Qwen/Qwen2.5-VL-3B-Instruct",
+  "revision": "66285546d2b821cf421d4f5eb2576359d3770cd3",
+  "seed": 20261111,
+  "new_test_scenes": 24,
+  "technical_pilot_scenes": 2,
+  "fit_scenes": 48,
+  "candidates": {
+    "decoder6": "Red-minus-blue mean at first-image token span from saved independent48-scene fit; before future question/legend tokens. No refitting on new tests.",
+    "vision": "Red-minus-blue mean of vision-encoder output on the exact same48 first-image geometries in two colors, neutral Describe-this-picture prompt"
+  },
+  "sites": [
+    "vision encoder output",
+    "decoder block6 output (zero based)"
+  ],
+  "update": "Add fixed signed alpha*d to all64 tokens of one selected image, independently of its original color. Positive targets red; negative targets blue. No true-color-conditioned sign, no A/B answer choices.",
+  "alphas": [
+    -2.0,
+    -1.0,
+    1.0,
+    2.0
+  ],
+  "random_seeds": [
+    20261131,
+    20261132,
+    20261133
+  ],
+  "random_controls": "Three Gaussian draws per site, each matched to candidate norm and using identical image selection, sign and dose",
+  "inputs": {
+    "pair": "All four red/red,red/blue,blue/red,blue/blue combinations; both edited positions",
+    "single": "Each of the two scene geometries also shown alone in both colors",
+    "palettes": {
+      "base": {
+        "red": [
+          220,
+          40,
+          40
+        ],
+        "blue": [
+          45,
+          90,
+          220
+        ]
+      },
+      "new": {
+        "red": [
+          200,
+          60,
+          60
+        ],
+        "blue": [
+          60,
+          110,
+          200
+        ]
+      }
+    },
+    "geometry": "Five shape classes, two distinct shapes per paired scene; masks unchanged by color; fresh held-out geometries"
+  },
+  "readouts": {
+    "foreground": "Name color at queried picture, no color names in prompt",
+    "background": "Name background color; should remain white",
+    "shape": "Balanced true/false shape claim, yes/no output; should retain truth value",
+    "relation": "Same-color and different-color questions, both yes/no; correct change depends on unedited object color"
+  },
+  "controls": [
+    "Unsteered baseline",
+    "Direct pixel recoloring of selected shape",
+    "Counterfactual patch of selected vision-encoder image tokens",
+    "Counterfactual patch of selected decoder6 image tokens"
+  ],
+  "control_gates": "At least90% expected accuracy and95% one-word parsing pooled and in every task x palette x queried-slot x relation-polarity cell; report finer active/source-color strata too. Baseline and pixel gates plus the same-site selected-image patch gate required for interpretation. No suppression of failed conditions. Also require >=90% pixel and same-site patch accuracy on active foreground/relation subsets, and >=95% parsing; require native baseline accuracy>=90% on these paired subsets. This prevents retention cases from masking a weak active positive control.",
+  "primary_metrics": [
+    "Active foreground transition blue-to-red under positive update and red-to-blue under negative update, separately for both positions and palettes",
+    "Active color-relation target accuracy, split by relation question polarity, both signs and context colors",
+    "Retention of unedited-object color, white background and shape truth, separately; include no-change cases"
+  ],
+  "success_scope": "Report both fixed strengths separately. A working-color pattern requires >=90% active foreground and relational target accuracy, >=95% parsing, and retained off-target task accuracy>=90% with observed drop<=5 percentage points from baseline. These descriptive gates are not a statistical noninferiority proof or semantic purity test.",
+  "readout": "Completed greedy generation, max32 new tokens. Strict single-word color or yes/no parser. Out-of-target color words remain wrong; unparsed or truncated output stays failure in all denominators.",
+  "statistics": "Physical-scene bootstrap,24 independent test scenes. Images/questions/shades/doses from the same scene paired. CIs conditional on frozen vectors. All fixed cells reported; no threshold/onset or population-of-models claim.",
+  "inference_limits": [
+    "Only a red-blue axis, not the full color representation",
+    "Single model and synthetic shapes; two RGB variants per color only",
+    "Same-sign local image update can still alter other features; background/shape controls measure specific spillovers, not all properties",
+    "A failed same-site full patch makes a steering null unresolved, not evidence of no color information",
+    "Mean direction is not asserted uniquely semantic; multiple directions may have similar effects"
+  ],
+  "source_hashes": {
+    "color_identification.py": "edafcc35497ef1036742b74565cb2979cc4f96351a92d45a7f2aa5fe6085edc1",
+    "color_swap.py": "9e17921dba71e12cf8f45e09c54bf51c752b9f832f61bdf03b504ad517b727e6",
+    "color_validation.py": "369e43512f70f1c7f7676f79ede8d49640ae00756d8d6600d9ced8d83a5d240c"
+  },
+  "exported_vectors_sha256": "4d204d19ad1a9b0f5fdb339f17276f770ba9a323e22dad9fab992e5ba988160f",
+  "planned_full_responses": {
+    "controls": 24000,
+    "steer": 116736,
+    "total": 140736
+  },
+  "pilot": "Two newly generated pilot scenes excluded from evaluation; full controls; candidates plus first random draw at +1 only for smoke tests, not effect selection",
+  "pilot_readout_repair": {
+    "status": "One wording clarification after excluded2-scene pilot; before held-out evaluation",
+    "attempt1": "Foreground/relation all32/32, pairbackground22/32, pairshape30/32; all128 parsed",
+    "change": "Explicitly focus on queried picture; background asks for empty area outside shape. Fitting data, vectors, sites, doses, operators, parser, and all24 test scenes remain fixed. Refit neutral-training pass only to bind new source hash; tensor equality will be audited.",
+    "scope": "No held-out results inspected; first pilot and source retained."
+  }
+}

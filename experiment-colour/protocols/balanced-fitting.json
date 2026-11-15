@@ -1,0 +1,42 @@
+{
+  "seed": 20261108,
+  "checkpoint": "Qwen/Qwen2.5-VL-3B-Instruct",
+  "revision": "66285546d2b821cf421d4f5eb2576359d3770cd3",
+  "layers": [
+    27,
+    29,
+    31
+  ],
+  "fit_pairs": 24,
+  "test_pairs": 24,
+  "fit_orientation": "red minus blue, both image orders, exact color by letter balance",
+  "dose_multipliers": [
+    -2,
+    -1,
+    -0.5,
+    -0.25,
+    0.25,
+    0.5,
+    1,
+    2
+  ],
+  "primary_color_arms": [
+    "letter",
+    "balanced_matched",
+    "random"
+  ],
+  "norm_match": "Each primary arm has same norm as freshly fitted letter vector at each layer",
+  "secondary_endpoints": [
+    "balanced_raw at +/-2",
+    "shape transfer at +/-2"
+  ],
+  "baseline": "Unsteered color and shape on all test records",
+  "primary_readout": "greedy generated answer, max32tokens, intervene final prompt token during prefill only",
+  "unparsed": "Count incorrect in primary accuracy and report separately",
+  "inference_unit": "physical image pair, cluster across orders/questions/conditions",
+  "success_evidence": "direction sign shifts choices toward red versus blue across both image orders, beyond matched random; report shape transfer and letter bias separately",
+  "scope": "Single red-blue query contrast; query word and visual feature not separated",
+  "selection": "No test-driven layer/dose/fit selection; pilot only for runtime, batch parity and implementation checks",
+  "analysis": "Pair-cluster bootstrap (24 physical test pairs), fixed full-grid signed color preference and paired matched-random comparison; report all layer/dose cells and parse failures. No best-cell selection.",
+  "pilot_disclosure": "One test pair was used for technical batch parity before pilot was moved to fit images. No fit, layer, dose, or test-membership choice was changed based on its outputs."
+}

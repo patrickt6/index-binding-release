@@ -313,3 +313,37 @@ def test_the_two_pixel_shuffle_families_are_not_confused_with_each_other():
     assert smol.build_prompt_text("Q?", n_images=2) != idef.build_prompt_text(
         "Q?", n_images=2
     )
+
+
+@pytest.mark.parametrize(
+    "model_id,class_name",
+    [
+        ("Qwen/Qwen2-VL-7B-Instruct", "Qwen2VLForConditionalGeneration"),
+        ("Qwen/Qwen2.5-VL-3B-Instruct", "Qwen2_5_VLForConditionalGeneration"),
+    ],
+)
+def test_qwen_loader_selects_the_checkpoint_architecture(monkeypatch, model_id, class_name):
+    import sys
+    from types import SimpleNamespace
+    from unittest.mock import Mock
+
+    qwen2 = Mock()
+    qwen25 = Mock()
+    processor = Mock()
+    classes = {
+        "Qwen2VLForConditionalGeneration": qwen2,
+        "Qwen2_5_VLForConditionalGeneration": qwen25,
+    }
+    monkeypatch.setitem(sys.modules, "transformers", SimpleNamespace(
+        AutoProcessor=processor, **classes
+    ))
+
+    model, actual_processor = families.family_for_model_id(model_id).load(model_id, "dtype")
+
+    classes[class_name].from_pretrained.assert_called_once_with(
+        model_id, dtype="dtype", device_map={"": 0}
+    )
+    other = qwen25 if class_name == "Qwen2VLForConditionalGeneration" else qwen2
+    other.from_pretrained.assert_not_called()
+    model.eval.assert_called_once_with()
+    assert actual_processor is processor.from_pretrained.return_value

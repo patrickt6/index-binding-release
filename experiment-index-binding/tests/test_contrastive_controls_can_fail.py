@@ -305,3 +305,11 @@ def test_the_collapse_guard_fires_on_the_transform_that_would_zero_arm_a(tmp_pat
     pair = ct.arm_a_pairs(items[:1], images)[0]
     with pytest.raises(ValueError, match="cannot fail"):
         ct.with_images(pair, ct.grey_like)
+
+
+def test_cosine_control_can_flip_answers_when_its_axis_carries_the_signal(tmp_path):
+    runner, items, images, _stub, _ = make_env(tmp_path, n=4)
+    real = fit(runner, ct.arm_a_pairs(items, images))
+    control = ct.cosine_matched_direction(real, real, 17)
+    result = causal_flip(runner, items, images, control, -1.0)
+    assert result["flip_rate"] > 0.25

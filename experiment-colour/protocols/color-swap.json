@@ -1,0 +1,55 @@
+{
+  "seed": 20261109,
+  "fit_scenes": 12,
+  "test_scenes": 12,
+  "variants_per_scene": 8,
+  "response_forms": [
+    "natural",
+    "letter"
+  ],
+  "layers": [
+    6,
+    18,
+    27,
+    29
+  ],
+  "layer_selection": "Early/middle plus prior original-effect site27 and weak-effect site29, fixed before new model evaluation",
+  "alphas": [
+    -2,
+    -1,
+    1,
+    2
+  ],
+  "fitting": "Color-only visual contrast at fixed question/mapping, averaged over both query colors/mappings; separate answer-letter and correct-picture contrasts; identity-only confounded fit",
+  "sites": [
+    "final prompt token",
+    "both image-token spans"
+  ],
+  "positive_controls": [
+    "Direct pixel recolor baseline",
+    "Counterfactual vision-encoder output replacement",
+    "Counterfactual all-position residual replacement at each layer",
+    "Counterfactual image-span residual replacement at each layer",
+    "Counterfactual final-prompt-token-only residual replacement at each layer"
+  ],
+  "gates": {
+    "baseline_accuracy": 0.9,
+    "parsing_rate": 0.95,
+    "counterfactual_patch_accuracy": 0.9,
+    "stratification": "Require thresholds in every legend x query color x red-position cell, as well as pooled; report all eight cells"
+  },
+  "gate_use": "Report all controls. Interpret learned-axis steering only at eligible form/site. Original vector raw transfer test requires baseline gate, even if patch-resolution gate fails. No refitting or layer/dose tuning on test results. Final-prompt gate uses final-prompt-only patch; full-layer replacement is technical control only.",
+  "dose_matching": "Prompt learned axes/random matched to identity-confounded fit norm within layer/form; raw original and raw visual endpoints labeled separately. Image local color/random use equal norms and identical color-conditioned opposite updates to the two images. These operators are analyzed separately. Store per-token and total planned direction-update norms; patch norms are unknown, not zero.",
+  "image_operator": "Positive alpha subtracts red-blue vector from true-red image, adds it to true-blue image, targeting a color swap; negative alpha strengthens original color assignment.",
+  "prompt_visual_operator": "A fixed global red-first binding preference; not expected to flip every sample. Red-vs-blue query complementarity distinguishes it from a first-picture bias.",
+  "original_scope": "Original 60-pair vector kept unchanged; explicit legends/new scenes make this a transfer test. Null transfer cannot determine original vector meaning.",
+  "analysis": "Physical-scene clustered uncertainty; retain all trials including baseline errors; count unparsed responses incorrect and report separately. Full fixed grid, no best-cell selection. Pilot uses fit scenes only. Steering conditions with under95% parsing are marked degraded and not used to claim specific color/letter effects.",
+  "inference_limits": [
+    "Factorially named contrasts are not guaranteed pure semantic axes",
+    "Image prefix is before future question/mapping; test invariance across those conditions",
+    "A failed full patch can reflect bypass through unpatched states/cache, not absent color information",
+    "Successful all-position patch is a technical positive control, not a localization result",
+    "Single red-blue contrast, one model family; new experiment, not retrospective preregistration"
+  ],
+  "controls_binding": "Control files must match manifest hash, model revision, population, scene IDs, layer grid and exact source hash; gates independently recomputed from recorded summaries."
+}

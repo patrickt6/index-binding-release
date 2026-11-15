@@ -268,3 +268,71 @@ def test_flip_rate_counts_slot_changes():
         {"item_id": "a", "order": [1, 0], "legend_id": "identity", "chosen_slot": 1},
     ]
     assert ct.flip_rate(base, edited) == {"n": 2, "flips": 1, "flip_rate": 0.5}
+
+
+@pytest.mark.parametrize("component", [-3.0, 0.0, 3.0])
+def test_cosine_control_matches_norm_and_signed_axis_component(component):
+    import torch
+
+    reference = torch.zeros(128)
+    reference[0] = 2.0
+    direction = torch.zeros(128)
+    direction[:2] = torch.tensor([component, 4.0])
+    control = ct.cosine_matched_direction(direction, reference, 17)
+
+    assert torch.allclose(control.norm(), direction.norm(), atol=1e-6)
+    assert torch.allclose(control @ reference, direction @ reference, atol=1e-6)
+    assert ct.cosine(control, reference) == pytest.approx(ct.cosine(direction, reference))
+    assert torch.equal(control, ct.cosine_matched_direction(direction, reference, 17))
+    assert not torch.allclose(control[1:], direction[1:])
+    assert not torch.equal(control, ct.cosine_matched_direction(direction, reference, 18))
+
+
+@pytest.mark.parametrize("sign", [-1.0, 1.0])
+def test_cosine_control_preserves_a_fully_aligned_direction(sign):
+    import torch
+
+    reference = torch.tensor([1.0, 0.0, 0.0])
+    direction = sign * reference * 5.0
+    assert torch.allclose(ct.cosine_matched_direction(direction, reference, 17), direction)
+
+
+def test_cosine_control_refuses_an_undefined_axis():
+    import torch
+
+    with pytest.raises(ValueError, match="nonzero"):
+        ct.cosine_matched_direction(torch.ones(4), torch.zeros(4), 17)
+
+
+def test_runner_exposes_and_records_the_reconstructed_control(tmp_path, monkeypatch):
+    import run_contrastive
+    from idxbind.artifacts import load_artifact
+
+    runner, _items, _images, _stub, setdir = make_env(tmp_path, n=6)
+    monkeypatch.setattr(run_contrastive, "build_runner", lambda args: {
+        "runner": runner, "stamp": {"model_id": "STUB-test"}, "is_stub": True
+    })
+    outdir = tmp_path / "control-run"
+    result = run_contrastive.main([
+        "--set", str(setdir), "--outdir", str(outdir), "--canvas", str(CANVAS),
+        "--layers", "3", "--inject", "A_identity,A_identity_noimg", "--alphas=-1,1",
+        "--cosine-ref", "A_identity", "--limit-fit", "2", "--limit-test", "2", "--stub",
+    ])
+    assert result == 0
+    payload = load_artifact(outdir / "contrastive.json")["payload"]
+    conditions = payload["causal"]["conditions"]
+    assert len(conditions) == 10
+    assert conditions["A_identity|C6_cosmatched|L3|a1.0"]["summary"]["n"] == 4
+    construction = payload["causal"]["control_construction"]
+    assert construction["reconstructed"] is True
+    assert construction["reference"] == "A_identity"
+    geometry = payload["causal"]["control_geometry"]["A_identity"]["3"]
+    assert geometry["control_norm"] == pytest.approx(geometry["fitted_norm"], rel=1e-6)
+    assert geometry["control_cosine"] == pytest.approx(geometry["fitted_cosine"], abs=1e-6)
+    undefined = payload["causal"]["control_geometry"]["A_identity_noimg"]["3"]
+    assert undefined["status"] == "undefined"
+    assert undefined["fitted_norm"] == 0
+    assert "zero" in undefined["reason"]
+    assert "A_identity_noimg|real|L3|a1.0" in conditions
+    assert "A_identity_noimg|C4_random|L3|a1.0" in conditions
+    assert "A_identity_noimg|C6_cosmatched|L3|a1.0" not in conditions
