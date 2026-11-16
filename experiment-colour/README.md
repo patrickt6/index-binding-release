@@ -1,232 +1,172 @@
-# Color reasoning in Qwen2.5-VL — findings
+# Color steering and source-binding experiments
 
-Mechanistic interpretability study of color reasoning in **Qwen2.5-VL-3B-Instruct**.
-Last updated 2026-08-20.
+This component contains the original Qwen2.5-VL-3B color notebooks and the later
+completed-answer experiment runners. The studies use synthetic shapes and one model
+family. They do not establish a pure color vector, a unique source-binding variable,
+or an improvement to the model.
 
-## Headline
+## Readout correction
 
-The contrastive "color direction" we extracted (`d_color`) is **not a color direction**.
-It is an **answer-letter direction**. It steers the model's A/B choice with complete
-authority while carrying no information about the queried color, and it steers a
-*shape* task just as hard as a color task.
+The original notebook results compared A/B logits at the final prompt token, where
+the next generated token was usually `Option`. Uniform collapse of those scores was
+not uniform collapse of completed answers. A check of six signed layer conditions
+on the original 120 queries produced generated correct counts 118, 64, 118, 119, 119, 120,
+while each first-step score diagnostic gave 60/120. All 840 baseline/steered answers
+parsed. This check used a regenerated original-protocol vector, not an exact
+recovered historical tensor.
 
-Two independent controls establish this, and they agree.
+Both notebooks now call `color_validation.score_generated_batch` and use completed
+answers as the primary result. First-step A/B logits remain explicitly marked as
+legacy diagnostics. The scorer requires a generated EOS token before accepting an
+answer and records completion metadata; token-budget-truncated answers stay failures.
+Corrected runs use separate `generated_readout_v2` directories;
+old score-only results are not converted into new behavioral evidence. Saved notebook
+outputs and execution counts are cleared for release.
 
----
+The original 60-pair color manifest balances each color across answer letters for
+evaluation. Within each fitted pair, changing the queried color still changes the
+correct letter. Evaluation balance alone does not remove that fitting confound.
 
-## What we ran
+## Runners and scope
 
-**Task.** Two 224×224 images, each holding one colored shape. Prompt:
-`"Which picture has the {color} shape? Option A or B."` Each pair is queried twice,
-once per color, so the two queries have opposite correct answers.
+| Script | Purpose |
+|---|---|
+| `color_validation.py` | Completed A/B generation, strict parsing, letter-balanced queried-color fits and original-protocol transfer checks. |
+| `color_swap.py` | Disjoint fit/test red-blue scenes, reversed legends, confounded prompt directions and color-conditioned image updates. |
+| `color_followups.py` | Five fitting banks, 48 held-out scenes, shape selectivity, three random controls and independently fitted letter-component removal. |
+| `color_followups_analysis.py` | CPU recomputation from complete follow-up run directories, including provenance, controls and physical-scene bootstrap intervals. |
+| `color_identification.py` | Fixed signed image-color interventions, completed color/relation/shape answers, background checks and image-position transfer. |
+| `color_identification_analysis.py` | CPU recomputation of fixed-sign color results and the prespecified selectivity gates. |
+| `source_binding.py` | Source states at the queried noun before future answer mappings, source/attribute answers, position-ID controls and full-noun patches. |
+| `source_binding_analysis.py` | Source decoding, validation-only site selection and conditional causal analysis. |
 
-**Direction.** `d_color[layer] = mean over 60 pairs of (h_A-answer − h_B-answer)`,
-captured at the final prompt position, shape `[36, 2048]`.
-Norms: 12.861 (L27), 15.940 (L29), 21.141 (L31).
+Each runner exposes its arguments with `--help`. Frozen experiment settings are in
+`protocols/`. These JSON files preserve the hashes/settings of completed runs, not
+a promise that the current source is byte-identical. In this PR, the shared scorer
+received an additional EOS-completion guard after those runs; no GPU rerun is
+claimed for that repair. A new fit/run must record its current source hashes.
+The archived analysis scripts require a complete trusted run directory, including
+the frozen source copies and fitted states named in its recorded config.
+Model loading is pinned to Qwen/Qwen2.5-VL-3B-Instruct revision
+`66285546d2b821cf421d4f5eb2576359d3770cd3`. New GPU runs used PyTorch 2.8.0+cu128,
+Transformers 4.57.6 and CUDA 12.8. FP32 planned vector norms and realized FP16 updates
+are distinct; inspect the metadata provided by each runner.
 
-**Intervention.** `hidden[0, decision_position, :] += α · d_color[layer]`,
-layers 27/29/31, α ∈ {−2, −1, 0, +1, +2}, 60 pairs × 2 queries = 1,800 forward passes.
+## Findings and limits
 
----
+- Fresh confounded prompt directions force generated B at strength -1 and A at +1,
+  at layers 27/29, across both legends for all five fitting banks. Three equal-norm
+  random draws per bank/site retain all original answers on the same 48 test scenes.
+- Removing a separately fitted letter component from a regenerated original-protocol
+  vector leaves zero errors in 6,144 held-out transfer responses; the raw vector makes
+ 301 errors, and three matched random removals leave 179, 205, 209. A silent remainder
+  does not show that it contains no color information.
+- Letter-balanced fitting at late final-prompt sites does not yield a useful color
+  intervention on its 24 held-out pairs. Separate early image interventions can match
+  recolored-scene answers, but use color-conditioned routing and cause some shape
+  errors. Their fit, site and operator all differ from the prompt intervention.
+- Fixed-sign image-color candidates have strong first-image color/relation effects,
+  but none of the 24 prespecified full selective-color patterns passes. Transfer and
+  shape/background spillover limit interpretation.
+- Source-image information is decodable at late noun states, but no site passes the
+  source study's frozen native/full-noun-patch validation gates. The learned causal,
+  head-tracing and repair branches were not run. This does not show binding is absent.
+- The separate 7B legend-swap scores show mixed letter/slot behavior, not a pure-letter
+  replication. Historical cosine controls reference missing source; the new
+  `--cosine-ref` implementation in the index-binding runner is labeled reconstructed.
 
-## Control 1 — counterbalance color against answer letter
+These bullets summarize completed studies. Their full new raw responses, fitted
+states and verified archives are not bundled in this code-only PR. The historical
+`results/` files do not substitute for those new records. Therefore not every new
+number can be recomputed from this checkout alone, and no public artifact-release
+completion is claimed here.
 
-`balanced_120_manifest.json` places each color as the correct answer in picture A ten
-times and picture B ten times, so color and answer letter are independent.
+## Setup and CPU checks
 
-| α | predicts A | predicts B | correct | accuracy |
-|---|---|---|---|---|
-| −2.0 | 0 | 120 | 60 | 50.00% |
-| −1.0 | 0 | 120 | 60 | 50.00% |
-| **0.0** | 58 | 62 | 118 | **98.33%** |
-| +1.0 | 120 | 0 | 60 | 50.00% |
-| +2.0 | 120 | 0 | 60 | 50.00% |
+From the repository root:
 
-Layer 29; layers 27 and 31 are identical to within one trial (L31 at α=+1 gives 119/1, 50.83%).
-Broken out by queried color at α=+2, **all six colors return 20/20 for A** and 50.0% accuracy.
-
-**Why 0.5000 is the diagnostic.** A direction that reversed the model's *picture* selection
-would drive accuracy toward 0.0000. A direction that fixes the *answer letter* scores exactly
-chance on a counterbalanced set. We observe the second, in both signs, at all three layers.
-
-## Control 2 — same direction, different task
-
-Kept `d_color` fixed and asked which picture holds a named *shape* instead of a named color.
-Identical images, identical steering.
-
-Baseline accuracy: **shape 120/120**, color 118/120 — no difficulty confound.
-
-Change in logit gap from the α=0 baseline (mean over 60 pairs):
-
-| layer | α | color ΔA | color ΔB | shape ΔA | shape ΔB | ratio A | ratio B |
-|---|---|---|---|---|---|---|---|
-| 27 | −2 | −4.422 | −3.842 | −4.164 | −3.461 | 0.94 | 0.90 |
-| 27 | +2 | +2.964 | +4.359 | +2.667 | +3.838 | 0.90 | 0.88 |
-| 29 | −2 | −4.858 | −4.517 | −4.631 | −4.229 | 0.95 | 0.94 |
-| 29 | +2 | +3.270 | +4.731 | +3.025 | +4.205 | 0.93 | 0.89 |
-| 31 | −2 | −4.629 | −4.604 | −4.619 | −4.643 | 1.00 | 1.01 |
-| 31 | +2 | +4.094 | +4.611 | +4.024 | +4.463 | 0.98 | 0.97 |
-
-Across all 15 matched layer × α conditions: *r* = 0.9999 on prediction rate, *r* = 0.982 on
-target margin, mean absolute difference 0.083 logits. The shape task reproduces the color
-task's prediction pattern exactly.
-
-The residual 7–13% deficit at L27/L29 is a magnitude difference, not a content difference —
-the push direction is identical, the gap vanishes at L31, and the two prompt types tokenize
-to different lengths.
-
----
-
-## Why the earlier evidence didn't discriminate
-
-Every property previously reported as support reproduces, and each is a property of a
-constant push:
-
-- **100% flip rate** — flip direction is set by the sign of α, never by trial content.
-- **Dose-response ρ ≈ 0.98–1.00** — adding α·v is linear in α to first order for any v
-  with a component on the decision axis.
-- **Leave-one-pair-out cosine ≈ 0.9999** — means each pair's deviation is tiny relative to
-  the mean, i.e. all 60 contrasts are nearly the same vector. Since they involve different
-  color pairs, the shared component cannot be color-specific.
-  *(This figure comes from a pasted summary; the source file is not in this repo.)*
-- **Uniformity across colors** — at L29, α=+1, between-color spread is 0.056 logits against
-  a within-color spread of 0.063. This is evidence *against* the color reading, not for it.
-- **Both queries of a pair move the same way** — at L29, α=+1: ΔA = +1.96 and ΔB = +2.65,
-  both toward A, even though their target colors sit in different pictures.
-
-**The structural argument.** Write each pair's contrast as `δᵢ = m + rᵢ`. `d_color` *is* `m`.
-A constant added to every sample cannot contribute to linear discrimination — it is absorbed
-into the intercept. So all the color information the probe recovered lives in the residuals
-`rᵢ`, and none of it is in the steered vector. **The probe and the steering were never
-measuring the same quantity.** This needs no experiment.
-
-**Root cause.** The protocol paired Color 1 → Token_A and Color 2 → Token_B, making color and
-answer perfectly correlated. Averaging heterogeneous contrasts — (red−blue), (green−yellow),
-(purple−orange) — cancels the color parts and keeps the answer part.
-
----
-
-## Known faults (fix before publication)
-
-1. **The metric reads the wrong token.** The model generates `"Option A"`, but we score
-   `logit("A") − logit("B")` at the position that emits "Option". The ~1-logit baseline
-   margin is a consequence, and it is why a 2-logit push saturates. Both controls used the
-   same metric and all comparisons are relative, so the conclusions hold — the absolute
-   numbers should not be published as-is.
-2. **The layer claim is withdrawn.** Layers 26–32 were chosen because `‖d_color‖` is largest
-   there, but the direction is never normalized, so injected magnitude grows with depth.
-   Layer and dose are confounded. Separately, 26–31 is a *trough* in decodability
-   (0.950–0.967) against 1.000 at layers 19–24 and 32–35 — not the peak we described.
-3. **No norm-matched random control has been run.** Expected to pass (a random vector in
-   2048-d aligns ~1/√2048 with any fixed direction), so it establishes a floor rather than
-   settling anything, but it is standard and reviewers will ask.
-4. **No held-out split** — `d_color` was fitted on all 60 pairs and evaluated on the same 60.
-5. **Two probe files disagree.** `color_probe_results.json` reports 1.000 at every layer
-   including layer 0 with zero fold variance; `fast_probe_validation.json` reports 0.183 at
-   layer 0 rising to 0.95 by layer 7. Same activations, same labels. Cite neither until resolved.
-6. **The permutation p-value is floored.** 5 permutations cannot go below 1/6 = 0.167.
-7. **`GroupKFold` was a no-op** — one row per pair means it reduces to plain `KFold`.
-8. **α grid missed the informative range.** With a ~1-logit margin and a 2.2 logit/unit slope,
-   the decision flips near α ≈ 0.45; every non-zero setting tested was past saturation.
-9. **Shape control is not balanced per-shape** — triangle appears 5× as A-target and 14× as
-   B-target. Aggregate is a clean 60/60, so the pooled comparison holds, but no per-shape
-   breakdown should be reported.
-
----
-
-## Independent replication
-
-A partner team reached the same conclusion separately on **Qwen2-VL-7B-Instruct** using a
-different decoupling design (running every item twice under swapped A/B legends). They also
-observe accuracy at **exactly 0.5000**, saturation, sign reversal, and independence from the
-queried attribute. They additionally ran norm-matched random and shuffled-label controls,
-held-out fitting, and pre-registered predictions — and independently hit the same
-unnormalized-direction-norm confound in their layer sweep, which they withdrew.
-
-Note both models are Qwen-family: this is replication across scale and version, not across
-architectures.
-
----
-
-## Reproducing this
-
-Both notebooks run top to bottom and take their paths from a single `CONFIG` cell at the top — set
-`PROJECT_ROOT` (pipeline) or `WORK_DIR` / `RESULTS_ROOT` (steering) and nothing else needs editing.
-
-1. **`notebooks/pipeline.ipynb`, PART 0–5** — generates the dataset (seed 42), builds and audits the
-   counterbalanced manifest, extracts activations at the decision token, derives `d_color`, runs the
-   probes. Colab with Drive mounted; PART 3 needs a GPU.
-2. **`notebooks/steering.ipynb`** — unzip `activations/balanced_activations.zip` and
-   `dataset/images.zip` into the working directory, then run §1–§8. Each control is ~10 minutes on an
-   L4 and checkpoints after every pair, so it resumes if the box dies.
-3. **`notebooks/pipeline.ipynb`, PART 7** — the analysis, CPU only. Every number in this README is
-   produced there; each section header names the result it generates.
-
-Two known snags, both flagged in place: `pipeline.ipynb` PART 6 asserts against `MODEL_HIDDEN_SIZE`,
-which only exists in `steering.ipynb` §3.5 (run the controls from the steering notebook, or define it
-first), and PART 7's paths assume the Drive layout rather than the `results/` layout in this repo.
-
-## Files
-
-```
-notebooks/                              both live notebooks carry numbered markdown sections;
-                                        pipeline.ipynb's top cell has the real run order
-  pipeline.ipynb                        canonical: dataset gen → extraction → probing →
-                                        difference-of-means → both controls → all analysis (Colab/Drive)
-  steering.ipynb                        steering runner as executed: v1 + shape + counterbalance,
-                                        + output validation and export cells (SageMaker L4, CWD-relative)
-
-dataset/
-  config.json                   seed 42, 1000 pairs, 6 colors × 5 shapes, 224px
-  balanced_120_manifest.json    120 queries / 60 pairs, color × answer balanced 10/10
-  metadata/{all,train,test}.jsonl   2000 records, 80/20 split
-  images/                       2000 PNGs
-  images.zip                    upload bundle — expands to images/ at CWD
-
-activations/
-  balanced_activations/         60 × {h_a, h_b, delta_h} at [36, 2048], summary.json,
-                                color_direction_analysis.pt (d_color)
-  balanced_activations.zip      upload bundle — expands to balanced_activations/ at CWD
-  archive_unbalanced_run/       earlier 100-pair run, color confounded with answer — do not use
-
-results/
-  probes/
-    color_probe_results.json        ⚠ 1.000 at every layer incl. layer 0 — unbalanced-run artifact
-    fast_probe_validation.json      ⚠ disagrees with the above on the same activations; p floored at 1/6
-  steering_v1_color/
-    steering_results.txt            v1 log, 900 conditions — the only surviving per-condition data
-    steering_results.json           ⚠ "layers": {} — serialization bug, fixed in the control runs
-    steering_checkpoint.json        ⚠ same
-  counterbalance_control/
-    counterbalance_results.json     1,800 rows — Control 1
-    counterbalance_checkpoint.json
-  shape_control/
-    shape_control_results.json      1,800 rows — Control 2
-    shape_control_checkpoint.json
+```bash
+uv venv .venv
+uv pip install --python .venv/bin/python -r requirements.txt
+cd experiment-colour
+../.venv/bin/python -m pytest test_color_validation.py test_color_swap.py test_color_followups.py test_color_identification.py test_source_binding.py -q
 ```
 
-The two zips reproduce the runtime layout the GPU notebooks expect, so `balanced_activations/`
-and `images/` keep those exact names — re-zip from inside their parent, and keep
-`color_direction_analysis.pt` inside `balanced_activations/`.
+The test suites use CPU tensors and stub models; they do not download model weights
+or establish a new model result. GPU phases require a compatible CUDA PyTorch build,
+model weights and compute. Run `--help` before invoking a GPU phase.
 
-The two control result files have **different row schemas**: counterbalance stores
-`layers[layer][alpha]` as a *list* of per-query dicts, shape stores it as a *dict* with
-`query_a`/`query_b`. Flattening code must branch.
+## External inputs and analysis layout
 
-`h_a` is always the query whose correct answer is A. `delta_h = h_a − h_b`.
+The five-bank follow-up fit needs `--anchor-fit`, a separate earlier 12-scene
+`color_swap.py fit` artifact, and mechanism/control phases need `--original-direction`
+(the regenerated original-protocol tensor). The fixed-sign color fit needs
+`--training-setdir`, its independent 48-scene image manifest/pixels, and
+`--exported-vectors`, with `metadata.model`, `metadata.revision`,
+`metadata.training_manifest` and `layers[6].first_image_red_minus_blue` matching that
+training design. These tensors and the vector-export step are not bundled; an absent
+input is a reproducibility limitation, not a reason to fit on test scenes.
 
-## Environment
+CPU analysis consumes complete run directories, not only response files:
 
-Qwen2.5-VL-3B-Instruct, float16, `device_map="auto"`, transformers 4.57.6,
-torch 2.8.0 + CUDA 12.9, NVIDIA L4 (22 GB). Stimulus seed 42. 1,800 forward passes
-run in 10.22 minutes (~0.34 s/pass).
+```text
+run-root/
+  design/manifest.json + generated PNGs
+  fit/fit.pt
+  original-direction.pt                 # five-bank follow-up
+  generation-config.json                # fixed-sign color analysis
+  <frozen sibling runner/helper sources>
+  full-controls/{config.json,responses.jsonl,summary.json,runtime.json}
+  full-image/, full-prompt/, full-mechanism/   # five-bank follow-up
+  full-steer/                                # fixed-sign color
+```
 
-## Where this goes
+For a new fixed-sign run, export the pinned checkpoint generation configuration
+before analysis (this retrieves configuration, not model weights):
 
-The publishable result is methodological: **contrastive difference-of-means recovers the
-model's decision direction whenever the contrast also flips the correct answer**, and it
-produces exactly the evidence a real feature direction would — large causal effect, monotone
-dose-response, saturation, sign reversal, extreme resampling stability. None of it discriminates.
+```bash
+python - <<'PYCONFIG'
+from pathlib import Path
+from transformers import GenerationConfig
+from color_validation import MODEL, REVISION
+run_root = Path("runs/color-identification")
+run_root.mkdir(parents=True, exist_ok=True)
+GenerationConfig.from_pretrained(MODEL, revision=REVISION).to_json_file(run_root / "generation-config.json")
+PYCONFIG
+python color_identification_analysis.py --results runs/color-identification --outdir runs/color-identification-analysis
+python color_followups_analysis.py --results runs/color-followups --outdir runs/color-followups-analysis
+```
 
-The diagnostic is one line: counterbalance the feature against the answer and check where
-accuracy lands. Chance means you have the letter. Near zero means you have the feature.
+Only load fitted PyTorch artifacts and frozen source copies from trusted runs.
+Older shared-scorer records lack completion metadata; the follow-up analyzer retains
+that historical format, and does not certify EOS completeness for such records.
+New records carry EOS/completion fields and are checked against them.
+
+## Example source-binding sequence
+
+From `experiment-colour/`, choose a new writable run directory. `prepare` creates
+444 PNGs and disjoint pilot 2 / fit 32 / validation 8 / test 32 scenes. Do not tune on test scenes.
+
+```bash
+python source_binding.py prepare --setdir runs/source-binding/design
+python source_binding.py states --setdir runs/source-binding/design --outdir runs/source-binding/fit --split fit --protocol protocols/source-binding.json
+python source_binding.py states --setdir runs/source-binding/design --outdir runs/source-binding/validation-states --split validation --protocol protocols/source-binding.json
+python source_binding.py baseline --setdir runs/source-binding/design --outdir runs/source-binding/validation-baseline --split validation --protocol protocols/source-binding.json
+python source_binding.py patch --setdir runs/source-binding/design --outdir runs/source-binding/validation-patch --split validation --fit-dir runs/source-binding/fit --protocol protocols/source-binding.json
+python source_binding_analysis.py select --fit-dir runs/source-binding/fit --states-dir runs/source-binding/validation-states --baseline-dir runs/source-binding/validation-baseline --patch-dir runs/source-binding/validation-patch --out runs/source-binding/selection.json
+```
+
+Before these validation phases, run the excluded pilot and inspect generation,
+actual noun hooks, identity/position-ID controls and full-noun-patch behavior as
+specified by the protocol. The sequence above shows CLI wiring, not authorization to
+skip those checks or evidence that the causal branch is eligible. Only run `causal`
+with an eligible validation selection; otherwise stop that branch. Image count also
+changes packing and token length and is not an isolated capacity manipulation.
+
+## Historical assets
+
+The original notebooks, dataset metadata, 60-pair manifest, activation summaries and
+score-only result files remain in their existing directories. Heavy images, tensors
+and archives are intentionally ignored by Git. Notebook `CONFIG` cells locate data
+and results; keep `color_validation.py` importable when using a hosted notebook.
+Historical probe disagreement and original fit/evaluation overlap remain limitations.

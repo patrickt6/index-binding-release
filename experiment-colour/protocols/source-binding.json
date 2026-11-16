@@ -1,0 +1,133 @@
+{
+  "status": "Predeclared before GPU evaluation; reviewed implementation. Technical pilot is excluded. Any technical repair requires preserved first attempt, new hashes and refit; held-out data must remain untouched.",
+  "objective": "Test a causal object-to-source-image variable; separate attribution from recognition and positional dependence; proceed to head tracing/repair only if supported.",
+  "model": "Qwen/Qwen2.5-VL-3B-Instruct",
+  "revision": "66285546d2b821cf421d4f5eb2576359d3770cd3",
+  "design": {
+    "seed": 20261113,
+    "scenes": {
+      "pilot": 2,
+      "fit": 32,
+      "validation": 8,
+      "test": 32
+    },
+    "objects_per_scene": 4,
+    "shapes": [
+      "circle",
+      "triangle",
+      "square",
+      "star"
+    ],
+    "colors": [
+      "red",
+      "blue",
+      "green"
+    ],
+    "images_per_scene": [
+      2,
+      4
+    ],
+    "note": "Two images each contain two objects; four images each contain one. This first comparison changes packing/token count and is descriptive, not an isolated capacity claim.",
+    "image_size": [
+      224,
+      224
+    ],
+    "merged_tokens_per_image": 64,
+    "layouts": [
+      "plain",
+      "prelude",
+      "gap"
+    ],
+    "orders": "All cyclic rotations, so each object appears in every source slot. Scene\u2014not query\u2014is the independent unit."
+  },
+  "primary_readout": "Complete greedy generated single-word code/color or yes/no; all invalid/truncated outputs count as failures. No first-step A/B argmax.",
+  "questions": [
+    "Object color",
+    "Same-color and different-color comparisons to another unique object",
+    "Source code under identity/reversed mapping",
+    "Balanced source yes/no"
+  ],
+  "states": {
+    "site": "Last subtoken of target object noun in Locate the OBJECT. prefix. Question and code legend follow this site and are not visible to its causal state.",
+    "transfer_prefix": "Consider the OBJECT.",
+    "layers_zero_based": [
+      6,
+      12,
+      18,
+      24
+    ],
+    "fit": "Source centroid means on independent32 fit scenes, plain layout, Locate prefix. Balance all objects across every source.",
+    "availability": "Fixed nearest-centroid classifier; report every site, layout, prefix, image count. Probe success alone is not evidence of causal binding."
+  },
+  "position": {
+    "manipulations": [
+      "Benign pre-image text",
+      "Benign inter-image text",
+      "Forward-only exchange of actual M-RoPE visual position bands with pixels/text fixed"
+    ],
+    "knob_gate": "Explicit identity position_ids reproduces last logits max abs delta<.001; zero position_ids changes them>.01 on first recorded batch. Failure means position test unresolved.",
+    "interpretation": "Band swaps are unnatural sensitivity tests, not definitive proof of a position-independent variable. Positional derivation does not exclude a functional source-binding role."
+  },
+  "validation_selection": {
+    "split": "8 independent validation scenes only",
+    "availability_gate": "Two-image nearest-centroid accuracy>=.75 in every layout for the primary Locate prefix. Consider-prefix transfer is reported separately and does not determine eligibility; failure of a different retrieval instruction is not taken as absence of source binding.",
+    "positive_control": "Patch target noun from same-object counterfactual with the two images reversed; pixels/content set, noun and future questions unchanged in recipient.",
+    "baseline_gate": "At least90% native accuracy and95% parsing for every true-source x layout x task x code-mapping/relation-polarity cell.",
+    "patch_gate": "At least70% counterfactual ownership accuracy,90% retained color/relation accuracy,95% parsing for every corresponding true-source x layout x task x mapping/polarity cell.",
+    "layer_selection": "Among eligible fixed sites, maximize minimum validation source-patch accuracy across layouts/tasks/mappings, ties favor earlier layer. No candidate-direction dose sweep used to pick site.",
+    "stop_rule": "If no site eligible, report causal-readout/extraction limit; do not claim no binding variable exists or launch head tracing/training."
+  },
+  "causal": {
+    "test_split": "32 new test scenes; two images; all rotations/layouts; Locate prefix; every linked question",
+    "operator": "Affine reflection h_new=h-2*alpha*((h-center) dot unit)*unit at target noun only. Uses model state and fitted center/axis, never true source/correct answer to choose sign.",
+    "strengths": [
+      0.25,
+      0.5,
+      1.0
+    ],
+    "controls": [
+      "Unsteered baseline",
+      "Same-object full noun patch from reversed-image donor",
+      "Three Gaussian random updates matched to the FP32 planned reflection norm per target token. Both planned and realized post-FP16 update norms are saved; realized matching is approximate and must be audited before interpretation.",
+      "Same-axis one-way update matched to the planned norm, with realized norm saved; intentionally a source-prior alternative, never assumed inert."
+    ],
+    "random_seeds": [
+      20261214,
+      20261215,
+      20261216
+    ],
+    "expected": "Reflection should exchange source attribution in both directions across code remappings and yes/no while retaining visual attribute answers. Preserve every condition and raw response; no best test-cell selection.",
+    "strong_support": "At strength1, >=90% counterfactual ownership accuracy and>=95% parsing in every source x layout x source-readout/mapping cell; content accuracy>=90% and observed drop<=5pp from baseline. These are descriptive gates, not semantic purity/noninferiority proof.",
+    "norm_audit": "Audit both planned and realized norms against reflection for every matched trial/strength. Report all actual relative deviations; flag realized differences exceeding both5% relative and.001 absolute. No exact post-FP16 norm-match claim."
+  },
+  "statistics": "Paired physical-scene bootstrap,10000 draws, fixed seed20261114. Intervals conditional on fitted candidates; all cells reported. No independent sample counts from repeated questions.",
+  "staging": [
+    "Prepare/review/CPU tests",
+    "Excluded2-scene technical pilot and GPU cost benchmark",
+    "Fit and validation states; baseline and positive patches; freeze eligible layer or stop",
+    "Held-out baseline/source/position tests and gated causal reflection",
+    "Only if source manipulation is validated: independently specify head contribution/ablation/rescue",
+    "Only if mechanism and genuine failures support it: freeze a repair and held-out improvement test with no test-answer oracle",
+    "Image-count mechanism test needs packing/token-budget controls beyond first benchmark"
+  ],
+  "limits": [
+    "No asserted unique image identity; source index and image content identity are distinct notions.",
+    "A color direction does not establish source binding.",
+    "Existing color/answer-bias results are not reused as evidence that this hypothesis is true.",
+    "No GPU training or extra model family is justified before the initial mechanism gates."
+  ],
+  "planned_baseline_test_responses": 16128,
+  "planned_causal_test_responses_if_gate_passes": 91392,
+  "manifest_sha256": "ec115f869b335ae9e9eeeaef9946c1166b7130f2314a92a9bb7cffe7a12127b0",
+  "source_hashes": {
+    "source_binding.py": "9899f0410b24c031151e085af596cf3a9a758d481ddfb1f4190b9d248c18cd5a",
+    "source_binding_analysis.py": "581c5a91e9a33b8db32720ac9ab2c2d776e3d6e20b408665508685b08d1f17b8",
+    "color_validation.py": "369e43512f70f1c7f7676f79ede8d49640ae00756d8d6600d9ced8d83a5d240c"
+  },
+  "excluded_pilot_readout_repair": {
+    "attempt1_retained": "attempt1/ contains original source/protocol/fit/pilot raw responses. Pilot finishedexit0; none of validation/test evaluated.",
+    "observation": "Source-code questions often produced literal picture1/2 instead of requestedK/M; plain two-image code channel0/32parsed. Color answers allcorrect; sourceyesno/relation errors are retained.",
+    "change": "Only future source-code legend/question wording clarified as explicit answeroptions. Codes,targets,parser,objectprefix,images,fitdata,layers,axes,operators,doses,gatesunchanged. All14tests passed and independent reviewer verified only source-code suffix changes acrossallrecords.",
+    "refit": "Refit the same neutral32-scene source states to bind refreshed hashes; verify actual tensor equality, not assume it."
+  }
+}

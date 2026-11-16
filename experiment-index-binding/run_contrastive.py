@@ -224,6 +224,7 @@ def causal(
     layers: Sequence[int],
     alphas: Sequence[float],
     seed: int,
+    cosine_ref=None,
 ) -> Dict[str, Any]:
     """Base plus every injection on the TEST ids. One code path for all conditions."""
     cells = []
@@ -234,6 +235,7 @@ def causal(
 
     base_rows = [ct.score_with_injection(runner, cell) for cell in cells]
     conditions: Dict[str, Any] = {}
+    control_geometry = {}
     for name in which:
         if name not in directions:
             continue
@@ -242,7 +244,30 @@ def causal(
                 continue
             vector = directions[name][layer]
             random_vector = hooks_mod.matched_random_direction(vector, seed + layer)
-            for label, injected in (("real", vector), ("C4_random", random_vector)):
+            variants = [("real", vector), ("C4_random", random_vector)]
+            if cosine_ref is not None:
+                reference = directions[cosine_ref][layer]
+                record = {
+                    "seed": seed + layer,
+                    "fitted_norm": ct.l2(vector),
+                    "reference_norm": ct.l2(reference),
+                }
+                if record["fitted_norm"] == 0 or record["reference_norm"] == 0:
+                    record.update({
+                        "status": "undefined",
+                        "reason": "Cosine is undefined for a zero fitted vector or reference axis.",
+                    })
+                else:
+                    control = ct.cosine_matched_direction(vector, reference, seed + layer)
+                    variants.append(("C6_cosmatched", control))
+                    record.update({
+                        "status": "matched",
+                        "control_norm": ct.l2(control),
+                        "fitted_cosine": ct.cosine(vector, reference),
+                        "control_cosine": ct.cosine(control, reference),
+                    })
+                control_geometry.setdefault(name, {})[str(layer)] = record
+            for label, injected in variants:
                 for alpha in alphas:
                     rows = [
                         ct.score_with_injection(runner, cell, layer, injected, alpha)
@@ -257,7 +282,16 @@ def causal(
                         summary["flips"], summary["n"]
                     )
                     conditions[key] = {"summary": summary, "rows": rows}
-    return {"base_rows": base_rows, "conditions": conditions}
+    result = {"base_rows": base_rows, "conditions": conditions}
+    if cosine_ref is not None:
+        result["control_construction"] = {
+            "reconstructed": True,
+            "reference": cosine_ref,
+            "method": "Preserve signed axis projection and norm; redraw orthogonal component.",
+            "scope": "New implementation; the source for the released C6 runs is unavailable.",
+        }
+        result["control_geometry"] = control_geometry
+    return result
 
 
 def main(argv: Optional[Sequence[str]] = None) -> int:
@@ -272,6 +306,8 @@ def main(argv: Optional[Sequence[str]] = None) -> int:
     ap.add_argument("--canvas", type=int, default=stimuli.CANVAS)
     ap.add_argument("--model", default=None)
     ap.add_argument("--seed", type=int, default=20260819)
+    ap.add_argument("--cosine-ref", default=None,
+                    help="reconstructed norm-and-cosine matched control using this fitted axis")
     ap.add_argument("--partb", default=None, help="Part B artifact for the image-token comparison")
     ap.add_argument("--sanity", action="store_true", help="print the eyeball block and skip the causal stage")
     ap.add_argument("--force", action="store_true")
@@ -352,6 +388,7 @@ def main(argv: Optional[Sequence[str]] = None) -> int:
             layers,
             alphas,
             args.seed,
+            cosine_ref=args.cosine_ref,
         )
 
     payload: Dict[str, Any] = {

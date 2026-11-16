@@ -1,0 +1,101 @@
+{
+  "status": "Frozen before fresh held-out model evaluation; follows a completed exploratory color-swap study",
+  "model": "Qwen/Qwen2.5-VL-3B-Instruct",
+  "revision": "66285546d2b821cf421d4f5eb2576359d3770cd3",
+  "seed": 20261110,
+  "design": {
+    "new_fit_scenes": 48,
+    "fit_banks": "Earlier fixed 12-scene fit plus four disjoint new 12-scene fits",
+    "new_test_scenes": 48,
+    "distinct_shapes": true,
+    "conditions_per_scene_per_task": 8,
+    "response_forms": "natural primary; letter-only request also tested for mechanism and controls"
+  },
+  "shape_selectivity": {
+    "image_layers": [
+      6,
+      18
+    ],
+    "alphas": [
+      1.0,
+      2.0
+    ],
+    "axes": "Each bank image_color plus three norm-matched random draws; identical color-conditioned opposite image updates",
+    "primary": "Color counterfactual-answer accuracy and shape original-answer accuracy, including all scenes and all non-A/B responses as failures",
+    "interpretation": "Color answers should change while shape answers remain correct; does not establish full semantic purity"
+  },
+  "repeatability": {
+    "banks": 5,
+    "fit_scenes_per_bank": 12,
+    "common_heldout_scenes": 48,
+    "image_grid": [
+      1.0,
+      2.0
+    ],
+    "prompt_grid": [
+      -1.0,
+      1.0
+    ],
+    "prompt_layers": [
+      27,
+      29
+    ],
+    "random_draws_per_bank_and_site": 3,
+    "primary": "Report every fit/site/dose; do not choose the best seed or layer. Image-color accuracy and prompt letter preference across reversed mappings",
+    "scope": "Five disjoint fitting sets, not five IID resamples: earlier anchor allows equal shapes; four new sets require distinct shapes."
+  },
+  "letter_removal": {
+    "input": "Unmodified regenerated original-protocol 60-pair mean, not exact historical released tensor",
+    "letter_axis": "Balanced full-factorial A-minus-B contrast from 48 new fit scenes, separately for each wording and layer",
+    "layers": [
+      27,
+      29
+    ],
+    "alphas": [
+      -2.0,
+      -1.0,
+      1.0,
+      2.0
+    ],
+    "arms": [
+      "original_raw",
+      "letter_removed",
+      "letter_only",
+      "random_removed_0",
+      "random_removed_1",
+      "random_removed_2"
+    ],
+    "matching": "Remove the original projection onto fitted letter unit axis. Random removal axes match its absolute cosine with original, so removed length and residual length match. Restore every residual to original vector norm.",
+    "control_limit": "Random removal axes have built-in overlap with original and may overlap letter axis; store their cosines. This is not a guarantee of erasing letter information.",
+    "primary": "Compare actual A/B concentration and mapping-dependent physical choice against original and random-component removals; report both wordings and full dose grid"
+  },
+  "controls": {
+    "arms": [
+      "baseline",
+      "counterfactual vision patch",
+      "counterfactual image patch L6/L18",
+      "counterfactual final-prompt patch L27/L29 for color"
+    ],
+    "eligibility": "At least90% correct and95% A/B parsing pooled and every legend/query/red-position stratum. Image color patches must match recolored targets; shape patches must retain original targets. Report all arms regardless of gate; flag unresolved conditions rather than hiding them."
+  },
+  "readout": "Completed greedy generated answers, max32 tokens, strict A/B parser. Non-A/B responses remain failures and get separate counts.",
+  "statistics": "48 physical test scenes are independent units; eight question variants are paired. Physical-scene bootstrap CIs conditional on fixed fits. Report five fits separately; shared test questions are not independent replications. No onset threshold claim from two magnitudes.",
+  "pilot": "First two new fit scenes only; anchor fit for image/prompt. No held-out tuning.",
+  "random_seeds": [
+    20261121,
+    20261122,
+    20261123
+  ],
+  "source_hashes": {
+    "color_followups.py": "30e9884121cf9794829749ec7dd62405699ac5ce2e875d3b0d7da2c448af25e0",
+    "color_swap.py": "9e17921dba71e12cf8f45e09c54bf51c752b9f832f61bdf03b504ad517b727e6",
+    "color_validation.py": "369e43512f70f1c7f7676f79ede8d49640ae00756d8d6600d9ced8d83a5d240c"
+  },
+  "planned_full_responses": {
+    "controls": 7680,
+    "image": 61440,
+    "prompt": 30720,
+    "mechanism": 36864,
+    "total": 136704
+  }
+}
